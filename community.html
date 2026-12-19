@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14532D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="共同体刷题">
+<meta name="format-detection" content="telephone=no">
+<title>中华民族共同体概论 · 刷题</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314532D'/%3E%3Ctext x='32' y='45' font-size='34' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%E5%85%B1%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root{
+    --main:#14532D;
+    --main-2:#2E7D4F;
+    --ink:#1B2A22;
+    --muted:#6B7C71;
+    --line:#DFE9E2;
+    --bg:#F0F5F1;
+    --green:#1E7F45;
+    --green-bg:#E4F5E9;
+    --green-line:#9AD3AE;
+    --red:#C0392B;
+    --red-bg:#FDECEA;
+    --red-line:#F0A9A1;
+    --amber:#B8860B;
+    --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+  button,.opt,.chip{touch-action:manipulation;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1200px 500px at 10% -10%, #DCEFE3 0%, rgba(220,239,227,0) 60%),
+      radial-gradient(900px 500px at 100% 0%, #E9F0DA 0%, rgba(233,240,218,0) 55%),
+      var(--bg);
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:24px 16px calc(64px + env(safe-area-inset-bottom));}
+
+  /* ---------- 首页 ---------- */
+  .hero{
+    background:linear-gradient(135deg,#14532D 0%,#1E6B3C 55%,#3C8C5A 100%);
+    border-radius:22px;color:#fff;padding:26px 22px 24px;
+    box-shadow:0 14px 34px rgba(20,83,45,.26);position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;
+    background:rgba(255,255,255,.08);border-radius:50%;
+  }
+  .hero h1{margin:0 0 6px;font-size:24px;letter-spacing:.5px;}
+  .hero p{margin:0;font-size:13.5px;color:rgba(255,255,255,.85);line-height:1.7;}
+  .hero .stat{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;}
+  .hero .stat div{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:8px 14px;font-size:12px;color:rgba(255,255,255,.92);
+  }
+  .hero .stat b{font-size:16px;color:#fff;margin-right:3px;}
+
+  .panel{background:var(--card);border-radius:20px;padding:20px 18px;margin-top:16px;
+    box-shadow:0 6px 22px rgba(20,83,45,.06);border:1px solid rgba(223,233,226,.9);}
+  .panel h3{margin:0 0 14px;font-size:14px;color:var(--muted);font-weight:600;letter-spacing:.5px;}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:#41564A;
+    border-radius:999px;padding:9px 15px;font-size:13.5px;cursor:pointer;
+    transition:.18s;font-family:inherit;
+  }
+  .chip:hover{border-color:#B9D6C4;}
+  .chip.on{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 6px 14px rgba(20,83,45,.22);}
+
+  .start{
+    width:100%;margin-top:18px;border:0;border-radius:16px;padding:17px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:16.5px;
+    font-weight:700;letter-spacing:1px;cursor:pointer;font-family:inherit;
+    box-shadow:0 12px 26px rgba(20,83,45,.28);transition:.2s;
+  }
+  .start:active{transform:translateY(1px);box-shadow:0 6px 16px rgba(20,83,45,.26);}
+
+  .quick{display:flex;gap:10px;margin-top:10px;}
+  .quick button{
+    flex:1;border:1.5px solid var(--line);border-radius:15px;padding:13px;
+    background:#fff;color:#3C5848;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;
+    transition:.18s;
+  }
+  .quick button:hover{border-color:#B9D6C4;background:#FAFDFB;}
+
+  .tip{margin-top:12px;font-size:12px;color:var(--muted);line-height:1.7;}
+  .tip-touch{display:inline;}
+  .tip-kbd{display:none;}
+  @media (hover:hover) and (pointer:fine){
+    .tip-touch{display:none;}
+    .tip-kbd{display:inline;}
+  }
+
+  /* ---------- 答题页 ---------- */
+  .bar{
+    position:sticky;top:0;z-index:20;background:rgba(240,245,241,.88);
+    backdrop-filter:saturate(180%) blur(12px);padding:12px 0 10px;
+  }
+  .bar-in{max-width:760px;margin:0 auto;padding:0 16px;}
+  .bar-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#41564A;margin-bottom:9px;}
+  .bar-top b{font-size:15px;color:var(--main);}
+  .track{height:7px;background:#D9E7DD;border-radius:99px;overflow:hidden;}
+  .fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#3F8F5E,#14532D);transition:width .35s ease;}
+
+  .qcard{background:var(--card);border-radius:22px;padding:22px 18px;margin-top:6px;
+    box-shadow:0 8px 28px rgba(20,83,45,.07);border:1px solid rgba(223,233,226,.9);}
+  .qmeta{display:flex;gap:8px;align-items:center;margin-bottom:14px;flex-wrap:wrap;}
+  .tag{font-size:11.5px;padding:4px 10px;border-radius:8px;background:#EAF4EE;color:#2C7A4B;font-weight:600;}
+  .tag.t-single{background:#E8F1FB;color:#2F5E9E;}
+  .tag.t-multi{background:#FFF4E0;color:#A86B00;}
+  .tag.t-judge{background:#E8F5EA;color:#2C7A4B;}
+  .tag.t-short{background:#F0EAFB;color:#6A4BA8;}
+  .tag.t-fill{background:#E7F3F7;color:#1F6F8B;}
+  .qtext{font-size:17px;line-height:1.75;font-weight:600;color:#16261C;letter-spacing:.2px;}
+
+  .opts{margin-top:18px;display:flex;flex-direction:column;gap:11px;}
+  .opt{
+    display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;
+    background:#fff;border:1.6px solid var(--line);border-radius:15px;
+    padding:14px 15px;font-size:15px;line-height:1.6;color:#26382D;
+    cursor:pointer;transition:.16s;font-family:inherit;
+  }
+  .opt:hover{border-color:#B9D6C4;background:#FAFDFB;}
+  .opt .badge{
+    flex:0 0 26px;height:26px;border-radius:8px;background:#EAF4EE;color:#2C7A4B;
+    font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;
+    transition:.16s;
+  }
+  .opt .txt{flex:1;}
+  .opt.sel{border-color:#7FBF97;background:#F1F9F3;}
+  .opt.sel .badge{background:var(--main-2);color:#fff;}
+  .opt.correct{border-color:var(--green-line);background:var(--green-bg);}
+  .opt.correct .badge{background:var(--green);color:#fff;}
+  .opt.wrong{border-color:var(--red-line);background:var(--red-bg);}
+  .opt.wrong .badge{background:var(--red);color:#fff;}
+  .opt.dim{opacity:.55;}
+  .opt.locked{cursor:default;}
+  .opt.locked:hover{border-color:var(--line);background:#fff;}
+  .opt.correct.locked:hover{border-color:var(--green-line);background:var(--green-bg);}
+  .opt.wrong.locked:hover{border-color:var(--red-line);background:var(--red-bg);}
+  .opt.sel.locked:hover{border-color:#7FBF97;background:#F1F9F3;}
+
+  .mark{font-size:12.5px;font-weight:700;margin-left:6px;white-space:nowrap;}
+  .mark.ok{color:var(--green);}
+  .mark.no{color:var(--red);}
+
+  .fb{margin-top:16px;border-radius:15px;padding:14px 15px;font-size:14px;line-height:1.75;display:none;}
+  .fb.show{display:block;animation:pop .28s ease;}
+  @keyframes pop{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+  .fb.good{background:var(--green-bg);border:1px solid var(--green-line);color:#14512C;}
+  .fb.bad{background:var(--red-bg);border:1px solid var(--red-line);color:#7A241B;}
+  .fb .fb-h{font-weight:800;margin-bottom:6px;font-size:14.5px;}
+  .fb .fb-e{color:#4A5468;font-weight:400;margin-top:8px;}
+
+  .submit{
+    width:100%;margin-top:14px;border:0;border-radius:15px;padding:15px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:15.5px;font-weight:700;
+    cursor:pointer;font-family:inherit;box-shadow:0 10px 22px rgba(20,83,45,.24);
+  }
+  .submit:disabled{background:#C9D9CE;box-shadow:none;cursor:not-allowed;}
+
+  .fillbox{margin-top:18px;display:flex;flex-direction:column;gap:11px;}
+  .fill-input{
+    width:100%;border:1.6px solid var(--line);border-radius:14px;padding:14px 15px;
+    font-size:16px;font-family:inherit;outline:none;background:#fff;color:var(--ink);
+  }
+  .fill-input:focus{border-color:#9AD3AE;}
+  .fill-input:disabled{background:#F4F8F5;color:#41564A;}
+
+  .refbox{margin-top:16px;border-radius:15px;padding:14px 15px;font-size:14px;line-height:1.85;
+    background:#F4F8F5;border:1px solid var(--line);color:#33453A;}
+  .refbox .ref-h{font-weight:800;color:var(--main);margin-bottom:6px;}
+
+  .self-row{display:flex;gap:10px;margin-top:12px;}
+  .self{flex:1;border-radius:14px;padding:13px;font-size:14.5px;font-weight:700;cursor:pointer;font-family:inherit;border:1.5px solid;}
+  .self.ok{background:var(--green-bg);border-color:var(--green-line);color:#14512C;}
+  .self.no{background:var(--red-bg);border-color:var(--red-line);color:#7A241B;}
+
+  .next{
+    width:100%;margin-top:16px;border:0;border-radius:15px;padding:16px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:16px;font-weight:700;
+    cursor:pointer;font-family:inherit;box-shadow:0 10px 22px rgba(20,83,45,.24);
+  }
+  .next:disabled{background:#C9D9CE;box-shadow:none;cursor:not-allowed;}
+  .ghost{
+    width:100%;margin-top:10px;border:1.5px solid var(--line);border-radius:15px;padding:14px;
+    background:#fff;color:#41564A;font-size:14.5px;font-weight:600;cursor:pointer;font-family:inherit;
+  }
+
+  /* ---------- 结果页 ---------- */
+  .score-card{
+    background:linear-gradient(135deg,#14532D,#3A8A5C);color:#fff;border-radius:22px;
+    padding:28px 20px;text-align:center;box-shadow:0 16px 36px rgba(20,83,45,.26);
+  }
+  .ring{width:132px;height:132px;margin:6px auto 14px;border-radius:50%;
+    background:conic-gradient(#7FE3A7 var(--p),rgba(255,255,255,.16) 0);
+    display:flex;align-items:center;justify-content:center;position:relative;}
+  .ring::before{content:"";position:absolute;inset:11px;border-radius:50%;background:#1B4A2E;}
+  .ring span{position:relative;font-size:34px;font-weight:800;letter-spacing:-1px;}
+  .ring span i{font-size:15px;font-style:normal;font-weight:600;opacity:.75;}
+  .score-card h2{margin:0 0 4px;font-size:18px;}
+  .score-card p{margin:0;font-size:13px;color:rgba(255,255,255,.82);}
+
+  .review{background:#fff;border-radius:20px;padding:18px;margin-top:16px;box-shadow:0 6px 22px rgba(20,83,45,.06);}
+  .review h3{margin:0 0 12px;font-size:15px;color:var(--main);}
+  .wrong-item{border-left:3px solid var(--red-line);padding:2px 0 2px 12px;margin-bottom:16px;}
+  .wrong-item .wq{font-size:14.5px;line-height:1.65;font-weight:600;margin-bottom:7px;}
+  .wrong-item .wa{font-size:13px;line-height:1.8;color:#5A6B60;}
+  .wrong-item .wa b.no{color:var(--red);}
+  .wrong-item .wa b.ok{color:var(--green);}
+  .ok-all{text-align:center;color:var(--muted);font-size:14px;padding:18px 0;}
+
+  /* ---------- 知识清单 ---------- */
+  .kn-head{display:flex;flex-direction:column;align-items:flex-start;}
+  .back{border:0;background:transparent;color:#3C5848;font-size:14px;font-weight:600;
+    padding:4px 0;cursor:pointer;font-family:inherit;}
+  .back:hover{color:var(--main);}
+  .kn-head h1{font-size:22px;margin:10px 0 4px;color:var(--main);letter-spacing:.5px;}
+  .kn-head p{margin:0;color:var(--muted);font-size:13px;}
+  .kn-head p b{color:var(--main);}
+  .kn-search{margin-top:14px;padding:8px 0;position:sticky;top:0;z-index:10;
+    background:rgba(240,245,241,.92);backdrop-filter:blur(8px);}
+  .kn-search input{
+    width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;
+    font-size:14.5px;font-family:inherit;outline:none;background:#fff;color:var(--ink);
+  }
+  .kn-search input:focus{border-color:#9CC9AD;}
+  .kn-sec{background:#fff;border-radius:18px;padding:16px 18px;margin-top:14px;
+    box-shadow:0 6px 22px rgba(20,83,45,.05);border:1px solid rgba(223,233,226,.9);}
+  .kn-sec h2{font-size:15.5px;margin:0 0 10px;color:var(--main);}
+  .kn-sec h2 span{font-size:12px;color:var(--muted);font-weight:500;margin-left:6px;}
+  .kn-list{margin:0;padding:0;list-style:none;}
+  .kn-list li{position:relative;padding:8px 0 8px 16px;font-size:14px;line-height:1.75;
+    color:#2C3C32;border-bottom:1px dashed #E6EEE7;}
+  .kn-list li:last-child{border-bottom:0;}
+  .kn-list li::before{content:"";position:absolute;left:0;top:16px;width:6px;height:6px;
+    border-radius:50%;background:#7FBF97;}
+  .kn-empty{text-align:center;color:var(--muted);font-size:14px;padding:34px 0;}
+  mark{background:#FFF1B8;color:inherit;border-radius:3px;padding:0 1px;}
+
+  .hidden{display:none !important;}
+  .fade{animation:fade .3s ease;}
+  @keyframes fade{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+  @media (max-width:420px){
+    .wrap{padding-left:14px;padding-right:14px;}
+    .hero{padding:22px 18px 20px;}
+    .hero h1{font-size:22px;}
+    .panel{padding:18px 15px;}
+    .qcard{padding:18px 15px;}
+    .qtext{font-size:16px;}
+    .opt{font-size:14.5px;}
+    .quick{flex-direction:column;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== 视图：首页 ===== -->
+<div id="view-home" class="wrap fade">
+  <div class="hero">
+    <h1>中华民族共同体概论 · 刷题</h1>
+    <p>答完立刻知道对错，附知识清单。<br>选好范围，开始吧 👇</p>
+    <div class="stat">
+      <div><b>138</b>道题</div>
+      <div><b>5</b>种题型</div>
+      <div><b>10</b>个单元</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>① 选题型</h3>
+    <div class="chips" id="type-chips"></div>
+  </div>
+
+  <div class="panel">
+    <h3>② 选题量</h3>
+    <div class="chips" id="num-chips"></div>
+  </div>
+
+  <div class="panel">
+    <h3>③ 出题顺序</h3>
+    <div class="chips" id="ord-chips"></div>
+  </div>
+
+  <button class="start" id="btn-start">开始答题</button>
+  <div class="quick">
+    <button id="btn-know">📘 知识清单</button>
+    <button id="btn-book" class="hidden">🔖 错题本 · <span id="book-n">0</span></button>
+  </div>
+  <p class="tip">
+    <span class="tip-touch">提示：选择题点选项作答；多选题点“提交答案”；填空题输入后点提交；简答题先看参考要点再自评。</span>
+    <span class="tip-kbd">提示：选择题可用键盘 1-6 选项；多选题按回车或点“提交答案”；填空题输入后按回车提交；已答完按回车进入下一题。</span>
+  </p>
+</div>
+
+<!-- ===== 视图：答题 ===== -->
+<div id="view-quiz" class="hidden">
+  <div class="bar">
+    <div class="bar-in">
+      <div class="bar-top">
+        <span>第 <b id="cur">1</b> / <span id="total">20</span> 题</span>
+        <span id="score-live">已答对 0</span>
+      </div>
+      <div class="track"><div class="fill" id="fill"></div></div>
+    </div>
+  </div>
+  <div class="wrap" style="padding-top:6px;">
+    <div class="qcard" id="qcard"></div>
+    <button class="ghost" id="btn-quit">结束本组 · 看结果</button>
+  </div>
+</div>
+
+<!-- ===== 视图：结果 ===== -->
+<div id="view-result" class="wrap hidden">
+  <div class="score-card">
+    <div class="ring" id="ring"><span id="ring-p">0<i>%</i></span></div>
+    <h2 id="res-title">本组完成</h2>
+    <p id="res-sub"></p>
+  </div>
+  <div class="review" id="review"></div>
+  <button class="start" id="btn-again">再来一组</button>
+  <button class="ghost" id="btn-wrong" style="margin-top:10px;">只练错题</button>
+</div>
+
+<!-- ===== 视图：知识清单 ===== -->
+<div id="view-know" class="wrap hidden">
+  <div class="kn-head">
+    <button class="back" id="btn-back-home">← 返回刷题</button>
+    <h1>知识清单</h1>
+    <p>10 个单元 · 数字口诀　·　共 <b id="kn-count">0</b> 条</p>
+  </div>
+  <div class="kn-search">
+    <input id="kn-search" type="search" placeholder="搜索关键词，例如：多元一体、十二个必须、大一统">
+  </div>
+  <div id="kn-body"></div>
+  <p class="tip">注：知识清单与题库个别表述不一致时，以题库答案为准。</p>
+  <button class="ghost" id="btn-back-home2">返回刷题</button>
+</div>
+
+<script>
+/* ================== 数据 ================== */
+const DATA = [{"t":"single","no":1,"q":"“五个相” 是促进各民族交往交流交融的重要要求，下面不属于 “五个相” 的是","o":["相互尊重","相互欣赏","相互独立","相互学习"],"a":[2],"e":""},{"t":"single","no":2,"q":"（ ）深刻揭示了中华民族共同体的本质特征，是共同体的核心特质。","o":["四个与共","五个共同","五个相","十二个必须"],"a":[0],"e":""},{"t":"single","no":3,"q":"下列哪一项不属于黄河流域远古史前文明（）","o":["仰韶文化","半坡遗址","龙山文化","河姆渡文化"],"a":[3],"e":""},{"t":"single","no":4,"q":"中华民族共同体中，“多元” 指的是","o":["各民族在政治文化上的统一性","中华民族内部文化的多样性与丰富性","统一的国家政权","共同的价值理念"],"a":[1],"e":""},{"t":"single","no":5,"q":"中国共产党是中国工人阶级的先锋队，同时是","o":["中华民族先锋队","中国人民和中华民族的先锋队","少数民族的先锋队","农民阶级先锋队"],"a":[1],"e":""},{"t":"single","no":6,"q":"胡焕庸线体现了中华文明哪一特点","o":["农耕与草原文明并存融合","海洋文明独为主导","各地自然条件完全一致","全国人口分布均匀"],"a":[0],"e":""},{"t":"single","no":7,"q":"我国史前多个区域文化独立发展又相互交融，体现中华民族共同体的哪一特征","o":["一元孤立","多元一体","完全相同","相互隔绝"],"a":[1],"e":""},{"t":"single","no":8,"q":"上山、河姆渡、良渚、仰韶、红山等史前文化之间技术、器物、礼制互相传播，反映","o":["各区域文化毫无联系","各区域先民很早就开展交往交流交融","各地文明有高低优劣之分","中原文明单向输出，没有吸收其他文化"],"a":[1],"e":""},{"t":"single","no":9,"q":"邦国林立时代，良渚、石家河、河洛、南佐、红山等区域性古国并行发展，说明","o":["中华文明起源是单一起源","中华文明多地起源、多元发展","只有黄河流域才有文明","所有古国文化完全一致"],"a":[1],"e":""},{"t":"single","no":10,"q":"中华文明 “从分到和” 的发展趋势，对中华民族共同体形成的意义是","o":["造成族群永久分裂","各地文化互不影响","由分散逐步走向整合凝聚","阻碍统一国家形成"],"a":[2],"e":""},{"t":"single","no":11,"q":"二里头文化依靠以下哪一类载体实现跨区域的文化辐射，孕育早期华夏共同体","o":["成熟郡县制度","礼仪礼器","统一货币","儒学思想"],"a":[1],"e":""},{"t":"single","no":12,"q":"西周构建 “诸夏” 共同体的三套核心制度是","o":["皇帝制、郡县制、礼乐制","分封制、宗法制、礼乐制","内服、外服、行省制","军功爵制、分封制、科举制"],"a":[1],"e":""},{"t":"single","no":13,"q":"秦汉推行郡县制、中央直接任免地方官吏，这对共同体构建的核心价值是","o":["延续西周血缘自治传统","建立直达基层的统一治理秩序","承认地方政权独立自治","以礼乐为唯一治理手段"],"a":[1],"e":""},{"t":"single","no":14,"q":"西汉设置西域都护，主要意义在于","o":["标志西域正式纳入大一统治理体系，拓展共同体疆域","单纯进行商品贸易","废除当地原有习俗","在西域推行科举制度"],"a":[0],"e":""},{"t":"single","no":15,"q":"秦汉编户齐民制度，把不同族群民众纳入同一户籍管理体系，有利于","o":["族群隔绝，分而治之","在统一治理框架下推动各族交往交融","恢复分封制","瓦解大一统秩序"],"a":[1],"e":""},{"t":"single","no":16,"q":"永嘉之乱后北方人口大量南迁，也就是 “衣冠南渡”，这次人口迁徙最主要的历史价值是（）","o":["快速实现南北统一","推动江南开发，促进南北族群经济交往","直接消灭北方少数民族政权","彻底消除华夷之间的隔阂"],"a":[1],"e":""},{"t":"single","no":17,"q":"北魏孝文帝改革是中华民族交往交流交融史上的重要事件，它主要的作用是","o":["迅速统一全国","推动北方民族交融，拓展华夏认同","完全保留鲜卑旧俗","建立胡汉完全隔绝的治理模式"],"a":[1],"e":""},{"t":"single","no":18,"q":"魏晋南北朝时期，华夏共同体认同的核心标尺逐步转变为","o":["血缘族群","地域大小","文化认同","政权强弱"],"a":[2],"e":""},{"t":"single","no":19,"q":"唐太宗说 “自古皆贵中华，贱夷狄，朕独爱之如一”，体现的理念是","o":["华夷对立，严防边疆民族","华夷一家，平等包容的治理思想","只推崇中原汉族文化","强制边疆民族完全汉化"],"a":[1],"e":""},{"t":"single","no":20,"q":"下列哪一项史实，体现边疆文化融入内地中华文化","o":["胡旋舞、胡服在长安流行","焚书坑儒","罢黜百家，独尊儒术","修建长城隔绝内外"],"a":[0],"e":""},{"t":"single","no":21,"q":"唐朝在归附的边疆民族地区，保留原有部落首领、风俗的制度是","o":["郡县制","羁縻府州制度","分封制","行省制"],"a":[1],"e":""},{"t":"single","no":22,"q":"辽朝实行 “以国制治契丹，以汉制待汉人” 的制度是（）","o":["猛安谋克制","南北面官制","蕃汉分治制","行省制"],"a":[1],"e":""},{"t":"single","no":23,"q":"元朝大一统最突出的历史贡献是（ ）","o":["首次定都北京","实现中国历史上真正意义的多民族大一统疆域整合","推行行省制度只为管控汉族","完全照搬中原王朝制度"],"a":[1],"e":""},{"t":"single","no":24,"q":"“混一南北”的核心内涵是（ ）","o":["仅统一长江南北","打破南北长期割裂，实现疆域、民族、文化、治理的整体性统一","民族文化完全同化","南北经济完全一致"],"a":[1],"e":""},{"t":"single","no":25,"q":"元朝推行行省制度的最大共同体价值是（ ）","o":["加强君主专制","强化中央对辽阔疆域的统一治理，奠定后世大一统疆域格局","区分民族等级","分化地方权力"],"a":[1],"e":""},{"t":"single","no":26,"q":"明朝对中华民族共同体发展的最大历史定位是（ ）","o":["首次实现大一统","接续巩固多元一体大一统格局","完全开放对外通商","放弃边疆治理"],"a":[1],"e":""},{"t":"single","no":27,"q":"明朝巩固西南边疆、推进民族整合最重要的制度变革是（ ）","o":["行省制","改土归流（初步推行）","宣政院制度","土司世袭永久制"],"a":[1],"e":""},{"t":"single","no":28,"q":"明代推动中外汇通、中外文明交流最具代表性的国家行为是（ ）","o":["闭关锁国","郑和下西洋","丝绸之路开通","设立市舶司永久开放"],"a":[1],"e":""},{"t":"single","no":29,"q":"皇太极将族名改为满洲、改国号为大清，这一举措在民族治理上的意义是（）","o":["彻底割裂与女真历史的联系","整合东北族群，构建新的族群认同，为多民族王朝奠基","立即实现满汉完全平等","标志全国统一完成"],"a":[1],"e":""},{"t":"single","no":30,"q":"近代以来，中华民族面临前所未有的民族危机，这场危机的核心是（）","o":["国内各民族之间的战争","西方列强入侵，国家主权不断丧失，中华民族整体面临生存威胁","单纯的经济贫困问题","文化内部冲突"],"a":[1],"e":""},{"t":"single","no":31,"q":"“中华民族” 一词被广泛传播，民族整体意识快速高涨，和哪一事件关系最密切（）","o":["鸦片战争","甲午中日战争","八国联军侵华","抗日战争"],"a":[3],"e":""},{"t":"single","no":32,"q":"甲午战败之后，先进知识分子反思，提出 “保国、保种、保教”，这里的 “保种” 指（）","o":["保护某一个少数民族","保护包括国内各族在内的中华民族整体存续","保护传统农作物品种","保护传统手工业技艺"],"a":[1],"e":""},{"t":"single","no":33,"q":"近代救亡图存运动中，各民族民众共同投身抗争，这体现（）","o":["民族危机下，中华民族作为命运共同体的自觉","各民族诉求完全没有差别","各民族文化快速完全同化","国内民族矛盾彻底消失"],"a":[0],"e":""},{"t":"single","no":34,"q":"一大代表来自多个地区，并在会议上交流工作经验，这体现了民族团结中“六个相互”的哪些内容？","o":["相互了解","相互尊重","相互学习","以上都是"],"a":[3],"e":""},{"t":"single","no":35,"q":"抗日民族统一战线中强调“共同团结奋斗”的核心目的是？","o":["增强中华民族凝聚力以抵御外侮","实现经济自给自足","推动文化同化政策","依赖国际援助力量"],"a":[0],"e":""},{"t":"single","no":36,"q":"抗日民族统一战线成功的关键因素之一在于？","o":["坚持民族团结作为战胜侵略的基石","忽视内部矛盾以维持表面和谐","完全依赖国民党领导","推动单一文化政策"],"a":[0],"e":""},{"t":"single","no":37,"q":"新中国成立后确立的，保障少数民族聚居地方当家作主的基本政治制度是（）","o":["人民代表大会制度","人民代表大会制度","基层群众自治制度","多党合作和政治协商制度"],"a":[1],"e":""},{"t":"single","no":38,"q":"我国社会主义新型民族关系的内容是（）","o":["平等、团结、互助、和谐","自由、平等、公正、法治","爱国、敬业、诚信、友善","团结、奋斗、繁荣、共生"],"a":[0],"e":""},{"t":"single","no":39,"q":"新时代党的民族工作的主线是（）","o":["优先发展少数民族经济","铸牢中华民族共同体意识","保护少数民族文化不受交流","扩大民族区域自治范围"],"a":[1],"e":""},{"t":"single","no":40,"q":"“各民族像石榴籽一样紧紧抱在一起”形象体现的是（）","o":["各民族相互隔离、独立发展","各民族紧密团结、休戚与共","各民族没有文化差别","少数民族优先享有特殊权利"],"a":[1],"e":""},{"t":"single","no":41,"q":"铸牢中华民族共同体意识，根本方向是（）","o":["维护国家统一、民族团结","强化族群差异，突出民族界限","照搬国外民族治理模式","只重视经济发展，弱化思想认同"],"a":[0],"e":""},{"t":"single","no":42,"q":"人类命运共同体理念根植于中华文明哪一核心理念（）","o":["弱肉强食、零和博弈","天下大同、协和万邦","封闭排他、独善其身","文明优劣、文明霸权"],"a":[1],"e":""},{"t":"single","no":43,"q":"中国式现代化创造的人类文明新形态，内在包含（）","o":["中华民族共同体文明，追求各民族和谐团结，同时倡导世界文明平等共生","单一民族文明","照搬西方现代化文明模式","文明高低等级论"],"a":[0],"e":""},{"t":"multi","no":1,"q":"贵州脱贫攻坚、县县通高速、村村通公路、易地搬迁、乡村振兴，从来不是某一个民族的单独成就，而是各族干部群众同心协力、互帮互助、共建共享的结果。","o":["这体现出共同体的本质：一荣俱荣、一损俱损，谁也离不开谁","这些成就不是某一个民族的单独成就","国家给各民族托底才能实现共同富裕","成就是各族干部群众同心协力奋斗的结果"],"a":[0,1,3],"e":""},{"t":"multi","no":2,"q":"新时代党的民族工作的根本遵循 “十二个必须” 包含以下哪些内容","o":["必须从中华民族伟大复兴战略高度把握新时代党的民族工作的历史方位","必须以铸牢中华民族共同体意识为新时代党的民族工作主线","必须正确把握中华民族共同体意识和各民族意识的关系","必须坚持各民族优先发展，不用兼顾整体利益"],"a":[0,1,2],"e":""},{"t":"multi","no":3,"q":"中华民族共同体理论植根于中华优秀传统文化，下列属于传统文化中共同体思想资源的有（）","o":["大一统理念","天下一家、协和万邦","多元一体的历史传统","非此即彼的族群对立观念"],"a":[0,1,2],"e":""},{"t":"multi","no":4,"q":"夏商周天下秩序的特点包括","o":["共主间接治理","方国、诸侯自主性较强","依靠礼乐文化凝聚","中央直接任免地方官吏"],"a":[0,1,2],"e":""},{"t":"multi","no":5,"q":"下列关于西周礼乐制度作用说法正确的有","o":["规范贵族等级与交往礼仪","塑造诸夏共同文化心理","是维系共同体的文化纽带","实现全国统一户籍管理"],"a":[0,1,2],"e":""},{"t":"multi","no":6,"q":"秦汉经济举措推动共同体凝聚，原因在于","o":["统一货币、度量衡消除流通壁垒","修建驰道、水利，打通内地边疆联系","关市贸易促成农牧族群经济依存","禁止边疆和内地开展物资交换"],"a":[0,1,2],"e":""},{"t":"multi","no":7,"q":"秦汉时期，促成汉人群体逐步形成的条件包括","o":["书同文，拥有共同文字","大一统国家框架、统一法律秩序","儒学逐步成为主流价值","长期杂居、人口迁徙与族际通婚"],"a":[0,1,2,3],"e":""},{"t":"multi","no":8,"q":"下列关于魏晋南北朝时期中华民族共同体发展的说法，正确的是（）","o":["这是大一统秩序瓦解后，各民族在冲突迁徙中磨合交融的过渡阶段","分裂格局下，各族通过多维度互动，不断打破族群壁垒","为后世 “华夷一家” 的大一统多民族国家奠定基础","分裂状态完全阻碍了各民族之间的交流往来"],"a":[0,1,2],"e":""},{"t":"multi","no":9,"q":"魏晋南北朝社会层面民族交融的表现包括（）","o":["胡汉交错杂居","族际通婚增多","衣食住行风俗互相借鉴","共同体纽带从血缘部族转向地域社会关系"],"a":[0,1,2,3],"e":""},{"t":"multi","no":10,"q":"魏晋南北朝文化双向交融，推动华夏认同拓展的史实有（）","o":["经学、玄学、佛道多元思想并存交融","少数民族统治者学习儒家礼乐、追求华夏正统","胡族文化习俗传入中原，文化交流不是单向同化","传统严格的华夷之别观念松动，萌生 “华夷一家” 思想"],"a":[0,1,2,3],"e":""},{"t":"multi","no":11,"q":"隋唐时期，能够体现多民族经济交融、巩固共同体经济纽带的有","o":["大运河贯通南北物资交流","陆上丝绸之路商贸繁荣","长安、广州成为多族群商贸城市","闭关锁国，禁止和边疆往来"],"a":[0,1,2],"e":""},{"t":"multi","no":12,"q":"隋唐文化兼容并蓄，多元文化共振的表现包括","o":["儒、释、道并行发展","文成公主入藏，中原文化传入吐蕃","胡乐、胡食传入中原，丰富内地社会生活","只允许汉族文化传播，排斥其他文化"],"a":[0,1,2],"e":""},{"t":"multi","no":13,"q":"下列史实反映唐朝多族群共同参与国家治理的是","o":["推行三省六部制，全国统一行政体系","任用阿史那社尔、高仙芝等少数民族贵族担任高官","羁縻府州由边疆部族首领受朝廷册封管理地方","禁止少数民族进入长安定居"],"a":[0,1,2],"e":""},{"t":"multi","no":14,"q":"辽宋夏金各政权 “制度互鉴” 的表现有（）","o":["辽设南北面官，南面官沿用唐三省州县制度","西夏仿照唐宋设立中书、枢密等中央机构","金朝占领中原后学习唐宋官制，后期推行科举","宋朝照搬契丹官制改革中枢"],"a":[0,1,2],"e":""},{"t":"multi","no":15,"q":"榷场贸易带来的影响包括（）","o":["南北物资互通，宋朝输出丝绸、茶叶、瓷器","农耕与游牧经济互补，技术双向流动","兴废受战争影响，战争爆发榷场就关闭","民间可以不受官府管控自由跨境贸易"],"a":[0,1,2],"e":""},{"t":"multi","no":16,"q":"辽、西夏、金文化认同的表现有（）","o":["尊孔、修建孔庙，翻译儒家典籍","创制本民族文字，借鉴汉字结构","君主研读儒家经典，争夺华夏正统","完全排斥中原文化，拒绝学习儒学"],"a":[0,1,2],"e":""},{"t":"multi","no":17,"q":"元朝实现“混一南北、天下一统”的历史意义包括（ ）","o":["结束辽、宋、夏、金长期多政权对峙分裂局面","实现边疆与中原整体纳入统一中央政权治理","推动草原文明、农耕文明深度交融整合","极大推动中华民族整体性发展"],"a":[0,1,2,3],"e":""},{"t":"multi","no":18,"q":"元朝促进多民族交融、推动共同体发展的举措有（ ）","o":["大一统疆域治理，打破地域壁垒","水陆交通全面贯通，促进人口流动交往","多元文化并存、兼容并蓄","强制统一民族风俗"],"a":[0,1,2],"e":""},{"t":"multi","no":19,"q":"下列哪些地区是在元朝首次正式纳入中央王朝直接管辖的（ ）","o":["西藏","澎湖、琉球（台湾地区）","中原地区","关中地区"],"a":[0,1],"e":""},{"t":"multi","no":20,"q":"明朝巩固中华民族大一统格局的举措包括（ ）","o":["完善内地与边疆治理体系，稳定南北疆域","在西南地区推行改土归流，强化中央管辖","加强对东北、西北、西南边疆的经营","延续“因俗而治”的传统民族治理智慧"],"a":[0,1,2,3],"e":""},{"t":"multi","no":21,"q":"下列属于明朝中外汇通、文明互鉴的历史事实有（ ）","o":["郑和下西洋，联通亚非多国","中外商贸、技术、文化交流频繁","西方传教士东来，中西科技文化初次深度交汇","全面禁止一切海外往来"],"a":[0,1,2],"e":""},{"t":"multi","no":22,"q":"清朝对西藏采取册封达赖、班禅，设置驻藏大臣，金瓶掣签等措施，作用包括（）","o":["强化中央对西藏的主权管辖","稳定西藏地方秩序","促进西藏与内地经济文化交流","消除民族差异，改变藏族所有风俗习惯"],"a":[0,1,2],"e":""},{"t":"multi","no":23,"q":"清前中期奠定中华民族格局的表现有（）","o":["奠定现代中国版图的基础","建立一套因地制宜的边疆民族治理制度","各民族在统一国家内长期互动，形成多元一体格局","国内各民族之间再也没有矛盾冲突"],"a":[0,1,2],"e":""},{"t":"multi","no":24,"q":"下列哪些史实推动了中华民族意识的觉醒（）","o":["鸦片战争，国门被列强打开","甲午战争，民族危机急剧加深","辛亥革命，提出五族共和","全民族抗日战争"],"a":[0,1,2,3],"e":""},{"t":"multi","no":25,"q":"关于 “五族共和” 说法正确的有（）","o":["提出汉、满、蒙、回、藏五族一体","承认国内多民族共同组成中国","是近代中华民族共同体思想重要发展","主张取消各民族文化习俗差异"],"a":[0,1,2],"e":""},{"t":"multi","no":26,"q":"近代民族危机带来的历史影响包括（）","o":["冲击传统天下观念","催生整体的中华民族认同","促进国内各民族交往交流交融","使国人意识到中华民族是休戚与共的命运共同体"],"a":[0,1,2,3],"e":""},{"t":"multi","no":27,"q":"中国共产党成立初期，各民族先进分子在推动革命进程中展现出以下哪些共同特点","o":["坚定的马克思主义信仰","注重将马克思主义与中国实际结合","深厚的家国情怀与民族共同体意识","推动民族地区革命工作"],"a":[0,1,2,3],"e":""},{"t":"multi","no":28,"q":"新中国成立，为中华民族共同体带来的历史性变革包括（）","o":["彻底结束旧中国民族压迫、民族歧视的历史","实现各民族法律上一律平等","废除旧的民族剥削压迫制度","消除各民族之间所有差异"],"a":[0,1,2],"e":""},{"t":"multi","no":29,"q":"国家支持民族地区发展，推动各民族共同繁荣，有利于（）","o":["促进各民族交往交流交融","铸牢中华民族共同体意识","巩固统一多民族国家","弱化中华民族整体认同"],"a":[0],"e":""},{"t":"multi","no":30,"q":"新时代铸牢中华民族共同体意识，要不断增强各族人民的（）","o":["对伟大祖国的认同","对中华民族的认同","对中华文化的认同","对中国共产党、中国特色社会主义的认同"],"a":[0,1,2,3],"e":""},{"t":"multi","no":31,"q":"新时代推动中华民族共同体建设的实践路径包括（）","o":["促进各民族广泛交往、全面交流、深度交融","推动民族地区高质量发展，促进共同富裕","传承弘扬中华优秀文化，建设中华民族共有精神家园","坚决防范和抵制各种分裂思想与错误思潮"],"a":[0,1,2,3],"e":""},{"t":"multi","no":32,"q":"人类文明新形态与中华民族共同体之间的联系，说法正确的有（）","o":["中华民族共同体是人类文明新形态在中国多民族内部的生动实践","中华民族“多元一体”的文明实践，为世界处理族群关系提供借鉴","二者都反对对立、分裂、霸权思维","中华民族共同体建设经验，完全可以直接照搬给所有国家"],"a":[0,1,2],"e":""},{"t":"multi","no":33,"q":"人类命运共同体倡导的文明观包括（）","o":["文明没有高低、优劣之分","尊重各国自主选择的发展道路","坚持文明对话，化解文明冲突","以文明交流超越文明隔阂"],"a":[0,1,2,3],"e":""},{"t":"judge","no":1,"q":"中华文明是农耕文明、草原文明、海洋文明融聚一体的复合型文明。","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":2,"q":"“一体” 是各民族在政治、文化层面的共同性和统一性。","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":3,"q":"中华民族迎来了从站起来、富起来、强起来的伟大飞跃。","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":4,"q":"夏商周时期的华夏共同体是文化性的共同体，不是后世中央集权式政治共同体。","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":5,"q":"秦汉确立的大一统范式，成为后世中华民族共同体发展重要的历史传统。","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":6,"q":"魏晋南北朝虽然政权分裂，但各民族之间交往交流交融持续推进。（）","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":7,"q":"魏晋南北朝的文化交融是双向的，少数民族学习汉文化，胡文化也传入中原。（）","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":8,"q":"华夏共同体的内涵在魏晋南北朝不断拓展，包容度不断提升。（）","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":9,"q":"民族交融是一个快速、平稳的过程，当时已经不存在族群隔阂。（）","o":["对","错"],"a":[1],"e":""},{"t":"judge","no":10,"q":"辽、金帝王研读儒家经典，甚至自称 “中国”，和宋朝争夺华夏正统。（）","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":11,"q":"宋辽、宋夏边境地区汉人与少数民族杂居，存在习俗互学、民间通婚现象。（）","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":12,"q":"近代中华民族救亡解放斗争中，帝国主义势力刻意制造民族隔阂，企图分裂我国各民族。","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":13,"q":"中华民族独立解放的历史证明，各民族各自单独开展斗争，就能实现民族救亡。","o":["对","错"],"a":[1],"e":""},{"t":"judge","no":14,"q":"先锋队在民族解放革命实践中，坚持民族平等，推动打破旧时代的民族压迫与隔阂，促进中华民族共同体凝聚。","o":["对","错"],"a":[0],"e":""},{"t":"judge","no":15,"q":"铸牢中华民族共同体意识，就是要弱化各民族自身的特色文化。","o":["对","错"],"a":[1],"e":""},{"t":"judge","no":16,"q":"新时代中华民族共同体建设，既要抓好物质建设，也要抓好精神建设。","o":["对","错"],"a":[0],"e":""},{"t":"fill","no":1,"q":"春秋战国时期，边缘族群主动学习华夏礼乐制度并融入华夏，这一历史现象被称为________。","o":[],"a":[],"ans":"大夷之功","e":""},{"t":"fill","no":2,"q":"魏晋南北朝，各族统治者借鉴中原制度，形成______共治的制度共同体雏形。","o":[],"a":[],"ans":"胡汉","e":"","alts":["胡汉共治"]},{"t":"fill","no":3,"q":"魏晋南北朝，华夏认同不再局限于血缘，______认同成为纳入华夏共同体的核心标尺，拓宽了华夏共同体的包容范围。","o":[],"a":[],"ans":"文化","e":"","alts":["文化认同"]},{"t":"fill","no":4,"q":"魏晋南北朝时期的民族交融，为后世______的大一统多民族国家奠定基础。","o":[],"a":[],"ans":"华夷一家","e":""},{"t":"fill","no":5,"q":"隋唐秉持________的理念，不再简单区分华夷，推动多民族共处。","o":[],"a":[],"ans":"华夷一家","e":""},{"t":"fill","no":6,"q":"隋唐________贯通南北，促进南北物资、人口流动，加强国内各区域族群联系。","o":[],"a":[],"ans":"大运河","e":""},{"t":"fill","no":7,"q":"唐太宗被西北各族尊称为________，是 “四海一家” 政治认同的体现。","o":[],"a":[],"ans":"天可汗","e":""},{"t":"fill","no":8,"q":"隋唐文化以中华文化为主干，吸收各民族文化，呈现________的特点。","o":[],"a":[],"ans":"兼容并蓄","e":"","alts":["兼收并蓄"]},{"t":"fill","no":9,"q":"元朝设立________管理全国佛教事务并统辖西藏，标志西藏正式纳入中国版图。","o":[],"a":[],"ans":"宣政院","e":""},{"t":"fill","no":10,"q":"元朝设立________，管理澎湖和琉球（今台湾），强化对东南边疆管辖。","o":[],"a":[],"ans":"澎湖巡检司","e":""},{"t":"fill","no":11,"q":"元朝________制度，奠定了中国省制的开端，强化大一统疆域治理体系。","o":[],"a":[],"ans":"行省","e":"","alts":["行省制"]},{"t":"fill","no":12,"q":"元朝实现了________与农耕文明的深度整合，推动中华民族多元一体格局深化发展。","o":[],"a":[],"ans":"草原文明","e":""},{"t":"fill","no":13,"q":"明朝民族治理的核心原则是________、因俗而治。","o":[],"a":[],"ans":"华夷一家","e":""},{"t":"fill","no":14,"q":"明代承接元、宋历史积淀，进一步________中华民族多元一体格局。","o":[],"a":[],"ans":"巩固和深化","e":"","alts":["巩固深化"]},{"t":"fill","no":15,"q":"1840 年________，是中国近代史开端，中华民族开始遭遇外来的民族危机。","o":[],"a":[],"ans":"鸦片战争","e":""},{"t":"fill","no":16,"q":"甲午中日战争战败后，________危机空前加深，极大刺激国人，推动民族意识觉醒。","o":[],"a":[],"ans":"民族","e":""},{"t":"fill","no":17,"q":"________战争时期，中华民族整体意识达到空前高度，各族人民团结共御外侮。","o":[],"a":[],"ans":"抗日","e":"","alts":["抗日战争"]},{"t":"fill","no":18,"q":"在民族危亡的背景下，传统天下观逐步解体，近代________观念逐步形成。","o":[],"a":[],"ans":"民族国家","e":"","alts":["近代民族国家"]},{"t":"fill","no":19,"q":"中华民族共同体的四个与共：休戚与共、荣辱与共、______、命运与共。","o":[],"a":[],"ans":"生死与共","e":""},{"t":"short","no":1,"q":"中华民族是你归你、我归我的民族“大拼盘”。这种观点是否正确？请你谈谈对这句话的理解。","o":[],"a":[],"ref":"中华民族绝对不是56个民族的简单拼凑叠加。数千年的交往交流交融已经把各民族的命运牢牢绑定，经济上相互依存、文化上兼收并蓄、血缘上相互渗透，形成了你中有我、我中有你、谁也离不开谁的命运共同体，这就是我们熟知的中华民族大家庭。2018年3月，十三届全国人大一次会议正式将“中华民族”写入宪法，确立了中华民族的崇高法律地位。党的十八大以来，以习近平同志为核心的党中央用“大家庭”“石榴籽”的精妙比喻，清晰点明中华民族与各民族的关系，从根本上否定了“拼盘”式的错误认知，为我们正确认识中华民族奠定了思想根基。","e":""},{"t":"short","no":2,"q":"简述 “五个共同” 的内涵。","o":[],"a":[],"ref":"各民族共同团结奋斗、共同繁荣发展，共同建设伟大祖国，共同创造美好生活，同心实现中华民族伟大复兴。","e":""},{"t":"short","no":3,"q":"简述新时代民族工作需要正确把握的 “四对关系”","o":[],"a":[],"ref":"①共同性和差异性的关系； ②中华民族共同体意识和各民族意识的关系； ③中华文化和各民族文化的关系； ④物质和精神的关系。","e":""},{"t":"short","no":4,"q":"简述各民族政治、经济、文化、社会四个方面的共同性。","o":[],"a":[],"ref":"①政治共同性：古代大一统传统，历经近代救亡图存，在中国共产党百年奋斗历程中不断凝聚；②经济共同性：民族走廊处于地理过渡带，多种生计互补，商贸互通，各民族共同开发，经济相互依存；③文化共同性：各民族文化长期互鉴融通，相互学习服饰、音乐、习俗；④社会共同性：大杂居、小聚居、交错居住，长期迁徙、通婚、经贸往来，形成共同社会特征，共同推动社会进步。各民族休戚与共，形成中华民族命运共同体。","e":""},{"t":"short","no":5,"q":"设立自治区、自治州、自治县（旗），实行民族区域自治，如何促进中华民族团结进步？","o":[],"a":[],"ref":"实行民族区域自治，保障少数民族管理本民族地方事务的自治权利；尊重少数民族的民族文化与特色；推动民族地区经济社会发展，缩小区域差距；巩固平等团结互助和谐的社会主义民族关系，促进各民族平等团结、共同繁荣，推动中华民族共同体建设。","e":""},{"t":"short","no":6,"q":"如何理解中华民族 “多元一体”？","o":[],"a":[],"ref":"“多元” 指中华民族内部各民族文化、习俗的多样性、丰富性；“一体” 指各民族在政治、文化等方面拥有共同性、统一性。各民族不是相互隔绝的孤岛，共同开拓、书写、创造、缔造、守护中华文明，形成多元一体的中华民族。","e":""},{"t":"short","no":7,"q":"简述中华文明的四个基本特性，并说明这些特性如何支撑中华民族共同体形成。","o":[],"a":[],"ref":"①史前连续性：人类与文化基因代代传承，维系中华民族共同文化根脉； ②创新发展：先民不断创新农耕、制陶、礼制等技术，持续丰富共同文明成果； ③开放包容：内部互通互融，兼收外来文化，不断丰富中华文明内涵； ④从分到和：众多邦国逐步整合，走向统一，推动各区域凝聚为共同体。 四大特性共同维系中华文明绵延发展，推动中华民族共同体不断形成发展。","e":""},{"t":"short","no":8,"q":"谈谈中华文明 “从分到和” 的发展趋势对中华民族共同体形成的作用。","o":[],"a":[],"ref":"史前时期邦国林立，各地文化分散发展，但持续交流融合；之后夏商周逐步整合，走向早期王国统一。中华文明由分散不断走向整合，让不同区域、不同族群逐步凝聚在一起，形成共同的文明记忆与文化联系，推动中华民族共同体不断凝聚发展。","e":""},{"t":"short","no":9,"q":"相比商代内服外服制，西周分封宗法礼乐体系对华夏共同体的凝聚作用有何进步？","o":[],"a":[],"ref":"不再仅仅依靠武力与盟会维持臣服；以分封划定政治格局、宗法规范血缘秩序、礼乐统一文化标准，纽带更稳定，诸夏群体意识更清晰。","e":""},{"t":"short","no":10,"q":"和西周分封制相比，秦汉郡县制整合共同体的逻辑有什么不同？","o":[],"a":[],"ref":"分封依靠血缘宗法、间接自治；郡县制官吏中央任免，国家依靠法令直达基层，以统一制度直接整合疆域内民众。","e":""},{"t":"short","no":11,"q":"魏晋南北朝时期，民族交往交流交融从哪四个维度推动中华民族共同体发展？","o":[],"a":[],"ref":"①政治秩序：分立政权探索胡汉共治，形成制度共同体雏形，各族共享中原治理范式； ②经济联系：人口流动、农牧互补，区域性经济纽带形成，各族形成经济依存； ③社会交往：杂居通婚、风俗互鉴，共同体由血缘部族共同体转向地域社会共同体； ④文化认同：多元文化双向交融，文化认同成为华夏认同核心标准，萌发华夷一家思想。","e":""},{"t":"short","no":12,"q":"有人说：“魏晋南北朝是分裂乱世，不利于中华民族发展。” 请结合材料，从中华民族共同体的角度谈谈你的理解。","o":[],"a":[],"ref":"这个看法是片面的。魏晋南北朝虽然政权长期分裂、战乱不断，但这是中华民族共同体磨合交融的重要过渡阶段。大规模人口迁徙让各族杂居共处，在政治、经济、社会、文化多层面持续互动，不断打破族群壁垒；华夏认同不再以血缘为标准，文化认同成为核心，拓展了华夏共同体的内涵，萌生 “华夷一家” 的观念，推动中华民族包容发展，为隋唐大一统多民族国家的巩固和发展奠定了坚实基础。","e":""},{"t":"short","no":13,"q":"结合本课所学，说说隋唐时期哪些举措与现象推动了中华民族共同体的发展？","o":[],"a":[],"ref":"①政治上：内地推行三省六部、州县制，建立统一行政秩序；边疆实行羁縻府州，设安西、北庭都护府，因地制宜治理；任用各族精英入朝为官，各族共理天下。 ②经济上：大运河、丝绸之路打通交通商贸，内地、草原、西域经济互通，形成经济依存关系。 ③社会层面：长安等城市各族杂居、跨族群通婚，日常交往密切。 ④文化上：秉持 “华夷一家”，文化兼容并蓄，中原与边疆文化双向交流，增强文化认同。","e":""},{"t":"short","no":14,"q":"阅读材料，回答问题。 材料一：“自古皆贵中华，贱夷狄，朕独爱之如一。” ——《资治通鉴》（唐太宗） 西北诸蕃君长诣阙，请上号为天可汗。材料二：唐兴，初未暇于四夷，自太宗平突厥，西北诸蕃及蛮夷稍稍内属，即其部落列置州县。其大者为都督府，以其首领为都督、刺史，皆得世袭。虽贡赋版籍，多不上户部，然声教所暨，皆边州都督、都护所领，著于令式。——《新唐书・地理志》材料三：长安城中，胡商、突厥、吐蕃、粟特人杂居各坊；胡旋舞、胡服、胡饼流行于民间。文成公主入吐蕃，带去经书、医药、工匠；中原的丝绸、茶叶沿丝路运往西域，西域物产传入内地。请回答：（1）材料一中唐太宗提出怎样的民族理念？“天可汗” 称号反映了什么政治认同？（2）根据材料二，概括唐朝管理边疆民族地区的制度，并说说这一制度的特点。（3）综合三则材料，概括隋唐时期民族交往交流交融的表现，谈谈对中华民族共同体发展的意义。","o":[],"a":[],"ref":"理念：华夷一家，不歧视边疆各族，对中华与夷狄同等看待。 认同：边疆各族承认唐太宗是共同君主，认可唐王朝是多民族共有的大一统政权，体现 “四海一家” 的共同体认同。 （2）制度：羁縻府州制度。特点：保留原有部落，任用本民族首领管理；尊重当地习俗，不强行内地化；在唐朝大一统版图管辖之下。 （3）表现：各族民众杂居共处，商贸往来频繁；中原与边疆文化互相学习，双向交融。 意义：加深各民族之间经济、文化、政治联系，增强大一统国家向心力，推动古代中华民族多元一体格局走向繁荣。","e":""},{"t":"short","no":15,"q":"简述辽宋夏金时期民族交融的主要表现。","o":[],"a":[],"ref":"①制度：辽夏金学习中原官制，保留本民族制度，制度互鉴； ②经济：农耕、游牧经济互补，榷场促进物资、技术交流； ③社会：人口迁徙、边境杂居、通婚，生活习俗互相学习； ④文化：各政权共尊儒学，借鉴汉字创制民族文字，共享华夏文明，争夺华夏正统。","e":""},{"t":"short","no":16,"q":"材料分析：辽宋夏金虽然政权并立、时有战争，但 “制度互鉴、经济互补、族群交融、文化同源”，共同推动中华民族多元一体格局发展。辽、夏、金借鉴中原制度，保留本民族旧俗；各政权在边境开设榷场开展贸易；人口流动、杂居通婚十分普遍；辽、西夏、金尊孔崇儒，创制文字多借鉴汉字，各方政权都争夺华夏正统。 问题： （1）根据材料并结合所学，概括辽宋夏金时期 “制度互鉴” 的特点。 （2）如何理解辽宋夏金政权对峙时期，依旧推动中华民族多元一体格局发展？","o":[],"a":[],"ref":"特点：学习借鉴唐宋中原制度；同时保留本民族传统习俗；一国多制；各政权都以儒家正统构建自身统治合法性。 （2）虽然政权之间战争不断、政权并立。但政治上制度互相借鉴；经济上通过榷场实现经济互补，技术互通；社会层面人口流动、杂居通婚促进习俗交融；文化上共尊儒学，共享华夏文明体系。各民族之间交流持续加深，推动中华民族多元一体格局不断发展。","e":""},{"t":"short","no":17,"q":"简述元朝“混一南北、大一统”的历史内涵。","o":[],"a":[],"ref":"疆域大一统：结束多政权并立，实现中原、草原、西域、西藏、江南全域统一，形成空前辽阔的大一统版图。 治理大一统：创立行省制、宣政院、澎湖巡检司等制度，实现边疆与内地一体化治理。 民族交融大一统：打破南北地域隔阂、农牧文明壁垒，各民族大规模迁徙、交往、交流、交融。 格局深化：极大推进中华民族多元一体格局，为明清大一统格局奠定基础。","e":""},{"t":"short","no":18,"q":"材料： 明朝承接历代王朝治理传统，对内稳定疆域、调适民族政策，在西南推行治理改革，尊重边疆民族习俗，维系边疆安定；对外派遣船队远航海外，联通多国、通商互市，推动中外文明互通互鉴，持续巩固统一多民族国家格局，实现中华民族共同体的接续发展。 问题1：结合材料，概括明朝中华民族共同体发展的两大主线。 问题2：如何理解“明朝是中华民族共同体的接续巩固时期”？","o":[],"a":[],"ref":"问题1参考答案： ①对内巩固整合：继承大一统传统，完善边疆治理，推行改土归流，坚持因俗而治，促进各民族交融，稳固多元一体国家格局。 ②对外交流互通：通过郑和下西洋、中外商贸文化往来，实现中外汇通、文明互鉴，展现中华文明包容性，推动中华民族文明持续发展。 问题2参考答案： ①历史接续性：承接宋元大一统格局，延续中华“大一统、华夷一家”治理理念，保持中华文明发展连续性。 ②疆域治理巩固：强化西南、东北边疆治理，推进改土归流，加强中央对少数民族地区管辖。 ③民族关系稳固：坚持因俗而治、包容共治，促进各民族和睦共生、深度交融。 ④文明开放接续：积极开展中外交流，文明互通互鉴，丰富中华民族文化内涵，稳固多元一体共同体格局。","e":""},{"t":"short","no":19,"q":"列举清朝前期治理西藏的主要措施，并简要说明这些措施对中华民族共同体的意义。","o":[],"a":[],"ref":"措施：①顺治册封 “达赖喇嘛”；②康熙册封 “班禅额尔德尼”；③雍正设置驻藏大臣，代表中央管理西藏；④确立金瓶掣签制度，转世灵童须报请中央批准。 共同体意义：强化中央对西藏的主权，稳定地方秩序，促进西藏与内地经济文化交流，推动藏汉等民族交往交流交融，巩固统一多民族国家。","e":""},{"t":"short","no":20,"q":"为什么说清前中期巩固统一多民族国家的举措，底定了中华民族多元一体格局？","o":[],"a":[],"ref":"①疆域层面：清朝统一台湾、平定边疆叛乱，稳定东北、西北、西南边疆，奠定现代中国版图基础，众多民族共处于统一疆域之内； ②制度层面：采用册封、驻藏大臣、伊犁将军、理藩院等因地制宜的多元治理体系，落实中央主权，包容不同民族习俗； ③民族层面：各民族在统一国家中迁徙杂居、互通商贸、文化互鉴，形成 “多元一体” 的中华民族格局，为后世中华民族共同体打下历史根基。","e":""},{"t":"short","no":21,"q":"为什么说民族危亡的历史进程，推动了中华民族共同体意识的形成？","o":[],"a":[],"ref":"①外来侵略威胁整个国家疆域与境内所有民族的生存，各族面临共同的敌人与共同危难； ②危机打破地域、族群隔阂，汉、满、蒙、回、藏等各族民众共同参与救亡运动，在抗争中加深彼此联结； ③国人逐步跳出传统天下观，认识到中国是多民族共同组成的国家，各族休戚与共、命运一体； ④救亡实践催生 “中华民族” 整体认同，推动中华民族共同体意识走向自觉。","e":""},{"t":"short","no":22,"q":"为什么说先锋队的领导是实现中华民族独立与解放、凝聚中华民族共同体的根本保证？","o":[],"a":[],"ref":"近代中国各民族共同遭受外来侵略与封建压迫，民族危机深重。先锋队始终站在民族救亡最前列，以民族独立、人民解放为奋斗目标，打破旧的民族隔阂与压迫体系，团结国内各民族共同投身反帝反封建斗争；在革命实践中倡导各民族一律平等，尊重少数民族的权利，把分散的各族力量凝聚为整体，构建休戚与共的命运联系，带领中华民族摆脱压迫、赢得民族独立，奠定中华民族共同体存续与发展的政治基础。","e":""},{"t":"short","no":23,"q":"材料分析：近代以来，帝国主义不断侵略瓜分中国，制造民族矛盾，企图分裂我国各民族。在中华民族危亡之际，先锋队提出团结各族人民共同救亡图存的主张，在革命根据地推行民族平等政策，动员汉族、蒙古族、回族、壮族、苗族等各族群众共同参加革命斗争。各族儿女并肩作战，共同抵御外敌，反抗压迫，最终实现中华民族独立与人民解放。 问题：结合材料，分析中华民族独立解放进程，对铸牢中华民族共同体意识有怎样的历史意义？","o":[],"a":[],"ref":"1. 救亡斗争强化整体民族认同：面对共同外敌，各民族在并肩抗争中，突破地域、族群隔阂，形成 “中华民族是一个整体” 的共同体认知，认识到各民族命运紧密相连，一荣俱荣、一损俱损。 2. 确立民族平等的共同体原则：先锋队在革命实践中反对民族压迫与民族分裂，主张各民族一律平等，为中华民族共同体确立平等团结的基本准则。 3. 凝聚共同奋斗的共同体力量：各族群众共同参与民族解放事业，形成共同的革命记忆，夯实中华民族共同体的群众基础。 4. 捍卫统一的多民族国家格局：粉碎外来势力分化离间各民族、分裂国家的图谋，维护了统一多民族国家疆域完整，为当代中华民族共同体的存续发展筑牢国家根基。","e":""},{"t":"short","no":24,"q":"为什么说新中国的诞生，开辟了中华民族共同体发展的新纪元？","o":[],"a":[],"ref":"新中国成立推翻了压迫各民族的旧制度，废除民族压迫与歧视，确立各民族一律平等；建立民族区域自治制度，保障少数民族当家作主；构建起平等团结互助和谐的新型民族关系；在国家统一前提下推动各民族交往交流交融，凝聚起中华民族整体力量，开启各民族共同当家、共同发展的新时代。","e":""},{"t":"short","no":25,"q":"材料分析：新中国成立后，国家废除旧时代压迫少数民族的制度，在少数民族聚居地区实行民族区域自治，大力支持民族地区发展交通、教育、医疗事业。各族人民共同参与国家建设，在互帮互助中加深了解，形成休戚与共的民族大家庭。 问题：结合材料，谈谈新中国采取的民族举措如何夯实中华民族共同体的基础。","o":[],"a":[],"ref":"1. 废除旧的民族压迫制度，实现各民族一律平等，奠定共同体的制度前提。 2. 实行民族区域自治，保障少数民族自主管理本民族内部事务，维护国家统一与民族团结。 3. 扶持民族地区经济社会发展，缩小发展差距，实现各民族共同繁荣。 4. 促进各民族交往交流交融，增进民族情感，构筑休戚与共的中华民族大家庭。","e":""},{"t":"short","no":26,"q":"新时代为什么要把铸牢中华民族共同体意识作为民族工作主线？","o":[],"a":[],"ref":"新时代把铸牢中华民族共同体意识作为民族工作主线，是因为它是维护国家统一和民族团结的根本保障，是实现中华民族伟大复兴的必然要求，是巩固发展社会主义民族关系的思想基础，也是推动民族工作开创新局面的核心指引。","e":""},{"t":"short","no":27,"q":"材料分析：中华文明自古崇尚“和而不同”“天下一家”。中国式现代化走出一条全新文明道路：在国内，建设中华民族共同体，56个民族多元一体、和谐共生；对外，倡导构建人类命运共同体，主张各国不分大小强弱、文明不分高低优劣，携手应对气候变化、公共卫生等全球性挑战，以文明交流代替文明冲突。 问题：结合材料，谈谈中国式现代化开创的文明新路，在对内（中华民族共同体）和对外（人类命运共同体）两个层面是如何体现的？","o":[],"a":[],"ref":"中国式现代化开创的文明新路，在对内和对外两个层面分别体现了中华文明“和而不同”“天下一家”的古老智慧： 1. 对内层面：建设中华民族共同体，实现多元一体、和谐共生。 中华文明自古崇尚“和而不同”。在国内，中国式现代化致力于建设中华民族共同体。我国56个民族各具特色（多元），但同属中华民族（一体）。通过促进各民族平等团结、共同发展，实现了多民族国家的和谐共生。这既尊重了各民族文化的差异性，又凝聚了中华民族的整体认同，是“和而不同”理念在民族治理上的成功实践。 2. 对外层面：倡导构建人类命运共同体，践行“天下一家”理念。 平等包容： 主张各国不分大小强弱、文明不分高低优劣，尊重世界文明多样性，以文明交流代替文明冲突，摒弃零和博弈与文明冲突论。 合作共赢： 面对气候变化、公共卫生等全球性挑战，中国倡导各国携手应对，将世界各国视为一个整体，共同寻找解决方案。 这体现了“天下一家”的胸怀，中国式现代化通过构建人类命运共同体，走出一条和平发展、合作共赢的文明新路，为人类文明进步提供了中国方案。","e":""}];
+const KNOW = [{"title":"第一单元 导论：中华民族共同体理论","items":["中华民族共同体=历史形成的命运共同体，本质特征是“多元一体”","“五个共同”：共同开拓辽阔疆域、共同书写悠久历史、共同创造灿烂文化、共同培育伟大精神、共同缔造统一多民族国家","“十二个必须”是新时代党的民族工作的根本遵循，其中“必须以铸牢中华民族共同体意识为主线”是核心","正确把握“四对关系”：共同性与差异性、中华民族共同体意识与各民族意识、中华文化与各民族文化、物质与精神","“五个相”：相互了解、相互尊重、相互包容、相互欣赏、相互学习（不属于的是“相互竞争”）","“六个相互”与“五个认同”（伟大祖国、中华民族、中华文化、中国共产党、中国特色社会主义）","传统文化中的共同体思想资源：天下大同、协和万邦、和而不同、大一统、民胞物与","反例辨析：中华民族不是“大拼盘”，不是56个民族的简单叠加"]},{"title":"第二单元 史前与中华文明起源：多元一体格局的奠基","items":["“多元”=各区域文化多样并行；“一体”=政治文化上的共同性与统一性","史前区系：黄河流域（仰韶、龙山、二里头）、长江流域（上山、河姆渡、良渚）、辽河流域（红山）、西北（石家河、南佐等）","中华文明四个基本特性：史前连续性、创新发展、多元一体、包容共生","文明趋势“从分到和”：邦国林立→区域整合→夏商周早期国家","胡焕庸线：体现中华文明“多元一体”的空间格局（东南农耕与西北游牧互嵌）","中华文明是农耕、草原、海洋文明融聚一体的复合型文明","党的领导：中国共产党是工人阶级先锋队，同时是中国人民和中华民族的先锋队，是凝聚共同体的根本保证","民族区域自治：自治区、自治州、自治县（旗），保障少数民族当家作主"]},{"title":"第三单元 夏商周至秦汉：华夏共同体与大一统范式","items":["二里头文化以青铜礼器为跨区域文化辐射载体，孕育早期华夏共同体","西周构建“诸夏”的三套核心制度：分封制、宗法制、礼乐制","夏商周天下秩序特点：文化性共同体（非中央集权政治共同体）、以礼乐认同为核心、天下共主观念","春秋战国“大夷之功”：边缘族群主动学习华夏礼乐并融入华夏","秦：郡县制、书同文车同轨、统一度量衡 → 中央直接治理基层，制度一体化","汉：编户齐民（同一户籍体系）、独尊儒术、丝绸之路、西域都护（前60年，西域正式纳入中央管辖）","秦汉大一统范式成为后世中华民族共同体的历史传统","比较：分封靠血缘宗法间接自治；郡县靠法令直达基层、统一制度整合"]},{"title":"第四单元 魏晋南北朝：分裂中的深度交融","items":["衣冠南渡（永嘉之乱后北人南迁）：推动江南开发与南北文化交融","北魏孝文帝改革：迁都洛阳、改汉姓、穿汉服、说汉语、通婚 → 促进民族交融与华夏认同","胡汉共治：各族统治者借鉴中原制度，形成制度共同体雏形","华夏认同标尺由“血缘”转向“文化”，包容度提升","经济：均田制推广、南北经济互补","文化双向交融：胡文化入中原（胡床、胡乐、石窟艺术），汉文化入胡（儒学、官制）","民族交融是长期、曲折过程，仍存在族群隔阂","历史定位：为隋唐“华夷一家”的大一统多民族国家奠定基础"]},{"title":"第五单元 隋唐：华夷一家与开放包容","items":["理念：华夷一家、四海一家，不再简单区分华夷（唐太宗“自古皆贵中华，贱夷狄，朕独爱之如一”）","制度：三省六部、州县制；边疆羁縻府州，设安西、北庭都护府","天可汗：西北各族尊称唐太宗，体现“四海一家”政治认同","大运河贯通南北，促进物资人口流动与区域族群联系","开明的民族政策：和亲（文成公主入藏）、册封、会盟、互市","文化：兼容并蓄、多元共振，胡乐胡舞、佛教艺术、遣唐使","边疆文化融入内地、内地文化传入边疆的双向流动"]},{"title":"第六单元 辽宋夏金：政权并立下的制度互鉴与文化同源","items":["辽“以国制治契丹，以汉制待汉人”=南北面官制（因俗而治、一国两制）","西夏仿唐宋建制；金推行猛安谋克兼采汉制","榷场贸易：经济互补、民间往来、族群交融","文化同源：辽夏金尊孔读经、自称为“中国”、争夺华夏正统","边境杂居、习俗互学、民间通婚","总判断：政权并立不等于民族分裂，而是多元一体格局在更高层次上的整合"]},{"title":"第七单元 元明：混一南北与巩固深化","items":["元朝大一统：结束多政权并立，统合中原、草原、西域、西藏、江南","行省制度：中国省制开端，强化大一统疆域治理","宣政院：管理全国佛教事务并统辖西藏，西藏正式纳入中国版图","澎湖巡检司：管理澎湖与琉球（今台湾），强化东南边疆管辖","首次纳入中央直接管辖的地区：西藏、云南等（AB）","民族交融：回回民族形成、四等人制下的杂居共处、驿站交通网","明朝：改土归流巩固西南边疆；郑和下西洋推动中外汇通、文明互鉴","明朝民族治理原则：华夷一家、因俗而治；进一步巩固和深化多元一体格局"]},{"title":"第八单元 清前中期与近代：格局底定与意识觉醒","items":["皇太极改族名满洲、改国号大清：整合族群、确立政权正统性，利于共同体凝聚","清朝治藏：册封达赖、班禅，设驻藏大臣，金瓶掣签 → 强化中央管辖","清前中期底定多元一体格局：统一台湾、平定准噶尔与大小和卓、改土归流、疆域奠定现代中国版图","1840年鸦片战争：中国近代史开端，民族危机开始","甲午战败：“保国、保种、保教”，民族危机空前加深，民族意识觉醒","“中华民族”一词广泛传播与辛亥革命/中华民国建立关系最密切","五族共和：汉满蒙回藏五族共和，承认各民族平等共建共和国","抗日战争：中华民族整体意识达到空前高度，团结共御外侮","传统天下观解体 → 近代民族国家观念形成"]},{"title":"第九单元 中国共产党与新中国：从救亡到新纪元","items":["一大代表来自多地、交流工作经验 → 体现“六个相互”中的相互了解、相互学习等","抗日民族统一战线：“共同团结奋斗”核心目的是凝聚全民族力量救亡图存；成功关键在于中国共产党的领导与全民族大团结","先锋队（中国共产党）的领导是民族独立解放与共同体凝聚的根本保证","各民族单独斗争不能实现救亡，必须团结在中国共产党周围","新中国：废除民族压迫制度，各民族一律平等；实行民族区域自治（基本政治制度）","社会主义新型民族关系：平等、团结、互助、和谐","国家支持民族地区发展交通、教育、医疗 → 共同繁荣、共同富裕","新中国成立开辟中华民族共同体发展新纪元（制度前提、政治前提、发展前提）"]},{"title":"第十单元 新时代：铸牢中华民族共同体意识与人类命运共同体","items":["新时代党的民族工作主线：铸牢中华民族共同体意识","根本方向：维护国家统一、民族团结","“四个与共”：休戚与共、荣辱与共、生死与共、命运与共","“五个认同”：伟大祖国、中华民族、中华文化、中国共产党、中国特色社会主义","石榴籽比喻：各民族紧密团结、休戚与共","实践路径：广泛交往全面交流深度交融、高质量发展共同富裕、共有精神家园、防范分裂思潮","两个建设一起抓：物质建设（共同富裕）+ 精神建设（共有精神家园）","铸牢≠同化：要尊重和保护各民族特色文化","人类命运共同体：根植“天下大同、协和万邦”，文明观=平等、互鉴、对话、包容","人类文明新形态：对内多元一体、对外文明平等共生，反对文明冲突论与霸权","专题：新时代党的民族工作“十二个必须”（2021 年中央民族工作会议 · 完整版）","随堂练习只考了其中一条（“十二个必须”多选），但期末主观题只要涉及“新时代民族工作”，十二条都是采分素材，必须逐条记住。分组记忆：方位—任务—主线—史观—平等—团结—制度—精神—交融—法治—安全—领导。","1（方位） 必须从中华民族伟大复兴战略高度把握新时代党的民族工作的历史方位。","2（任务） 必须把推动各民族为全面建设社会主义现代化国家共同奋斗作为新时代党的民族工作的重要任务。","3（主线） 必须以铸牢中华民族共同体意识为新时代党的民族工作的主线。","4（史观） 必须坚持正确的中华民族历史观。","5（平等） 必须坚持各民族一律平等。","6（团结） 必须高举中华民族大团结旗帜。","7（制度） 必须坚持和完善民族区域自治制度。","8（精神） 必须构筑中华民族共有精神家园。","9（交融） 必须促进各民族广泛交往交流交融。","10（法治） 必须坚持依法治理民族事务。","11（安全） 必须坚决维护国家主权、安全、发展利益。","12（领导） 必须坚持党对民族工作的领导。","答题用法（任选 2–3 条嵌入即可）","谈“为什么”：用第 1 条（历史方位）+ 第 3 条（主线）+ 第 12 条（党的领导）收尾。","谈“怎么做”：用第 7 条（民族区域自治）+ 第 8 条（共有精神家园）+ 第 9 条（交往交流交融）+ 第 10 条（依法治理）。","谈“意义”：用第 2 条（共同奋斗）+ 第 6 条（大团结）+ 第 11 条（安全发展）。"]},{"title":"附：必背数字口诀速查","items":["一个主线：铸牢中华民族共同体意识","两个共同：共同团结奋斗、共同繁荣发展","两个建设：物质建设 + 精神建设","三个离不开：汉族离不开少数民族、少数民族离不开汉族、各少数民族之间也互相离不开","四个与共：休戚与共、荣辱与共、生死与共、命运与共","四个共同：共同开拓疆域、共同书写历史、共同创造文化、共同培育精神","五个认同：伟大祖国、中华民族、中华文化、中国共产党、中国特色社会主义","五个相：相互了解、相互尊重、相互包容、相互欣赏、相互学习","五个共同：开拓疆域、书写历史、创造文化、培育精神、缔造国家","六个相互：相互了解、尊重、包容、欣赏、学习、帮助","十二个必须：新时代党的民族工作根本遵循","四对关系：共同性与差异性、共同体意识与民族意识、中华文化与各民族文化、物质与精神"]}];
+const TYPES = {single:"单选题", multi:"多选题", judge:"判断题", fill:"填空题", short:"简答题"};
+const LETTERS = "ABCDEF";
+const BOOK_KEY = "comm_quiz_wrongbook_v1";
+
+/* ================== 状态 ================== */
+const S = {
+  type: "all",
+  count: 20,
+  shuffle: true,
+  pool: [],
+  i: 0,
+  picked: [],
+  missed: [],
+  t0: 0,
+  multiSel: [],
+  shortRevealed: false
+};
+const $ = id => document.getElementById(id);
+
+/* ================== 通用 ================== */
+function esc(s){
+  return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+}
+function shuffle(a){
+  for(let i=a.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [a[i],a[j]] = [a[j],a[i]];
+  }
+  return a;
+}
+function sameSet(a, b){
+  return a.length === b.length && a.every(x => b.includes(x));
+}
+function isCorrect(q, p){
+  if(p === null || p === undefined) return false;
+  if(q.t === "single" || q.t === "judge") return p === q.a[0];
+  if(q.t === "multi") return Array.isArray(p) && sameSet(p, q.a);
+  if(q.t === "fill") return p && p.correct === true;
+  if(q.t === "short") return p === true;
+  return false;
+}
+
+/* ================== 错题本 ================== */
+function loadBook(){
+  try{
+    const a = JSON.parse(localStorage.getItem(BOOK_KEY) || "[]");
+    return Array.isArray(a) ? a : [];
+  }catch(e){ return []; }
+}
+function saveBook(a){
+  try{ localStorage.setItem(BOOK_KEY, JSON.stringify(a)); }catch(e){}
+}
+function qid(q){ return q.t + "#" + q.no; }
+function updateBookBadge(){
+  const n = loadBook().length;
+  $("btn-book").classList.toggle("hidden", n === 0);
+  $("book-n").textContent = n;
+}
+function addToBook(q){
+  const a = loadBook();
+  if(!a.includes(qid(q))){ a.push(qid(q)); saveBook(a); }
+  updateBookBadge();
+}
+function removeFromBook(q){
+  const a = loadBook();
+  const b = a.filter(x => x !== qid(q));
+  if(b.length !== a.length){ saveBook(b); updateBookBadge(); }
+}
+function openBook(){
+  const map = new Map(DATA.map(q => [qid(q), q]));
+  const pool = loadBook().map(id => map.get(id)).filter(Boolean);
+  if(pool.length) startQuiz(pool);
+}
+
+/* ================== 首页筛选 ================== */
+const TYPE_ITEMS = [["all","全部"],["single","单选题"],["multi","多选题"],["judge","判断题"],["fill","填空题"],["short","简答题"]];
+function countOf(t){
+  return t === "all" ? DATA.length : DATA.filter(q => q.t === t).length;
+}
+function buildChips(){
+  const typeBox = $("type-chips");
+  typeBox.innerHTML = "";
+  TYPE_ITEMS.forEach(([k,label])=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (k === S.type ? " on" : "");
+    b.innerHTML = `<span>${label} · ${countOf(k)}</span>`;
+    b.onclick = ()=>{ S.type = k; buildChips(); };
+    typeBox.appendChild(b);
+  });
+
+  const numBox = $("num-chips");
+  numBox.innerHTML = "";
+  [10,20,50,0].forEach(n=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (n === S.count ? " on" : "");
+    b.innerHTML = `<span>${n === 0 ? "全部" : n + " 题"}</span>`;
+    b.onclick = ()=>{ S.count = n; buildChips(); };
+    numBox.appendChild(b);
+  });
+
+  const ordBox = $("ord-chips");
+  ordBox.innerHTML = "";
+  [[true,"随机打乱"],[false,"按题库顺序"]].forEach(([v,label])=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (v === S.shuffle ? " on" : "");
+    b.innerHTML = `<span>${label}</span>`;
+    b.onclick = ()=>{ S.shuffle = v; buildChips(); };
+    ordBox.appendChild(b);
+  });
+}
+
+/* ================== 组卷 / 开始 ================== */
+function makePool(){
+  let list = S.type === "all" ? DATA.slice() : DATA.filter(q => q.t === S.type);
+  if(S.shuffle) shuffle(list);
+  if(S.count && S.count < list.length) list = list.slice(0, S.count);
+  return list;
+}
+function startQuiz(poolOverride){
+  S.pool = poolOverride || makePool();
+  if(!S.pool.length) return;
+  S.i = 0;
+  S.picked = new Array(S.pool.length).fill(null);
+  S.missed = [];
+  S.t0 = Date.now();
+  S.multiSel = [];
+  S.shortRevealed = false;
+  $("view-home").classList.add("hidden");
+  $("view-know").classList.add("hidden");
+  $("view-result").classList.add("hidden");
+  $("view-quiz").classList.remove("hidden");
+  $("total").textContent = S.pool.length;
+  renderQ();
+  window.scrollTo(0,0);
+}
+
+/* ================== 渲染一题 ================== */
+function renderQ(){
+  const q = S.pool[S.i];
+  const picked = S.picked[S.i];
+  const answered = picked !== null && picked !== undefined;
+  const card = $("qcard");
+
+  $("cur").textContent = S.i + 1;
+  $("fill").style.width = ((S.i + (answered ? 1 : 0)) / S.pool.length * 100) + "%";
+  const right = S.pool.reduce((n, qq, idx) => n + (isCorrect(qq, S.picked[idx]) ? 1 : 0), 0);
+  $("score-live").textContent = "已答对 " + right;
+
+  const tags = `<span class="tag t-${q.t}">${TYPES[q.t]}</span>
+    <span class="tag">题库第 ${q.no} 题</span>`;
+
+  let inner = "";
+  if(q.t === "single" || q.t === "judge"){
+    inner = renderSingle(q, picked);
+  }else if(q.t === "multi"){
+    inner = renderMulti(q, picked);
+  }else if(q.t === "fill"){
+    inner = renderFill(q, picked);
+  }else{
+    inner = renderShort(q, picked);
+  }
+
+  card.innerHTML = `<div class="qmeta">${tags}</div>
+    <div class="qtext">${esc(q.q)}</div>
+    ${inner}
+    <button class="next" id="btn-next" ${answered ? "" : "disabled"}>${S.i === S.pool.length - 1 ? "查看结果" : "下一题"}</button>`;
+
+  bindQ(q);
+}
+
+function renderSingle(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  const ans = q.a[0];
+  const optHtml = q.o.map((t, i)=>{
+    let cls = "opt";
+    let mark = "";
+    if(answered){
+      cls += " locked";
+      if(i === ans){ cls += " correct"; mark = '<span class="mark ok">正确答案</span>'; }
+      else if(i === picked){ cls += " wrong"; mark = '<span class="mark no">你的选择</span>'; }
+      else{ cls += " dim"; }
+    }
+    return `<button class="${cls}" data-i="${i}" ${answered ? "disabled" : ""}>
+        <span class="badge">${LETTERS[i]}</span>
+        <span class="txt">${esc(t)} ${mark}</span>
+      </button>`;
+  }).join("");
+
+  let fb = "";
+  if(answered){
+    const ok = picked === ans;
+    fb = `<div class="fb show ${ok ? "good" : "bad"}">
+        <div class="fb-h">${ok ? "✅ 回答正确" : "❌ 回答错误"}</div>
+        <div>正确答案：${LETTERS[ans]}．${esc(q.o[ans])}</div>
+        ${q.e ? `<div class="fb-e">解析：${esc(q.e)}</div>` : ""}
+      </div>`;
+  }
+  return `<div class="opts">${optHtml}</div>${fb}`;
+}
+
+function renderMulti(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  const sel = answered ? picked : S.multiSel;
+  const optHtml = q.o.map((t, i)=>{
+    let cls = "opt";
+    let mark = "";
+    const isSel = sel.includes(i);
+    if(answered){
+      cls += " locked";
+      const isAns = q.a.includes(i);
+      if(isAns && isSel){ cls += " correct"; mark = '<span class="mark ok">选对</span>'; }
+      else if(isAns){ cls += " correct"; mark = '<span class="mark ok">正确答案</span>'; }
+      else if(isSel){ cls += " wrong"; mark = '<span class="mark no">错选</span>'; }
+      else{ cls += " dim"; }
+    }else if(isSel){
+      cls += " sel";
+    }
+    return `<button class="${cls}" data-i="${i}" ${answered ? "disabled" : ""}>
+        <span class="badge">${LETTERS[i]}</span>
+        <span class="txt">${esc(t)} ${mark}</span>
+      </button>`;
+  }).join("");
+
+  let fb = "";
+  if(answered){
+    const ok = sameSet(picked, q.a);
+    const ansLetters = q.a.map(i => LETTERS[i]).join("、");
+    fb = `<div class="fb show ${ok ? "good" : "bad"}">
+        <div class="fb-h">${ok ? "✅ 回答正确" : "❌ 回答错误"}</div>
+        <div>正确答案：${ansLetters}</div>
+        ${q.e ? `<div class="fb-e">解析：${esc(q.e)}</div>` : ""}
+      </div>`;
+  }
+  const submitHtml = answered ? "" : `<button class="submit" id="btn-submit" ${S.multiSel.length ? "" : "disabled"}>提交答案</button>`;
+  return `<div class="opts">${optHtml}</div>${submitHtml}${fb}`;
+}
+
+function renderShort(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  let html = "";
+  if(!S.shortRevealed && !answered){
+    html += `<button class="ghost" id="btn-reveal" style="margin-top:16px;">查看参考答案</button>`;
+  }else{
+    html += `<div class="refbox"><div class="ref-h">参考要点</div><div>${esc(q.ref).replace(/\n/g, "<br>")}</div></div>`;
+    if(answered){
+      const ok = picked === true;
+      html += `<div class="fb show ${ok ? "good" : "bad"}">
+          <div class="fb-h">${ok ? "✅ 已标记：我答对了" : "❌ 已标记：没答对"}</div>
+          <div class="fb-e">简答题按参考答案自评，答对计入“已答对”。</div>
+        </div>`;
+    }else{
+      html += `<div class="self-row">
+          <button class="self ok" id="btn-self-ok">我答对了</button>
+          <button class="self no" id="btn-self-no">没答对</button>
+        </div>`;
+    }
+  }
+  return html;
+}
+
+function renderFill(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  const val = answered ? picked.text : "";
+  let fb = "";
+  if(answered){
+    const ok = picked.correct;
+    fb = `<div class="fb show ${ok ? "good" : "bad"}">
+        <div class="fb-h">${ok ? "✅ 回答正确" : "❌ 回答错误"}</div>
+        <div>正确答案：${esc(q.ans)}</div>
+        <div class="fb-e">你的答案：${esc(picked.text)}</div>
+      </div>`;
+  }
+  return `<div class="fillbox">
+      <input class="fill-input" id="fill-input" type="text" placeholder="填一个词或短语"
+        value="${esc(val)}" ${answered ? "disabled" : ""} autocomplete="off" spellcheck="false">
+      ${answered ? "" : `<button class="submit" id="btn-fill-submit">提交答案</button>`}
+    </div>${fb}`;
+}
+
+/* ================== 作答 ================== */
+function afterAnswer(q, correct){
+  if(correct) removeFromBook(q);
+  else addToBook(q);
+}
+
+function chooseSingle(idx){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  S.picked[S.i] = idx;
+  afterAnswer(q, idx === q.a[0]);
+  renderQ();
+}
+
+function toggleMulti(idx){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const pos = S.multiSel.indexOf(idx);
+  if(pos >= 0) S.multiSel.splice(pos, 1);
+  else S.multiSel.push(idx);
+  S.multiSel.sort((a,b)=>a-b);
+  renderQ();
+}
+
+function submitMulti(){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  if(!S.multiSel.length) return;
+  const sel = [...S.multiSel].sort((a,b)=>a-b);
+  S.picked[S.i] = sel;
+  afterAnswer(q, sameSet(sel, q.a));
+  S.multiSel = [];
+  renderQ();
+}
+
+function selfAssess(ok){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  S.picked[S.i] = ok;
+  afterAnswer(q, ok);
+  S.shortRevealed = true;
+  renderQ();
+}
+
+function normAns(s){
+  return String(s).toLowerCase().replace(/[\s\u3000，。、；：！？,.;:!?"'“”‘’（）()【】\[\]]/g, "");
+}
+function fillCorrect(q, val){
+  const list = [q.ans].concat(q.alts || []);
+  const n = normAns(val);
+  return list.some(a => normAns(a) === n);
+}
+function submitFill(){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  const el = $("fill-input");
+  if(!el) return;
+  const val = el.value.trim();
+  if(!val) return;
+  S.picked[S.i] = { text: val, correct: fillCorrect(q, val) };
+  afterAnswer(q, S.picked[S.i].correct);
+  renderQ();
+}
+
+function bindQ(q){
+  const answered = S.picked[S.i] !== null && S.picked[S.i] !== undefined;
+  if(!answered){
+    if(q.t === "single" || q.t === "judge"){
+      $("qcard").querySelectorAll(".opt").forEach(b => {
+        b.onclick = ()=> chooseSingle(parseInt(b.dataset.i));
+      });
+    }else if(q.t === "multi"){
+      $("qcard").querySelectorAll(".opt").forEach(b => {
+        b.onclick = ()=> toggleMulti(parseInt(b.dataset.i));
+      });
+      const sb = $("btn-submit");
+      if(sb) sb.onclick = submitMulti;
+    }else if(q.t === "fill"){
+      const sb = $("btn-fill-submit");
+      if(sb) sb.onclick = submitFill;
+      const fi = $("fill-input");
+      if(fi) fi.addEventListener("keydown", e => {
+        if(e.key === "Enter"){ e.preventDefault(); submitFill(); }
+      });
+    }else{
+      const r = $("btn-reveal");
+      if(r) r.onclick = ()=>{ S.shortRevealed = true; renderQ(); };
+      const okb = $("btn-self-ok");
+      if(okb) okb.onclick = ()=> selfAssess(true);
+      const nob = $("btn-self-no");
+      if(nob) nob.onclick = ()=> selfAssess(false);
+    }
+  }
+  const nb = $("btn-next");
+  if(nb) nb.onclick = next;
+}
+
+function next(){
+  const p = S.picked[S.i];
+  if(p === null || p === undefined) return;
+  if(S.i < S.pool.length - 1){
+    S.i++;
+    S.multiSel = [];
+    S.shortRevealed = false;
+    renderQ();
+    window.scrollTo({top:0, behavior:"smooth"});
+  }else{
+    showResult();
+  }
+}
+
+/* ================== 结果 ================== */
+function reviewAnswer(q, chosen){
+  if(q.t === "short"){
+    return `<b class="ok">参考要点：</b><br>${esc(q.ref).replace(/\n/g, "<br>")}`;
+  }
+  if(q.t === "fill"){
+    const blank = chosen === "__blank__";
+    return `你的答案：<b class="no">${blank ? "未作答" : esc(chosen.text)}</b>　·　正确答案：<b class="ok">${esc(q.ans)}</b>`;
+  }
+  const blank = chosen === "__blank__";
+  let your = "";
+  let correct = "";
+  if(q.t === "multi"){
+    your = blank ? "未作答" : (chosen.length ? chosen.map(i => LETTERS[i]).join("、") : "未选");
+    correct = q.a.map(i => `${LETTERS[i]}．${esc(q.o[i])}`).join("　");
+  }else{
+    your = blank ? "未作答" : `${LETTERS[chosen]}．${esc(q.o[chosen])}`;
+    correct = `${LETTERS[q.a[0]]}．${esc(q.o[q.a[0]])}`;
+  }
+  return `你的选择：<b class="no">${your}</b>　·　正确答案：<b class="ok">${correct}</b>`;
+}
+
+function showResult(){
+  const total = S.pool.length;
+  const right = S.pool.reduce((n, q, i) => n + (isCorrect(q, S.picked[i]) ? 1 : 0), 0);
+  const pct = total ? Math.round(right / total * 100) : 0;
+  const secs = Math.round((Date.now() - S.t0) / 1000);
+  const mm = Math.floor(secs / 60), ss = secs % 60;
+
+  const missed = [];
+  S.pool.forEach((q, i)=>{
+    const p = S.picked[i];
+    if(p === null || p === undefined) missed.push({q, chosen:"__blank__"});
+    else if(!isCorrect(q, p)) missed.push({q, chosen:p});
+  });
+  S.missed = missed;
+
+  $("view-quiz").classList.add("hidden");
+  $("view-result").classList.remove("hidden");
+  $("ring").style.setProperty("--p", pct + "%");
+  $("ring-p").innerHTML = pct + "<i>%</i>";
+  $("res-title").textContent = pct >= 90 ? "太稳了，可以上场 🎉" : pct >= 70 ? "基础不错，再刷两组 💪" : pct >= 50 ? "过半了，错题再练练 📘" : "别急，先把错题吃透 🔍";
+  $("res-sub").textContent = `答对 ${right} / ${total} 题　·　用时 ${mm}分${ss}秒`;
+
+  const box = $("review");
+  if(!missed.length){
+    box.innerHTML = `<h3>错题回顾</h3><div class="ok-all">本组全对，没有错题 ✨</div>`;
+    $("btn-wrong").classList.add("hidden");
+  }else{
+    $("btn-wrong").classList.remove("hidden");
+    box.innerHTML = `<h3>错题回顾（${missed.length} 题）</h3>` + missed.map(({q, chosen})=>`
+      <div class="wrong-item">
+        <div class="wq">${esc(q.q)}</div>
+        <div class="wa">
+          ${reviewAnswer(q, chosen)}
+          ${q.e ? `<br>解析：${esc(q.e)}` : ""}
+        </div>
+      </div>`).join("");
+  }
+  window.scrollTo(0,0);
+}
+
+/* ================== 知识清单 ================== */
+function hl(text, kw){
+  const safe = esc(text);
+  if(!kw) return safe;
+  const k = esc(kw);
+  return safe.split(k).join(`<mark>${k}</mark>`);
+}
+function renderKnow(){
+  const kw = $("kn-search").value.trim();
+  let html = "";
+  let total = 0;
+  let shown = 0;
+  KNOW.forEach(sec=>{
+    total += sec.items.length;
+    const items = kw ? sec.items.filter(t => t.includes(kw)) : sec.items;
+    if(!items.length) return;
+    shown += items.length;
+    html += `<div class="kn-sec">
+        <h2>${esc(sec.title)}<span>${items.length} 条</span></h2>
+        <ul class="kn-list">${items.map(t => `<li>${hl(t, kw)}</li>`).join("")}</ul>
+      </div>`;
+  });
+  if(!html) html = `<div class="kn-empty">没有找到与「${esc(kw)}」相关的内容</div>`;
+  $("kn-body").innerHTML = html;
+  $("kn-count").textContent = kw ? shown : total;
+}
+function openKnow(){
+  $("view-home").classList.add("hidden");
+  $("view-result").classList.add("hidden");
+  $("view-quiz").classList.add("hidden");
+  $("view-know").classList.remove("hidden");
+  renderKnow();
+  window.scrollTo(0,0);
+}
+function closeKnow(){
+  $("view-know").classList.add("hidden");
+  $("view-home").classList.remove("hidden");
+  window.scrollTo(0,0);
+}
+
+/* ================== 交互绑定 ================== */
+$("btn-start").onclick = ()=> startQuiz();
+$("btn-know").onclick = openKnow;
+$("btn-book").onclick = openBook;
+$("btn-back-home").onclick = closeKnow;
+$("btn-back-home2").onclick = closeKnow;
+$("kn-search").addEventListener("input", renderKnow);
+$("btn-quit").onclick = ()=>{ if(confirm("结束本组并查看结果？未答题目计为未作答。")) showResult(); };
+$("btn-again").onclick = ()=>{
+  $("view-result").classList.add("hidden");
+  $("view-home").classList.remove("hidden");
+  window.scrollTo(0,0);
+};
+$("btn-wrong").onclick = ()=>{
+  const pool = S.missed.map(m => m.q);
+  if(pool.length) startQuiz(pool);
+};
+
+document.addEventListener("keydown", e=>{
+  if($("view-quiz").classList.contains("hidden")) return;
+  const q = S.pool[S.i];
+  if(!q) return;
+  if(e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA")) return;
+  if(/^[1-6]$/.test(e.key)){
+    const idx = parseInt(e.key) - 1;
+    if(idx >= q.o.length) return;
+    if(q.t === "single" || q.t === "judge") chooseSingle(idx);
+    else if(q.t === "multi") toggleMulti(idx);
+    return;
+  }
+  if(e.key === "Enter"){
+    if(e.target && e.target.tagName === "BUTTON") return;
+    if(S.picked[S.i] !== null && S.picked[S.i] !== undefined){
+      next();
+      return;
+    }
+    if(q.t === "multi" && S.multiSel.length){ submitMulti(); }
+  }
+});
+
+buildChips();
+updateBookBadge();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('./sw.js').catch(function(){});
+  });
+}
+</script>
+</body>
+</html>
