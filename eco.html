@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14532D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="生态文明刷题">
+<meta name="format-detection" content="telephone=no">
+<title>生态文明教育 · 刷题</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314532D'/%3E%3Ctext x='32' y='45' font-size='34' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%E7%94%9F%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root{
+    --main:#14532D;
+    --main-2:#2E7D4F;
+    --ink:#1B2A22;
+    --muted:#6B7C71;
+    --line:#DFE9E2;
+    --bg:#F0F5F1;
+    --green:#1E7F45;
+    --green-bg:#E4F5E9;
+    --green-line:#9AD3AE;
+    --red:#C0392B;
+    --red-bg:#FDECEA;
+    --red-line:#F0A9A1;
+    --amber:#B8860B;
+    --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+  button,.opt,.chip{touch-action:manipulation;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1200px 500px at 10% -10%, #DCEFE3 0%, rgba(220,239,227,0) 60%),
+      radial-gradient(900px 500px at 100% 0%, #E9F0DA 0%, rgba(233,240,218,0) 55%),
+      var(--bg);
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:24px 16px calc(64px + env(safe-area-inset-bottom));}
+
+  /* ---------- 首页 ---------- */
+  .hero{
+    background:linear-gradient(135deg,#14532D 0%,#1E6B3C 55%,#3C8C5A 100%);
+    border-radius:22px;color:#fff;padding:26px 22px 24px;
+    box-shadow:0 14px 34px rgba(20,83,45,.26);position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;
+    background:rgba(255,255,255,.08);border-radius:50%;
+  }
+  .hero h1{margin:0 0 6px;font-size:24px;letter-spacing:.5px;}
+  .hero p{margin:0;font-size:13.5px;color:rgba(255,255,255,.85);line-height:1.7;}
+  .hero .stat{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;}
+  .hero .stat div{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:8px 14px;font-size:12px;color:rgba(255,255,255,.92);
+  }
+  .hero .stat b{font-size:16px;color:#fff;margin-right:3px;}
+
+  .panel{background:var(--card);border-radius:20px;padding:20px 18px;margin-top:16px;
+    box-shadow:0 6px 22px rgba(20,83,45,.06);border:1px solid rgba(223,233,226,.9);}
+  .panel h3{margin:0 0 14px;font-size:14px;color:var(--muted);font-weight:600;letter-spacing:.5px;}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:#41564A;
+    border-radius:999px;padding:9px 15px;font-size:13.5px;cursor:pointer;
+    transition:.18s;font-family:inherit;
+  }
+  .chip:hover{border-color:#B9D6C4;}
+  .chip.on{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 6px 14px rgba(20,83,45,.22);}
+
+  .start{
+    width:100%;margin-top:18px;border:0;border-radius:16px;padding:17px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:16.5px;
+    font-weight:700;letter-spacing:1px;cursor:pointer;font-family:inherit;
+    box-shadow:0 12px 26px rgba(20,83,45,.28);transition:.2s;
+  }
+  .start:active{transform:translateY(1px);box-shadow:0 6px 16px rgba(20,83,45,.26);}
+
+  .quick{display:flex;gap:10px;margin-top:10px;}
+  .quick button{
+    flex:1;border:1.5px solid var(--line);border-radius:15px;padding:13px;
+    background:#fff;color:#3C5848;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;
+    transition:.18s;
+  }
+  .quick button:hover{border-color:#B9D6C4;background:#FAFDFB;}
+
+  .tip{margin-top:12px;font-size:12px;color:var(--muted);line-height:1.7;}
+  .tip-touch{display:inline;}
+  .tip-kbd{display:none;}
+  @media (hover:hover) and (pointer:fine){
+    .tip-touch{display:none;}
+    .tip-kbd{display:inline;}
+  }
+
+  /* ---------- 答题页 ---------- */
+  .bar{
+    position:sticky;top:0;z-index:20;background:rgba(240,245,241,.88);
+    backdrop-filter:saturate(180%) blur(12px);padding:12px 0 10px;
+  }
+  .bar-in{max-width:760px;margin:0 auto;padding:0 16px;}
+  .bar-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#41564A;margin-bottom:9px;}
+  .bar-top b{font-size:15px;color:var(--main);}
+  .track{height:7px;background:#D9E7DD;border-radius:99px;overflow:hidden;}
+  .fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#3F8F5E,#14532D);transition:width .35s ease;}
+
+  .qcard{background:var(--card);border-radius:22px;padding:22px 18px;margin-top:6px;
+    box-shadow:0 8px 28px rgba(20,83,45,.07);border:1px solid rgba(223,233,226,.9);}
+  .qmeta{display:flex;gap:8px;align-items:center;margin-bottom:14px;flex-wrap:wrap;}
+  .tag{font-size:11.5px;padding:4px 10px;border-radius:8px;background:#EAF4EE;color:#2C7A4B;font-weight:600;}
+  .tag.t-single{background:#E8F1FB;color:#2F5E9E;}
+  .tag.t-multi{background:#FFF4E0;color:#A86B00;}
+  .tag.t-judge{background:#E8F5EA;color:#2C7A4B;}
+  .tag.t-short{background:#F0EAFB;color:#6A4BA8;}
+  .qtext{font-size:17px;line-height:1.75;font-weight:600;color:#16261C;letter-spacing:.2px;}
+
+  .opts{margin-top:18px;display:flex;flex-direction:column;gap:11px;}
+  .opt{
+    display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;
+    background:#fff;border:1.6px solid var(--line);border-radius:15px;
+    padding:14px 15px;font-size:15px;line-height:1.6;color:#26382D;
+    cursor:pointer;transition:.16s;font-family:inherit;
+  }
+  .opt:hover{border-color:#B9D6C4;background:#FAFDFB;}
+  .opt .badge{
+    flex:0 0 26px;height:26px;border-radius:8px;background:#EAF4EE;color:#2C7A4B;
+    font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;
+    transition:.16s;
+  }
+  .opt .txt{flex:1;}
+  .opt.sel{border-color:#7FBF97;background:#F1F9F3;}
+  .opt.sel .badge{background:var(--main-2);color:#fff;}
+  .opt.correct{border-color:var(--green-line);background:var(--green-bg);}
+  .opt.correct .badge{background:var(--green);color:#fff;}
+  .opt.wrong{border-color:var(--red-line);background:var(--red-bg);}
+  .opt.wrong .badge{background:var(--red);color:#fff;}
+  .opt.dim{opacity:.55;}
+  .opt.locked{cursor:default;}
+  .opt.locked:hover{border-color:var(--line);background:#fff;}
+  .opt.correct.locked:hover{border-color:var(--green-line);background:var(--green-bg);}
+  .opt.wrong.locked:hover{border-color:var(--red-line);background:var(--red-bg);}
+  .opt.sel.locked:hover{border-color:#7FBF97;background:#F1F9F3;}
+
+  .mark{font-size:12.5px;font-weight:700;margin-left:6px;white-space:nowrap;}
+  .mark.ok{color:var(--green);}
+  .mark.no{color:var(--red);}
+
+  .fb{margin-top:16px;border-radius:15px;padding:14px 15px;font-size:14px;line-height:1.75;display:none;}
+  .fb.show{display:block;animation:pop .28s ease;}
+  @keyframes pop{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+  .fb.good{background:var(--green-bg);border:1px solid var(--green-line);color:#14512C;}
+  .fb.bad{background:var(--red-bg);border:1px solid var(--red-line);color:#7A241B;}
+  .fb .fb-h{font-weight:800;margin-bottom:6px;font-size:14.5px;}
+  .fb .fb-e{color:#4A5468;font-weight:400;margin-top:8px;}
+
+  .submit{
+    width:100%;margin-top:14px;border:0;border-radius:15px;padding:15px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:15.5px;font-weight:700;
+    cursor:pointer;font-family:inherit;box-shadow:0 10px 22px rgba(20,83,45,.24);
+  }
+  .submit:disabled{background:#C9D9CE;box-shadow:none;cursor:not-allowed;}
+
+  .refbox{margin-top:16px;border-radius:15px;padding:14px 15px;font-size:14px;line-height:1.85;
+    background:#F4F8F5;border:1px solid var(--line);color:#33453A;}
+  .refbox .ref-h{font-weight:800;color:var(--main);margin-bottom:6px;}
+
+  .self-row{display:flex;gap:10px;margin-top:12px;}
+  .self{flex:1;border-radius:14px;padding:13px;font-size:14.5px;font-weight:700;cursor:pointer;font-family:inherit;border:1.5px solid;}
+  .self.ok{background:var(--green-bg);border-color:var(--green-line);color:#14512C;}
+  .self.no{background:var(--red-bg);border-color:var(--red-line);color:#7A241B;}
+
+  .next{
+    width:100%;margin-top:16px;border:0;border-radius:15px;padding:16px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:16px;font-weight:700;
+    cursor:pointer;font-family:inherit;box-shadow:0 10px 22px rgba(20,83,45,.24);
+  }
+  .next:disabled{background:#C9D9CE;box-shadow:none;cursor:not-allowed;}
+  .ghost{
+    width:100%;margin-top:10px;border:1.5px solid var(--line);border-radius:15px;padding:14px;
+    background:#fff;color:#41564A;font-size:14.5px;font-weight:600;cursor:pointer;font-family:inherit;
+  }
+
+  /* ---------- 结果页 ---------- */
+  .score-card{
+    background:linear-gradient(135deg,#14532D,#3A8A5C);color:#fff;border-radius:22px;
+    padding:28px 20px;text-align:center;box-shadow:0 16px 36px rgba(20,83,45,.26);
+  }
+  .ring{width:132px;height:132px;margin:6px auto 14px;border-radius:50%;
+    background:conic-gradient(#7FE3A7 var(--p),rgba(255,255,255,.16) 0);
+    display:flex;align-items:center;justify-content:center;position:relative;}
+  .ring::before{content:"";position:absolute;inset:11px;border-radius:50%;background:#1B4A2E;}
+  .ring span{position:relative;font-size:34px;font-weight:800;letter-spacing:-1px;}
+  .ring span i{font-size:15px;font-style:normal;font-weight:600;opacity:.75;}
+  .score-card h2{margin:0 0 4px;font-size:18px;}
+  .score-card p{margin:0;font-size:13px;color:rgba(255,255,255,.82);}
+
+  .review{background:#fff;border-radius:20px;padding:18px;margin-top:16px;box-shadow:0 6px 22px rgba(20,83,45,.06);}
+  .review h3{margin:0 0 12px;font-size:15px;color:var(--main);}
+  .wrong-item{border-left:3px solid var(--red-line);padding:2px 0 2px 12px;margin-bottom:16px;}
+  .wrong-item .wq{font-size:14.5px;line-height:1.65;font-weight:600;margin-bottom:7px;}
+  .wrong-item .wa{font-size:13px;line-height:1.8;color:#5A6B60;}
+  .wrong-item .wa b.no{color:var(--red);}
+  .wrong-item .wa b.ok{color:var(--green);}
+  .ok-all{text-align:center;color:var(--muted);font-size:14px;padding:18px 0;}
+
+  /* ---------- 知识清单 ---------- */
+  .kn-head{display:flex;flex-direction:column;align-items:flex-start;}
+  .back{border:0;background:transparent;color:#3C5848;font-size:14px;font-weight:600;
+    padding:4px 0;cursor:pointer;font-family:inherit;}
+  .back:hover{color:var(--main);}
+  .kn-head h1{font-size:22px;margin:10px 0 4px;color:var(--main);letter-spacing:.5px;}
+  .kn-head p{margin:0;color:var(--muted);font-size:13px;}
+  .kn-head p b{color:var(--main);}
+  .kn-search{margin-top:14px;padding:8px 0;position:sticky;top:0;z-index:10;
+    background:rgba(240,245,241,.92);backdrop-filter:blur(8px);}
+  .kn-search input{
+    width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;
+    font-size:14.5px;font-family:inherit;outline:none;background:#fff;color:var(--ink);
+  }
+  .kn-search input:focus{border-color:#9CC9AD;}
+  .kn-sec{background:#fff;border-radius:18px;padding:16px 18px;margin-top:14px;
+    box-shadow:0 6px 22px rgba(20,83,45,.05);border:1px solid rgba(223,233,226,.9);}
+  .kn-sec h2{font-size:15.5px;margin:0 0 10px;color:var(--main);}
+  .kn-sec h2 span{font-size:12px;color:var(--muted);font-weight:500;margin-left:6px;}
+  .kn-list{margin:0;padding:0;list-style:none;}
+  .kn-list li{position:relative;padding:8px 0 8px 16px;font-size:14px;line-height:1.75;
+    color:#2C3C32;border-bottom:1px dashed #E6EEE7;}
+  .kn-list li:last-child{border-bottom:0;}
+  .kn-list li::before{content:"";position:absolute;left:0;top:16px;width:6px;height:6px;
+    border-radius:50%;background:#7FBF97;}
+  .kn-empty{text-align:center;color:var(--muted);font-size:14px;padding:34px 0;}
+  mark{background:#FFF1B8;color:inherit;border-radius:3px;padding:0 1px;}
+
+  .hidden{display:none !important;}
+  .fade{animation:fade .3s ease;}
+  @keyframes fade{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+  @media (max-width:420px){
+    .wrap{padding-left:14px;padding-right:14px;}
+    .hero{padding:22px 18px 20px;}
+    .hero h1{font-size:22px;}
+    .panel{padding:18px 15px;}
+    .qcard{padding:18px 15px;}
+    .qtext{font-size:16px;}
+    .opt{font-size:14.5px;}
+    .quick{flex-direction:column;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== 视图：首页 ===== -->
+<div id="view-home" class="wrap fade">
+  <div class="hero">
+    <h1>生态文明教育 · 刷题</h1>
+    <p>答完立刻知道对错，还带解析。<br>选好范围，开始吧 👇</p>
+    <div class="stat">
+      <div><b>109</b>道题</div>
+      <div><b>4</b>种题型</div>
+      <div><b>4</b>大板块</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>① 选题型</h3>
+    <div class="chips" id="type-chips"></div>
+  </div>
+
+  <div class="panel">
+    <h3>② 选题量</h3>
+    <div class="chips" id="num-chips"></div>
+  </div>
+
+  <div class="panel">
+    <h3>③ 出题顺序</h3>
+    <div class="chips" id="ord-chips"></div>
+  </div>
+
+  <button class="start" id="btn-start">开始答题</button>
+  <div class="quick">
+    <button id="btn-know">📘 知识清单</button>
+    <button id="btn-book" class="hidden">🔖 错题本 · <span id="book-n">0</span></button>
+  </div>
+  <p class="tip">
+    <span class="tip-touch">提示：点选项作答；多选题选好后点“提交答案”。</span>
+    <span class="tip-kbd">提示：答题时可用键盘 1 / 2 / 3 / 4 选项，回车进入下一题；多选题可用 1-6 多选，按回车或点“提交答案”提交。</span>
+  </p>
+</div>
+
+<!-- ===== 视图：答题 ===== -->
+<div id="view-quiz" class="hidden">
+  <div class="bar">
+    <div class="bar-in">
+      <div class="bar-top">
+        <span>第 <b id="cur">1</b> / <span id="total">20</span> 题</span>
+        <span id="score-live">已答对 0</span>
+      </div>
+      <div class="track"><div class="fill" id="fill"></div></div>
+    </div>
+  </div>
+  <div class="wrap" style="padding-top:6px;">
+    <div class="qcard" id="qcard"></div>
+    <button class="ghost" id="btn-quit">结束本组 · 看结果</button>
+  </div>
+</div>
+
+<!-- ===== 视图：结果 ===== -->
+<div id="view-result" class="wrap hidden">
+  <div class="score-card">
+    <div class="ring" id="ring"><span id="ring-p">0<i>%</i></span></div>
+    <h2 id="res-title">本组完成</h2>
+    <p id="res-sub"></p>
+  </div>
+  <div class="review" id="review"></div>
+  <button class="start" id="btn-again">再来一组</button>
+  <button class="ghost" id="btn-wrong" style="margin-top:10px;">只练错题</button>
+</div>
+
+<!-- ===== 视图：知识清单 ===== -->
+<div id="view-know" class="wrap hidden">
+  <div class="kn-head">
+    <button class="back" id="btn-back-home">← 返回刷题</button>
+    <h1>知识清单</h1>
+    <p>四大板块 · 贵州实践　·　共 <b id="kn-count">53</b> 条</p>
+  </div>
+  <div class="kn-search">
+    <input id="kn-search" type="search" placeholder="搜索关键词，例如：石漠化、碳达峰、梵净山">
+  </div>
+  <div id="kn-body"></div>
+  <p class="tip">注：知识清单与题库个别表述不一致时，以题库答案为准。</p>
+  <button class="ghost" id="btn-back-home2">返回刷题</button>
+</div>
+
+<script>
+/* ================== 数据 ================== */
+const DATA = [{"t":"single","no":1,"q":"科学发展观的核心是( )。","o":["以发展为本","以人为本","以环境为本","以自然为本"],"a":[1],"e":"科学发展观第一要义是发展，核心是以人为本。"},{"t":"single","no":2,"q":"塞罕坝从荒漠变成林海，成为中国生态文明建设的典范，其核心经验是( )。","o":["大规模工业化开发","生态移民","植树造林与生态修复","发展生态旅游"],"a":[2],"e":"塞罕坝的核心经验是植树造林与生态修复，荒漠变林海。"},{"t":"single","no":3,"q":"( )的核心是正确处理经济发展与环境保护的关系。","o":["低碳发展","绿色发展","循环发展","生态发展"],"a":[1],"e":"绿色发展的核心是正确处理经济发展与环境保护的关系。"},{"t":"single","no":4,"q":"要通过加快构建生态文明体系，确保到( )，生态环境质量实现根本好转，美丽中国目标基本实现。","o":["2025年","2030年","2035年","2050年"],"a":[2],"e":"到2035年，生态环境质量实现根本好转，美丽中国目标基本实现。"},{"t":"single","no":5,"q":"( )是最公平的公共产品，是最普惠的民生福祉。","o":["良好的生态环境","生态文明","青山绿水","生态和谐"],"a":[0],"e":"良好生态环境是最公平的公共产品，是最普惠的民生福祉。"},{"t":"single","no":6,"q":"以下哪一项措施不属于生态文明建设的主要任务( )?","o":["推动绿色低碳发展","持续深入打好污染防治攻坚战","加强生物多样性保护","大力发展高耗能产业"],"a":[3],"e":"发展高耗能产业与绿色低碳发展相悖，不属于生态文明建设主要任务。"},{"t":"single","no":7,"q":"( )报告确立中国特色社会主义事业“五位一体”的总布局，生态文明被提高到与物质文明、政治文明和精神文明并列的高度。","o":["十八大","十七大","十七大四中全会","十八大三中全会"],"a":[0],"e":"党的十八大报告确立“五位一体”总体布局，生态文明与其他四个文明并列。"},{"t":"single","no":8,"q":"世界上第一个应对全球气候变暖的具有法律效力的国际公约是《( )》。(1分)","o":["联合国气候变化框架公约","京都议定书","巴黎协定","斯德哥尔摩共识"],"a":[0],"e":"1992年《联合国气候变化框架公约》是全球首个应对气候变化、具有法律效力的国际公约。"},{"t":"single","no":9,"q":"我国南方主要面临的缺水类型是( )。","o":["综合性缺水","资源型缺水","工程性缺水","水质型缺水"],"a":[3],"e":"我国北方以资源型缺水为主，南方以水质型缺水为主。"},{"t":"single","no":10,"q":"生物量占全球植物的90%以上的是( )。","o":["草地","森林","海洋","沙漠"],"a":[1],"e":"森林是陆地生态系统的主体，生物量占全球植物90%以上。"},{"t":"single","no":11,"q":"在《生物多样性公约》中，( )被认为是对生物多样性的第二大威胁，仅次于生境丧失。","o":["道路致死","生物入侵","环境污染","过度利用"],"a":[1],"e":"《生物多样性公约》认定外来物种入侵是生物多样性第二大威胁，仅次于生境丧失。"},{"t":"single","no":12,"q":"下列能源中，属于不可再生能源的是( )。","o":["天然气","太阳能","潮汐能","风能"],"a":[0],"e":"天然气属化石能源，不可再生；太阳能、风能、潮汐能属可再生能源。"},{"t":"single","no":13,"q":"下列哪种现象不是人类破坏自然环境行为引起的( )。","o":["酸雨","雾霾","浓雾","土壤农药残留"],"a":[2],"e":"浓雾是自然天气现象；酸雨、雾霾、农药残留与人类活动有关。"},{"t":"single","no":14,"q":"关于生境破碎化，以下说法正确的是( )。","o":["增加了斑块数量，增加了物种扩散和建立新种群的机会","原有生境面积不变，但生境容纳量减小","限制种群分布，降低种群数量","种群个体逃离破碎生境，对种群数量基本无影响"],"a":[2],"e":"生境破碎化把连续生境割裂为孤立斑块，限制种群分布、降低种群数量。"},{"t":"single","no":15,"q":"外来入侵物种是指( )。","o":["本地区的有害物种","从一个地区进入另一个地区的物种","从一个国家进入另一个国家或从一个自然生态系统进入另一个自然生态系统，在自然、半自然生态系统或生境中建立种群并影响、威胁及破坏到本地生物多样性的外来物种","从一个国家进入另一个国家的物种"],"a":[2],"e":"外来入侵物种须人为引入、在本地建立种群，并危害本地生物多样性。"},{"t":"single","no":16,"q":"生态系统中，没有单个独立存在物，每一个生物都与其他生物、与环境的其他因素相互联系和相互作用的共生、合作中存在，形成活的( )。","o":["生命","共同体","生命共同体","命运共同体"],"a":[2],"e":"生物与环境相互联系、相互作用，构成活的“生命共同体”。"},{"t":"single","no":17,"q":"土壤危机中的荒漠化是全球性的环境问题,在贵州省的主要表现为( )。","o":["土壤沙化","石漠化","黑风暴","风蚀地貌"],"a":[1],"e":"贵州喀斯特地区水土流失、基岩裸露，土壤危机的突出表现是石漠化。"},{"t":"single","no":18,"q":"贵州省于2017年底全面建立并强调要集中精力灌好水,统筹好河湖管理保护规划( )。","o":["河(湖)长制","湖泊长制","江河长制","林长制"],"a":[0],"e":"贵州2017年底全面建立河（湖）长制，统筹河湖管理保护。"},{"t":"single","no":19,"q":"石油农业是指工业式密集农业，即这种农业和现代工业有着同样的本质，是以（ ）为基础的高度工业化的制造体系。","o":["太阳能","廉价化石燃料","风能","潮汐能"],"a":[1],"e":"石油农业以廉价化石燃料为基础，是高度工业化的农业体系。"},{"t":"single","no":20,"q":"贵州在发展茶叶、刺梨、辣椒等特色生态农业过程中，应坚持的首要原则是（ ）。","o":["生态优先、绿色发展","速度优先、规模第一","开发优先、保护让步","产量优先、环境次之"],"a":[0],"e":"贵州特色生态农业坚持生态优先、绿色发展的首要原则。"},{"t":"single","no":21,"q":"从贵州赤水河流域、乌江流域等生态保护实践来看，生态文明建设的重要经验是（ ）。","o":["生态保护可以让位于短期经济利益","产业发展与生态保护无法兼顾","生态环境保护必须依靠制度约束和法治保障","美丽乡村建设与生态农业关系不大"],"a":[2],"e":"赤水河、乌江流域治理实践表明，生态环境保护必须依靠制度约束和法治保障。"},{"t":"single","no":22,"q":"生态工业中，循环经济思想的核心理念是（ ）。","o":["最大限度开发资源","提供产品生产效率","高效利用和循环使用资源","快速推动工业增长"],"a":[2],"e":"循环经济核心理念是资源的高效利用和循环使用。"},{"t":"single","no":23,"q":"下列哪项不是生态旅游的基本特征（ ）。","o":["强调对环境的保护","促进当地社区的发展","高强度开发旅游资源","强调游客的教育与参与"],"a":[2],"e":"生态旅游强调保护环境、社区受益、教育参与，不是高强度开发。"},{"t":"single","no":24,"q":"以下哪一项不属于生态工业的典型特征?（ ）","o":["资源高效利用","高排放低产出","环境友好","经济协同"],"a":[1],"e":"生态工业特征为资源高效利用、环境友好、经济协同，不包括高排放低产出。"},{"t":"single","no":25,"q":"生态旅游相较于传统旅游最突出的特点是?（ ）","o":["游玩项目更多样","更注重生态环境保护与可持续发展","配套设施更完善","门票价格更低"],"a":[1],"e":"生态旅游最突出的特点是注重生态环境保护与可持续发展。"},{"t":"single","no":26,"q":"循环经济通过发展生态产业,建立生态产业园区,把上游生产过程的副产品或废物用作下游生产过程的（ ）,形成企业间的产业代谢和共生关系。","o":["副产品","原料","废物","能量来源"],"a":[1],"e":"循环经济把上游副产品或废物作为下游原料，形成企业间共生关系。"},{"t":"single","no":27,"q":"生态旅游开发中，以下哪一项是贵州梵净山生态旅游发展的核心理念?（ ）","o":["开发优先、兼顾保护","旅游开发带动生态保护","生态保护第一、旅游开发第二","只保护不开发"],"a":[2],"e":"梵净山坚持生态保护第一、旅游开发第二。"},{"t":"single","no":28,"q":"生态农业是农、林、牧、副、渔各业综合起来的大农业,又是综合起来,适应市场经济发展的现代农业（ ）。","o":["农业生产、流通、运输","农业生产、分配、消费","农业生产、加工、销售","农业流通、交换、销售"],"a":[2],"e":"生态农业是农林牧副渔综合经营，涵盖生产、加工、销售全链条。"},{"t":"single","no":29,"q":"2016年8月，中央在《关于设立统一规范的国家生态文明试验区的意见》中指出，（ ）因为生态基础较好，成为首批国家生态文明试验区之一。","o":["江苏省","浙江省","四川省","贵州省"],"a":[3],"e":"2016年贵州成为首批国家生态文明试验区之一。"},{"t":"single","no":30,"q":"当前中国环境压力和经济发展压力大，需要我们从战略高度来做好（ ）建设，从全国到地方全面贯彻落实好国家战略。","o":["政治文明","生态文明","文化文明","社会文明"],"a":[1],"e":"环境与经济发展压力下，必须从战略高度推进生态文明建设。"},{"t":"single","no":31,"q":"习近平总书记指出，（ ）是最公平的公共产品，是最普惠的民生福祉。","o":["经济发展","良好生态环境","社会保障","公共服务"],"a":[1],"e":"习近平指出：良好生态环境是最公平的公共产品，是最普惠的民生福祉。"},{"t":"single","no":32,"q":"中共中央、国务院正式批复贵州成为首批国家生态文明试验区的时间是（ ）。","o":["2014 年 6 月","2016 年 6 月","2018 年 6 月","2020 年 6 月"],"a":[1],"e":"2016年6月，中共中央、国务院批复贵州为首批国家生态文明试验区。"},{"t":"single","no":33,"q":"无痕山林是始于美国的一种户外运动方式,旨在提醒人们在自然中活动时,其意义在于。（ ）","o":["严禁在原始森林游走","在生态旅游中不要留下垃圾","关注并身体力行地保护与维护当地的生态环境","关注当地生态环境,不留下旅游痕迹"],"a":[3],"e":"无痕山林（LNT）强调关注当地生态环境，不留下旅游痕迹。"},{"t":"single","no":34,"q":"贵州颁布实施了全国首部（ ）赋能生态文明建设的地方性法规，为全国数字生态治理提供了贵州经验。","o":["人工智能","大数据","物联网","区块链"],"a":[1],"e":"贵州颁布全国首部大数据赋能生态文明建设的地方性法规。"},{"t":"single","no":35,"q":"下列不属于践行绿色低碳生活方式的是（ ）。","o":["优先选择公共交通、自行车出行","践行 “光盘行动”，减少食物浪费","频繁使用一次性餐具和塑料袋","节约用电用水，做好垃圾分类"],"a":[2],"e":"频繁使用一次性餐具和塑料袋不属于绿色低碳生活方式。"},{"t":"single","no":36,"q":"为了深化习近平生态文明思想的大众化传播,提高全社会生态文明意识,增强全民生态环境保护的思想自觉和行动自觉,依据《全国人民代表大会常务委员会关于设立全国生态日的决定》,将（ ）设立为全国生态日。","o":["6月18日","1月1日","8月15日","3月12日"],"a":[2],"e":"全国生态日为每年8月15日（2023年设立）。"},{"t":"single","no":37,"q":"《贵州省碳达峰实施方案》明确的贵州省实现碳达峰目标的时间为（ ）。","o":["2025年前","2028年前","2035年前","2030年前"],"a":[3],"e":"《贵州省碳达峰实施方案》提出力争2030年前实现碳达峰。"},{"t":"single","no":38,"q":"（ ）是贵州省精准扶贫的创新性做法,是按照严格的科学方法,把贫困户拥有的符合条件的林地资源,以每棵树吸收的二氧化碳作为产品,面向全社会进行销售。","o":["生物碳票","汇票","森林碳汇","单株碳汇"],"a":[3],"e":"单株碳汇把贫困户林地按每棵树吸收的二氧化碳作为产品销售。"},{"t":"single","no":39,"q":"在学校,（ ）不是践行生活方式绿色化的具体体现。","o":["纸张两面使用","随手关灯","不踩草地","浪费粮食"],"a":[3],"e":"浪费粮食不符合绿色生活方式，其余三项都是绿色行为。"},{"t":"single","no":40,"q":"旅游中,下面行为不提倡的是（ ）。","o":["爱护花草,不随意采摘","不惊扰动物","购买受保护和濒危的动植物当纪念品","不随意食用野生动物和采食野果、野菜"],"a":[2],"e":"受保护和濒危的动植物制品禁止买卖，不应作为纪念品购买。"},{"t":"single","no":41,"q":"根据《中华人民共和国大气污染防治法》和有关法律法规的规定,结合贵州省实际情况,贵州省环境保护厅2016年制定了。（ ）","o":["贵州省大气污染防治行动计划","贵州省大气污染防治办法","贵州省大气污染防治法","贵州省大气污染防治条例"],"a":[3],"e":"2016年贵州省制定《贵州省大气污染防治条例》。"},{"t":"single","no":42,"q":"（ ）是生态文明社会的最基本标志。","o":["生态文明","物质文明","精神文明","人类文明"],"a":[0],"e":"生态文明是生态文明社会的最基本标志。"},{"t":"single","no":43,"q":"贵州省委、省政府全面推进美丽贵州建设，到 2027 年的目标不包括以下哪一项（ ）?","o":["美丽贵州建设成效显著","形成一批市县实践样板","基本实现美丽贵州目标","“两山” 上游生态安全屏障更加牢固"],"a":[2],"e":"基本实现美丽贵州是2035年目标，不属于2027年目标。"},{"t":"multi","no":1,"q":"贵州建设国家生态文明试验区的意义包括( )。","o":["有利于发挥贵州的生态环境优势和生态文明体制机制创新成果优势，探索一批可推广的生态文明重大制度成果","有利于推进供给侧结构性改革，培育发展绿色经济，形成体现生态环境价值、增加生态产品绿色产品供给的制度体系","有利于解决关系人民群众切身利益的突出资源环境问题，让人民群众共建绿色家园、共享绿色福祉","有利于贵州政治、经济和文化的快速发展，完成脱贫攻坚任务"],"a":[0,1,2],"e":"ABC。贵州建设试验区的意义不包括“完成脱贫攻坚任务”这一表述（D）。"},{"t":"multi","no":2,"q":"以下哪些制度和政策是生态文明建设的重要保障( )?","o":["生态保护红线制度","生态补偿制度","绿色金融政策","生态文明建设目标评价考核制度"],"a":[0,1,2,3],"e":"ABCD。生态保护红线、生态补偿、绿色金融、目标评价考核都是生态文明建设的重要制度保障。"},{"t":"multi","no":3,"q":"关于花江石漠化治理有关表述正确的有( )。","o":["按照地理学与生态学系统论思想和方法，以村寨为单元","以人地矛盾系统协调为线索，以蓄水、治土、造林为核心","以不同等级石漠化综合治理为对策，以生态经济协调发展为目标","将工程措施、生物措施、农艺措施、管理措施等多种技术措施进行捆绑、组装和科学配置"],"a":[1,2,3],"e":"BCD。花江石漠化治理以人地矛盾系统协调为线索、蓄水治土造林为核心，综合运用多种措施。"},{"t":"multi","no":4,"q":"习近平总书记在中共中央政治局第六次集体学习时强调，推进生态文明建设，必须树立( )的生态文明理念。","o":["尊重自然","顺应自然","保护自然","大力开发能源"],"a":[0,1,2],"e":"ABC。推进生态文明建设必须树立尊重自然、顺应自然、保护自然的理念。"},{"t":"multi","no":5,"q":"习近平生态文明思想的理论引领意义包括( )。","o":["丰富马克思主义关于人与自然关系思想的内涵","提升了中华文明生态智慧的时代价值","深化了中国特色社会主义对于发展与保护关系的认识","拓展了全球环境治理的系统发展理论"],"a":[0,1,2],"e":"ABC。D“拓展全球环境治理的系统发展理论”不属于其理论引领意义。"},{"t":"multi","no":6,"q":"生态文明思想在全球范围内的实践包括哪些方面( )?","o":["推动绿色能源转型","加强生物多样性保护","减少温室气体排放","促进国际合作应对气候变化"],"a":[0,1,2,3],"e":"ABCD。绿色能源转型、生物多样性保护、减排、国际合作都是全球实践方向。"},{"t":"multi","no":7,"q":"贵州生态文明建设始终保持( )两条底线。","o":["发展","绿色","环保","生态"],"a":[0,3],"e":"AD。贵州守好发展和生态两条底线。"},{"t":"multi","no":8,"q":"生态文明思想的发展过程中，以下哪些事件或会议起到了重要推动作用( )?","o":["1972年联合国人类环境会议","1992年里约地球峰会","2012年中国共产党第十八次全国代表大会","2015年联合国通过《2030年可持续发展议程》"],"a":[0,1,2,3],"e":"ABCD。1972年人类环境会议、1992年里约地球峰会、2012年十八大、2015年可持续发展议程均有推动作用。"},{"t":"multi","no":9,"q":"以下哪些案例是中国生态文明建设的典型代表( )?","o":["浙江安吉余村的生态经济转型","塞罕坝从荒漠到林海的生态修复","贵州石漠化治理的生态实践","青海三江源的生态保护工程"],"a":[0,1,2,3],"e":"ABCD。余村、塞罕坝、贵州石漠化治理、青海三江源都是中国生态文明建设典型。"},{"t":"multi","no":10,"q":"关于工业文明与生态文明关系的表述正确的有( )。","o":["工业文明与工业文明是截然对立的文明形态","生态文明是工业文明的高级形态","生态文明是工业文明的高级阶段","生态文明是工业文明社会出现的更高级的文明形态"],"a":[1,2,3],"e":"BCD。生态文明是工业文明之后更高级的文明形态；A表述有误。"},{"t":"multi","no":11,"q":"以下描述正确的是( )。","o":["中国是碳排放的第一大国","中国是能源消费第一大国","中国是世界节能和利用新能源第一大国","中国是世界可再生能源的第一大国"],"a":[0,1,2,3],"e":"ABCD。中国是碳排放、能源消费第一大国，也是节能与可再生能源第一大国。"},{"t":"multi","no":12,"q":"下列属于贵州省国家一级保护动物的是( )。","o":["黔金丝猴","黑颈鹤","金蟒","穿山甲"],"a":[0,1],"e":"AB。黔金丝猴、黑颈鹤是贵州国家一级保护动物。"},{"t":"multi","no":13,"q":"以下属于入侵到贵州的外来物种是( )。","o":["紫茎泽兰","喜旱莲子草","凤眼莲","福寿螺"],"a":[0,1,2,3],"e":"ABCD。紫茎泽兰、喜旱莲子草、凤眼莲、福寿螺都是入侵贵州的外来物种。"},{"t":"multi","no":14,"q":"生境破碎化研究的生态学理论基础包括( )。","o":["景观生态学理论","岛屿生物地理学理论","复合种群生物学理论","系统生态学理论"],"a":[0,1,2],"e":"ABC。生境破碎化研究以景观生态学、岛屿生物地理学、复合种群生物学为理论基础。"},{"t":"multi","no":15,"q":"生物多样性包括( )三个层次。","o":["遗传多样性","物种多样性","生态系统多样性","生态价值多样性"],"a":[0,1,2],"e":"ABC。生物多样性包括遗传（基因）多样性、物种多样性、生态系统多样性。"},{"t":"multi","no":16,"q":"水污染的危害有( )。","o":["污染物通过饮水和食物进入人体，影响人类的身体健康","破坏水体中的生态平衡","影响水生动植物，进一步影响人类的生存","破坏工农业生产，严重阻碍经济的持续增长"],"a":[0,1,2,3],"e":"ABCD。水污染危害人体健康、破坏水生生态、加剧水资源短缺、影响工农业生产。"},{"t":"multi","no":17,"q":"主要的气态大气污染物包括( )。","o":["硫氧化物","氮氧化物","碳氧化物","碳氢化合物"],"a":[0,1,2,3],"e":"ABCD。硫氧化物、氮氧化物、碳氧化物、碳氢化合物都是主要气态大气污染物。"},{"t":"multi","no":18,"q":"下面哪一些属于土壤污染( )?","o":["重金属污染","荒漠化","农药污染","化肥污染"],"a":[0,2,3],"e":"ACD。重金属、农药、化肥污染属于土壤污染；荒漠化属于土地退化，不是土壤污染类型。"},{"t":"multi","no":19,"q":"世界上应对全球气候变暖的具有法律效力的国家公约有( )。","o":["联合国气候变化框架公约","京都议定书","巴黎协定","斯德哥尔摩宣言"],"a":[0,1,2],"e":"ABC。《联合国气候变化框架公约》《京都议定书》《巴黎协定》均具法律效力；《斯德哥尔摩宣言》不具约束力。"},{"t":"multi","no":20,"q":"重金属污染指由重金属或其化合物造成的环境污染，重金属长期累积在自然界中具有生物链污染的危害性。日常生活中使用的( )处置不当会造成重金属污染?","o":["手机线路板","电视机内部元器件","水银温度计内的水银","超市售卖的矿泉水"],"a":[0,1,2],"e":"ABC。手机线路板、电视机元器件、水银温度计含重金属，处置不当会造成污染。"},{"t":"multi","no":21,"q":"中国的生态农业是一个融合自然、经济与社会的综合生产体系，其理论基础包括（ ）。","o":["系统学原理","生态学原理","生态经济学原理","环境科学原理"],"a":[0,1,2],"e":"ABC。生态农业的理论基础是系统学、生态学、生态经济学原理。"},{"t":"multi","no":22,"q":"密集发生的环境公害事件使人们意识到工业现代化在创造生产率提高和物质产品增长奇迹的同时也引发了（ ）等一系列问题。","o":["资源枯竭","环境污染","全球变化","厄尔尼诺"],"a":[0,1,2],"e":"ABC。工业现代化引发资源枯竭、环境污染、全球变化；厄尔尼诺是自然现象。"},{"t":"multi","no":23,"q":"贵州发展绿色生态产业的优势条件包括：（ ）","o":["得天独厚的生态资源禀赋","鲜明的山地特色产业基础","清晰的生态优先发展定位","持续完善的政策支撑体系"],"a":[0,1,2,3],"e":"ABCD。贵州绿色生态产业优势：生态资源禀赋、山地特色产业基础、生态优先定位、政策支撑。"},{"t":"multi","no":24,"q":"发展生态工业的综合效益包括以下哪些方面?（ ）","o":["环境效益：减少废弃物排放、节约自然资源、降低碳排放","经济效益：提升资源利用效率、降低生产成本、增强产品竞争力","社会效益：创造优质就业岗位、推动产业转型升级、助力可持续发展","政治效益：扩大地方影响力、提升财政收入规模"],"a":[0,1,2],"e":"ABC。生态工业综合效益包括环境效益、经济效益、社会效益；D“政治效益”不属于。"},{"t":"multi","no":25,"q":"贵州梵净山生态旅游开发的主要经验包括：（ ）","o":["坚持生态优先、保护第一的发展理念，落实严格生态管控措施","遵循科学规划原则，实行梯级开发，严格控制在生态承载范围以内","推行限流预约制度，优化旅游线路，降低旅游活动对生态环境的干扰","健全社区参与和生态补偿机制，推动生态价值向经济价值合理转化"],"a":[0,1,2,3],"e":"ABCD。梵净山经验：生态优先、科学规划、限流预约、社区参与与生态补偿。"},{"t":"multi","no":26,"q":"以下选项中，属于贵州生态渔业发展主要经验的有：（ ）","o":["因地制宜构建生态化养殖空间布局","严格落实养殖尾水治理要求","深化产学研合作与技术创新","健全生态补偿机制带动农民增收"],"a":[0,1,2,3],"e":"ABCD。贵州生态渔业：因地制宜布局、尾水治理、产学研合作、生态补偿带动增收。"},{"t":"multi","no":27,"q":"美丽乡村建设的核心内涵要求打造（ ）的新型乡村发展形态。（ ）","o":["生态宜居","生产发展","生活富裕","乡风文明"],"a":[0,1,2,3],"e":"ABCD。美丽乡村核心内涵包括生态宜居、生产发展、生活富裕、乡风文明。"},{"t":"multi","no":28,"q":"以下哪些属于生态工业实现资源循环利用的方式?（ ）","o":["废弃物回收再利用","副产品资源化利用","能源梯级回收利用","构建上下游产业生态链"],"a":[0,1,2,3],"e":"ABCD。资源循环利用方式包括废弃物回收、副产品资源化、能源梯级利用、上下游生态链。"},{"t":"multi","no":29,"q":"现代农业在给人们带来高效的劳动生产率和丰富的物质产品的同时,也造成了生态危机,主要包括（ ）。","o":["土壤侵蚀","化肥和农药用量上升","环境污染","能源危机加剧"],"a":[0,1,2,3],"e":"ABCD。现代农业生态危机包括土壤侵蚀、化肥农药用量上升、环境污染、能源危机加剧。"},{"t":"multi","no":30,"q":"可被视为循环经济的实现途径的有（ ）。","o":["传统工业","生态工业","清洁生产","绿色工业"],"a":[1,2,3],"e":"BCD。循环经济的实现途径是生态工业、清洁生产、绿色工业，传统工业不是。"},{"t":"multi","no":31,"q":"建设美丽中国要求把农村打造成为“（ ）”的幸福家园，不断提高农民的生活质量与幸福指数。","o":["宜居","宜业","宜游","宜乐"],"a":[0,1,2],"e":"ABC。建设美丽中国要求把农村打造为宜居、宜业、宜游的幸福家园。"},{"t":"multi","no":32,"q":"《关于支持贵州在新时代西部大开发上创新路的意见》明确了贵州作为“四区一高地”的战略地位,以下属于“四区”的有（ ）。","o":["西部大开发综合改革示范区","生态脱贫攻坚示范区","生态文明建设先行区","数字经济发展创新区"],"a":[0,2,3],"e":"ACD。“生态脱贫攻坚示范区”表述不规范，正确为“巩固拓展脱贫攻坚成果样板区”（B错误）。"},{"t":"multi","no":33,"q":"坚持人与自然和谐共生，要求我们必须（ ）。","o":["尊重自然","顺应自然","保护自然","征服自然"],"a":[0,1,2],"e":"ABC。人与自然和谐共生要求尊重自然、顺应自然、保护自然，不是征服自然。"},{"t":"multi","no":34,"q":"下列关于 “生态惠民、生态利民、生态为民” 的实践路径，正确的有（ ）。","o":["深入打好蓝天、碧水、净土保卫战，改善人居环境","完善生态环境基础设施，提升公共生态产品供给能力","拓宽生态产品价值实现渠道，让群众共享生态红利","健全公众参与机制，保障群众的生态环境知情权、监督权"],"a":[0,1,2,3],"e":"ABCD。四个选项都是“生态惠民、生态利民、生态为民”的实践路径。"},{"t":"multi","no":35,"q":"习近平提出的“人与自然生命共同体”理念包括。（ ）","o":["坚持人与自然和谐共生","坚持以生态为本","坚持共同但有区别的责任原则","坚持多边主义","坚持系统治理","坚持绿色发展"],"a":[0,2,3,4,5],"e":"ACDEF。六条原则中应为“坚持以人为本”，B“以生态为本”表述错误。"},{"t":"multi","no":36,"q":"绿色消费行为主要包括（ ）。","o":["以经济适度为导向的低碳生活","以绿色环保为导向的低碳交通","以营养健康为导向的低碳饮食","以舒适享受为导向的消费行为"],"a":[0,1,2],"e":"ABC。绿色消费包括低碳生活、低碳交通、低碳饮食；D舒适享受型消费不属于。"},{"t":"multi","no":37,"q":"生态产品主要内容包括（ ）。","o":["物质产品","服务产品","生态产品","娱乐产品"],"a":[0,1,2],"e":"ABC。生态产品包括物质产品、服务产品、生态产品（调节与文化服务）。"},{"t":"multi","no":38,"q":"以下属于生态文明社会资源配置生态原则的是（ ）。","o":["弱肉强食原则","协调进化原则","资源节约原则","环境安全原则"],"a":[1,2,3],"e":"BCD。生态文明资源配置原则为协调进化、资源节约、环境安全，不包括弱肉强食。"},{"t":"multi","no":39,"q":"2018年,签订赤水河流域横向生态补偿协议,建立跨省流域生态协商补偿机制,并共同出资2亿元设立赤水河流域横向生态补偿资金（ ）。","o":["贵州","云南","四川","重庆"],"a":[0,1,2],"e":"ABC。2018年贵州、云南、四川三省签订协议，共同出资2亿元设立补偿资金。"},{"t":"multi","no":40,"q":"贵州省要在构筑“两江生态屏障”中做示范,“两江”是指。（ ）","o":["长江","珠江","清水江","都柳江"],"a":[0,1],"e":"AB。“两江”指长江、珠江，贵州要构筑其上游生态屏障。"},{"t":"judge","no":1,"q":"道路对大多数动物的影响是比较小的。( )","o":["对","错"],"a":[1],"e":"错。道路会造成动物死亡和生境阻隔，对大多数动物影响不小。"},{"t":"judge","no":2,"q":"人类已经成为全球环境变化的驱动力。( )","o":["对","错"],"a":[0],"e":"对。人类活动已经成为全球环境变化的重要驱动力。"},{"t":"judge","no":3,"q":"当动物的自然生存条件不复存在的时候可以将动物暂时喂养在动物园。( )","o":["对","错"],"a":[0],"e":"对。自然生存条件丧失时可暂时人工饲养。"},{"t":"judge","no":4,"q":"土壤污染治理与土壤修复方法中可以利用植物、动物、微生物吸收降解和转化土壤污染物。( )","o":["对","错"],"a":[0],"e":"对。植物、动物、微生物能吸收、降解、转化土壤污染物。"},{"t":"judge","no":5,"q":"旅游归来应清洁车辆,防止携带生物造成生物入侵。( )","o":["对","错"],"a":[0],"e":"对。旅行归来清洁车辆，防止携带生物造成生物入侵。"},{"t":"judge","no":6,"q":"我国卢永根院士和骆世明教授提出：凡是把生态效益列入发展目标，并且自觉地把生态学原理运用于生产的农业都可以称为生态农业。（ ）","o":["对","错"],"a":[0],"e":"对。该表述与卢永根、骆世明对生态农业的界定一致。"},{"t":"judge","no":7,"q":"有学者认为，真正的、完整的生态农业理论与技术诞生在西方发达国家，而非中国。（ ）","o":["对","错"],"a":[1],"e":"错。完整生态农业理论与技术并非只诞生于西方，中国也有重要贡献。"},{"t":"judge","no":8,"q":"美丽乡村建设主要是村庄外观整洁和基础设施完善，与农业绿色发展、生态保护制度建设关系不大。（ ）","o":["对","错"],"a":[1],"e":"错。美丽乡村不只是外观整治，还包括农业绿色发展与生态保护制度建设。"},{"t":"judge","no":9,"q":"“良好生态环境是最普惠的民生福祉”意味着贵州在推进乡村振兴过程中，不仅要发展产业，还要重视农村人居环境整治和生态环境改善。（ ）","o":["对","错"],"a":[0],"e":"对。良好生态环境是最普惠的民生福祉，乡村振兴要兼顾产业与人居环境。"},{"t":"judge","no":10,"q":"清洁生产对生产过程，要求节约原材料和能源淘汰有毒原材料，削减所有废物的数量和毒性。（ ）","o":["对","错"],"a":[0],"e":"对。清洁生产要求节约原材料和能源、淘汰有毒原材料、削减废物数量和毒性。"},{"t":"judge","no":11,"q":"生态工业与传统意义上工厂企业内部简单的资源综合利用和废弃物利用本质上是一样的。（ ）","o":["对","错"],"a":[1],"e":"错。生态工业强调企业间共生网络，与传统厂内资源综合利用本质不同。"},{"t":"judge","no":12,"q":"“生态农业”是针对“石油农业”提出的概念。（ ）","o":["对","错"],"a":[0],"e":"对。生态农业正是针对石油农业的高投入、高污染而提出的。"},{"t":"judge","no":13,"q":"经过40多年的实践,国际上初步形成了生态旅游的三个核心理念:保护、负责 和维护游客利益。（ ）","o":["对","错"],"a":[1],"e":""},{"t":"judge","no":14,"q":"造纸厂建设在生态工业园区是不合理的。（ ）","o":["对","错"],"a":[1],"e":"错。造纸厂可通过废物交换、循环利用融入生态工业园区，并非不合理。"},{"t":"judge","no":15,"q":"贵州成为我国世界自然遗产数量最多的省份。（ ）","o":["对","错"],"a":[0],"e":"对。贵州是我国世界自然遗产数量最多的省份。"},{"t":"judge","no":16,"q":"面对全球性生态环境危机,我们应该促进关于人类自身进化的意识分支充分发展,确立生态意识、确立生态文明观。","o":["对","错"],"a":[0],"e":"对。面对全球生态危机应确立生态意识、生态文明观。"},{"t":"judge","no":17,"q":"贵州省乡村振兴战略以“六在农家·美丽乡村”建设为主抓手,远谋近施,分阶段推进。","o":["对","错"],"a":[1],"e":"错。贵州的品牌表述是“四在农家·美丽乡村”，不是“六在农家”。"},{"t":"judge","no":18,"q":"贵州生态文明建设试验区建设中形成了“一大战略、五个绿色、五个结合”的建设格局,一大战略即大扶贫战略行动。","o":["对","错"],"a":[1],"e":""},{"t":"judge","no":19,"q":"贵州省利用“互联网+时代”开展生态环境治理案例被2018年全国环境互联网会议评为智慧环保十大创新案例。","o":["对","错"],"a":[0],"e":"对。该案例获评2018年全国环境互联网会议智慧环保十大创新案例。"},{"t":"judge","no":20,"q":"开阳磷煤化工生态工业示范基地的工业共生网络类型为嵌套型。","o":["对","错"],"a":[1],"e":""},{"t":"judge","no":21,"q":"广西贵糖集团的工业共生网络模式属于平等型工业共生网络。","o":["对","错"],"a":[1],"e":"错。广西贵糖集团属于依托型工业共生网络，不是平等型。"},{"t":"judge","no":22,"q":"旅游归来应清洁车辆,防止携带生物造成生物入侵。","o":["对","错"],"a":[0],"e":"对。旅行归来清洁车辆，防止携带生物造成生物入侵。"},{"t":"judge","no":23,"q":"进行野外露营时,“无痕山林”理念推荐的行动原则是好的露营地要靠寻找而非“制造”。","o":["对","错"],"a":[0],"e":"对。无痕山林倡导好的露营地靠寻找而非“制造”。"},{"t":"judge","no":24,"q":"生态环境保护是功在当代、利在千秋的事业，要坚持保护优先、自然恢复为主。","o":["对","错"],"a":[0],"e":"对。保护优先、自然恢复为主是生态文明建设的重要原则。"},{"t":"judge","no":25,"q":"全面深化改革要求完善生态文明建设绩效考核体系，“把资源节约、环境友好、生态效益等体现生态文明建设状况的指标纳入经济社会发展评价体系”，不再简单以GDP增长率论英雄。","o":["对","错"],"a":[0],"e":"对。完善生态文明绩效考核体系，把资源节约、环境友好、生态效益纳入评价，不再简单以GDP论英雄。"},{"t":"short","no":1,"q":"如何理解绿水青山就是金山银山?","o":[],"a":[],"ref":"（开放题，按“理念—案例—对策”三段作答）\n①理念：绿水青山就是金山银山是习近平生态文明思想的重要理念，强调生态优势可以转化为发展优势，保护生态环境就是保护生产力、改善生态环境就是发展生产力。\n②案例：浙江安吉余村关停矿山、发展生态旅游；贵州赤水河流域生态补偿、梵净山保护优先、单株碳汇等，把生态优势转化为经济收益。\n③对策：坚持生态优先、绿色发展，完善生态补偿和生态产品价值实现机制，推动绿色低碳生活方式，让群众共建共享生态红利。","e":""}];
+const KNOW = [{"title":"一、生态文明基本理论","items":["科学发展观的核心是以人为本。","生态文明建设的核心是正确处理经济发展与环境保护的关系。","五位一体总布局由党的十八大报告确立，生态文明提高到与物质文明、政治文明、精神文明并列的高度。","目标节点：加快构建生态文明体系，确保到2035 年生态环境质量实现根本好转，美丽中国目标基本实现；到本世纪中叶建成美丽中国。","良好生态环境是最公平的公共产品，是最普惠的民生福祉（习近平）。","生态文明建设主要任务：优化国土空间开发格局、全面促进资源节约、加大自然生态系统和环境保护力度、加强生态文明制度建设。","必须树立尊重自然、顺应自然、保护自然的生态文明理念。","塞罕坝：荒漠变林海，核心经验是植树造林与生态修复。","世界上第一个应对全球气候变暖、具有法律效力的国际公约是《联合国气候变化框架公约》（1992 年）。","中国生态文明建设的典型代表：塞罕坝林场、浙江千村示范万村整治、福建长汀水土流失治理、贵州石漠化治理等。"]},{"title":"二、生态环境问题","items":["我国南方主要缺水类型是水质性缺水（北方为资源性缺水）。","生物量占全球植物 90% 以上的是海洋藻类（浮游植物）。","《生物多样性公约》中，外来物种入侵被认为是对生物多样性的第二大威胁，仅次于生境丧失。","生物多样性三个层次：遗传（基因）多样性、物种多样性、生态系统多样性。","生境破碎化：连续生境被分割成孤立斑块，导致种群隔离、基因交流受阻、物种灭绝风险上升。","外来入侵物种：由人为引入、在本地自然或半自然生态系统中建立种群、并对本地生物多样性或生产生活造成危害的物种。入侵贵州的常见种：紫茎泽兰、水葫芦（凤眼莲）、福寿螺、加拿大一枝黄花、空心莲子草。","不可再生能源：煤、石油、天然气、核燃料；可再生能源：水能、风能、太阳能、生物质能、地热能。","贵州土壤危机的突出表现是石漠化（喀斯特地区水土流失、基岩裸露）。","贵州 2017 年底全面建立河长制，统筹河湖管理保护规划。","水污染危害：危害人体健康、破坏水生生态、加剧水资源短缺、影响工农业生产。","主要气态大气污染物：二氧化硫、氮氧化物、一氧化碳、挥发性有机物、颗粒物（PM10/PM2.5）。","土壤污染类型：重金属污染、农药化肥污染、持久性有机物污染、放射性污染、病原微生物污染。","重金属污染：铅、镉、汞、铬、砷等，具有生物富集与食物链传递危害。","应对气候变化的国际公约体系：《联合国气候变化框架公约》—《京都议定书》—《巴黎协定》。"]},{"title":"三、生态产业（农业·工业·旅游）","items":["石油农业：以石油（化石能源）为基础的高度工业化农业，高投入、高产出、高污染。","生态农业：农林牧副渔综合经营、按生态学原理组织生产、适应市场经济的现代农业；卢永根、骆世明提出“把生态效益列入发展目标并自觉运用生态学原理的农业都叫生态农业”。","循环经济核心是 3R：减量化（Reduce）、再利用（Reuse）、资源化（Recycle）；把上游副产品或废物作为下游原料，形成企业间产业代谢与共生关系。","生态工业特征：园区化、链条化、清洁生产、资源循环利用；与传统“厂内综合利用”本质不同，强调企业之间的共生网络。","工业共生网络类型：平等型、依托型、嵌套型。贵糖集团＝依托型；开阳磷煤化工基地＝嵌套型。","清洁生产：对生产过程节约原材料和能源、淘汰有毒原材料、削减废物数量和毒性。","生态旅游最突出特点是保护优先、负责任、可持续，兼顾游客利益与社区受益；国际上形成保护、负责、维护游客利益三个核心理念。","贵州生态旅游样板：梵净山（保护优先、限量预约、社区共建）、荔波喀斯特、赤水丹霞。","美丽乡村核心内涵：产业兴旺、生态宜居、乡风文明、治理有效、生活富裕；不只是外观整治。","贵州生态产业优势：气候立体、生物资源丰富、喀斯特景观独特、政策先行（试验区）。","贵州特色生态农业：茶叶、刺梨、辣椒、食用菌、中药材；首要原则是生态优先、绿色发展。"]},{"title":"四、贵州实践与绿色生活","items":["2016 年 6 月，中共中央、国务院批复贵州成为首批国家生态文明试验区（与福建、江西同为第一批）。","贵州始终守好发展和生态两条底线。","全国生态日：每年 8 月 15 日（2023 年设立）。","《贵州省碳达峰实施方案》：力争 2030 年前实现碳达峰。","单株碳汇：贵州精准扶贫创新做法，把贫困户林地资源按每棵树吸收的二氧化碳计为产品面向社会销售。","贵州颁布全国首部大数据赋能生态文明建设的地方性法规。","赤水河流域横向生态补偿：2018 年贵州、云南、四川三省签订协议，共同出资 2 亿元设立补偿资金。","“两江”生态屏障：长江、珠江上游生态屏障。","“四区一高地”：西部大开发综合改革示范区、巩固拓展脱贫攻坚成果样板区（生态脱贫）、生态文明建设先行区、数字经济发展创新区 + 内陆开放型经济新高地。","美丽贵州建设 2027 年目标：成效显著、形成一批市县实践样板、生态安全屏障更加牢固；“基本实现美丽贵州”是 2035 年目标。","《贵州省大气污染防治条例》2016 年由贵州省人大制定。","贵州生态文明试验区建设格局：“一大战略（大扶贫战略行动）、五个绿色、五个结合”；“六在农家·美丽乡村”为乡村振兴主抓手。","无痕山林（LNT） 七原则：提前规划与准备；在可耐受地面行走与露营；妥善处理垃圾；保持自然原貌；减低用火影响；尊重野生动物；考虑其他游客。","绿色低碳生活方式：公共交通/骑行、光盘行动、节水节电、垃圾分类；不属于的是频繁使用一次性餐具和塑料袋。","生态产品：物质产品 + 服务产品 + 生态产品（调节与文化服务）。","生态文明社会资源配置的生态原则：协调进化原则、资源节约原则、环境安全原则（弱肉强食不是）。","人与自然生命共同体六条：坚持人与自然和谐共生、坚持绿色发展、坚持系统治理、坚持以人为本、坚持多边主义、坚持共同但有区别的责任原则。","“四区”之外的陷阱项：“生态脱贫攻坚示范区”表述不规范，正确为“巩固拓展脱贫攻坚成果样板区”。"]}];
+const TYPES = {single:"单选题", multi:"多选题", judge:"判断题", short:"简答题"};
+const LETTERS = "ABCDEF";
+const BOOK_KEY = "eco_quiz_wrongbook_v1";
+
+/* ================== 状态 ================== */
+const S = {
+  type: "all",
+  count: 20,
+  shuffle: true,
+  pool: [],
+  i: 0,
+  picked: [],
+  missed: [],
+  t0: 0,
+  multiSel: [],
+  shortRevealed: false
+};
+const $ = id => document.getElementById(id);
+
+/* ================== 通用 ================== */
+function esc(s){
+  return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+}
+function shuffle(a){
+  for(let i=a.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [a[i],a[j]] = [a[j],a[i]];
+  }
+  return a;
+}
+function sameSet(a, b){
+  return a.length === b.length && a.every(x => b.includes(x));
+}
+function isCorrect(q, p){
+  if(p === null || p === undefined) return false;
+  if(q.t === "single" || q.t === "judge") return p === q.a[0];
+  if(q.t === "multi") return Array.isArray(p) && sameSet(p, q.a);
+  if(q.t === "short") return p === true;
+  return false;
+}
+
+/* ================== 错题本 ================== */
+function loadBook(){
+  try{
+    const a = JSON.parse(localStorage.getItem(BOOK_KEY) || "[]");
+    return Array.isArray(a) ? a : [];
+  }catch(e){ return []; }
+}
+function saveBook(a){
+  try{ localStorage.setItem(BOOK_KEY, JSON.stringify(a)); }catch(e){}
+}
+function qid(q){ return q.t + "#" + q.no; }
+function updateBookBadge(){
+  const n = loadBook().length;
+  $("btn-book").classList.toggle("hidden", n === 0);
+  $("book-n").textContent = n;
+}
+function addToBook(q){
+  const a = loadBook();
+  if(!a.includes(qid(q))){ a.push(qid(q)); saveBook(a); }
+  updateBookBadge();
+}
+function removeFromBook(q){
+  const a = loadBook();
+  const b = a.filter(x => x !== qid(q));
+  if(b.length !== a.length){ saveBook(b); updateBookBadge(); }
+}
+function openBook(){
+  const map = new Map(DATA.map(q => [qid(q), q]));
+  const pool = loadBook().map(id => map.get(id)).filter(Boolean);
+  if(pool.length) startQuiz(pool);
+}
+
+/* ================== 首页筛选 ================== */
+const TYPE_ITEMS = [["all","全部"],["single","单选题"],["multi","多选题"],["judge","判断题"],["short","简答题"]];
+function countOf(t){
+  return t === "all" ? DATA.length : DATA.filter(q => q.t === t).length;
+}
+function buildChips(){
+  const typeBox = $("type-chips");
+  typeBox.innerHTML = "";
+  TYPE_ITEMS.forEach(([k,label])=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (k === S.type ? " on" : "");
+    b.innerHTML = `<span>${label} · ${countOf(k)}</span>`;
+    b.onclick = ()=>{ S.type = k; buildChips(); };
+    typeBox.appendChild(b);
+  });
+
+  const numBox = $("num-chips");
+  numBox.innerHTML = "";
+  [10,20,50,0].forEach(n=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (n === S.count ? " on" : "");
+    b.innerHTML = `<span>${n === 0 ? "全部" : n + " 题"}</span>`;
+    b.onclick = ()=>{ S.count = n; buildChips(); };
+    numBox.appendChild(b);
+  });
+
+  const ordBox = $("ord-chips");
+  ordBox.innerHTML = "";
+  [[true,"随机打乱"],[false,"按题库顺序"]].forEach(([v,label])=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (v === S.shuffle ? " on" : "");
+    b.innerHTML = `<span>${label}</span>`;
+    b.onclick = ()=>{ S.shuffle = v; buildChips(); };
+    ordBox.appendChild(b);
+  });
+}
+
+/* ================== 组卷 / 开始 ================== */
+function makePool(){
+  let list = S.type === "all" ? DATA.slice() : DATA.filter(q => q.t === S.type);
+  if(S.shuffle) shuffle(list);
+  if(S.count && S.count < list.length) list = list.slice(0, S.count);
+  return list;
+}
+function startQuiz(poolOverride){
+  S.pool = poolOverride || makePool();
+  if(!S.pool.length) return;
+  S.i = 0;
+  S.picked = new Array(S.pool.length).fill(null);
+  S.missed = [];
+  S.t0 = Date.now();
+  S.multiSel = [];
+  S.shortRevealed = false;
+  $("view-home").classList.add("hidden");
+  $("view-know").classList.add("hidden");
+  $("view-result").classList.add("hidden");
+  $("view-quiz").classList.remove("hidden");
+  $("total").textContent = S.pool.length;
+  renderQ();
+  window.scrollTo(0,0);
+}
+
+/* ================== 渲染一题 ================== */
+function renderQ(){
+  const q = S.pool[S.i];
+  const picked = S.picked[S.i];
+  const answered = picked !== null && picked !== undefined;
+  const card = $("qcard");
+
+  $("cur").textContent = S.i + 1;
+  $("fill").style.width = ((S.i + (answered ? 1 : 0)) / S.pool.length * 100) + "%";
+  const right = S.pool.reduce((n, qq, idx) => n + (isCorrect(qq, S.picked[idx]) ? 1 : 0), 0);
+  $("score-live").textContent = "已答对 " + right;
+
+  const tags = `<span class="tag t-${q.t}">${TYPES[q.t]}</span>
+    <span class="tag">题库第 ${q.no} 题</span>`;
+
+  let inner = "";
+  if(q.t === "single" || q.t === "judge"){
+    inner = renderSingle(q, picked);
+  }else if(q.t === "multi"){
+    inner = renderMulti(q, picked);
+  }else{
+    inner = renderShort(q, picked);
+  }
+
+  card.innerHTML = `<div class="qmeta">${tags}</div>
+    <div class="qtext">${esc(q.q)}</div>
+    ${inner}
+    <button class="next" id="btn-next" ${answered ? "" : "disabled"}>${S.i === S.pool.length - 1 ? "查看结果" : "下一题"}</button>`;
+
+  bindQ(q);
+}
+
+function renderSingle(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  const ans = q.a[0];
+  const optHtml = q.o.map((t, i)=>{
+    let cls = "opt";
+    let mark = "";
+    if(answered){
+      cls += " locked";
+      if(i === ans){ cls += " correct"; mark = '<span class="mark ok">正确答案</span>'; }
+      else if(i === picked){ cls += " wrong"; mark = '<span class="mark no">你的选择</span>'; }
+      else{ cls += " dim"; }
+    }
+    return `<button class="${cls}" data-i="${i}" ${answered ? "disabled" : ""}>
+        <span class="badge">${LETTERS[i]}</span>
+        <span class="txt">${esc(t)} ${mark}</span>
+      </button>`;
+  }).join("");
+
+  let fb = "";
+  if(answered){
+    const ok = picked === ans;
+    fb = `<div class="fb show ${ok ? "good" : "bad"}">
+        <div class="fb-h">${ok ? "✅ 回答正确" : "❌ 回答错误"}</div>
+        <div>正确答案：${LETTERS[ans]}．${esc(q.o[ans])}</div>
+        ${q.e ? `<div class="fb-e">解析：${esc(q.e)}</div>` : ""}
+      </div>`;
+  }
+  return `<div class="opts">${optHtml}</div>${fb}`;
+}
+
+function renderMulti(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  const sel = answered ? picked : S.multiSel;
+  const optHtml = q.o.map((t, i)=>{
+    let cls = "opt";
+    let mark = "";
+    const isSel = sel.includes(i);
+    if(answered){
+      cls += " locked";
+      const isAns = q.a.includes(i);
+      if(isAns && isSel){ cls += " correct"; mark = '<span class="mark ok">选对</span>'; }
+      else if(isAns){ cls += " correct"; mark = '<span class="mark ok">正确答案</span>'; }
+      else if(isSel){ cls += " wrong"; mark = '<span class="mark no">错选</span>'; }
+      else{ cls += " dim"; }
+    }else if(isSel){
+      cls += " sel";
+    }
+    return `<button class="${cls}" data-i="${i}" ${answered ? "disabled" : ""}>
+        <span class="badge">${LETTERS[i]}</span>
+        <span class="txt">${esc(t)} ${mark}</span>
+      </button>`;
+  }).join("");
+
+  let fb = "";
+  if(answered){
+    const ok = sameSet(picked, q.a);
+    const ansLetters = q.a.map(i => LETTERS[i]).join("、");
+    fb = `<div class="fb show ${ok ? "good" : "bad"}">
+        <div class="fb-h">${ok ? "✅ 回答正确" : "❌ 回答错误"}</div>
+        <div>正确答案：${ansLetters}</div>
+        ${q.e ? `<div class="fb-e">解析：${esc(q.e)}</div>` : ""}
+      </div>`;
+  }
+  const submitHtml = answered ? "" : `<button class="submit" id="btn-submit" ${S.multiSel.length ? "" : "disabled"}>提交答案</button>`;
+  return `<div class="opts">${optHtml}</div>${submitHtml}${fb}`;
+}
+
+function renderShort(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  let html = "";
+  if(!S.shortRevealed && !answered){
+    html += `<button class="ghost" id="btn-reveal" style="margin-top:16px;">查看参考答案</button>`;
+  }else{
+    html += `<div class="refbox"><div class="ref-h">参考要点</div><div>${esc(q.ref).replace(/\n/g, "<br>")}</div></div>`;
+    if(answered){
+      const ok = picked === true;
+      html += `<div class="fb show ${ok ? "good" : "bad"}">
+          <div class="fb-h">${ok ? "✅ 已标记：我答对了" : "❌ 已标记：没答对"}</div>
+          <div class="fb-e">简答题按参考答案自评，答对计入“已答对”。</div>
+        </div>`;
+    }else{
+      html += `<div class="self-row">
+          <button class="self ok" id="btn-self-ok">我答对了</button>
+          <button class="self no" id="btn-self-no">没答对</button>
+        </div>`;
+    }
+  }
+  return html;
+}
+
+/* ================== 作答 ================== */
+function afterAnswer(q, correct){
+  if(correct) removeFromBook(q);
+  else addToBook(q);
+}
+
+function chooseSingle(idx){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  S.picked[S.i] = idx;
+  afterAnswer(q, idx === q.a[0]);
+  renderQ();
+}
+
+function toggleMulti(idx){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const pos = S.multiSel.indexOf(idx);
+  if(pos >= 0) S.multiSel.splice(pos, 1);
+  else S.multiSel.push(idx);
+  S.multiSel.sort((a,b)=>a-b);
+  renderQ();
+}
+
+function submitMulti(){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  if(!S.multiSel.length) return;
+  const sel = [...S.multiSel].sort((a,b)=>a-b);
+  S.picked[S.i] = sel;
+  afterAnswer(q, sameSet(sel, q.a));
+  S.multiSel = [];
+  renderQ();
+}
+
+function selfAssess(ok){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  S.picked[S.i] = ok;
+  afterAnswer(q, ok);
+  S.shortRevealed = true;
+  renderQ();
+}
+
+function bindQ(q){
+  const answered = S.picked[S.i] !== null && S.picked[S.i] !== undefined;
+  if(!answered){
+    if(q.t === "single" || q.t === "judge"){
+      $("qcard").querySelectorAll(".opt").forEach(b => {
+        b.onclick = ()=> chooseSingle(parseInt(b.dataset.i));
+      });
+    }else if(q.t === "multi"){
+      $("qcard").querySelectorAll(".opt").forEach(b => {
+        b.onclick = ()=> toggleMulti(parseInt(b.dataset.i));
+      });
+      const sb = $("btn-submit");
+      if(sb) sb.onclick = submitMulti;
+    }else{
+      const r = $("btn-reveal");
+      if(r) r.onclick = ()=>{ S.shortRevealed = true; renderQ(); };
+      const okb = $("btn-self-ok");
+      if(okb) okb.onclick = ()=> selfAssess(true);
+      const nob = $("btn-self-no");
+      if(nob) nob.onclick = ()=> selfAssess(false);
+    }
+  }
+  const nb = $("btn-next");
+  if(nb) nb.onclick = next;
+}
+
+function next(){
+  const p = S.picked[S.i];
+  if(p === null || p === undefined) return;
+  if(S.i < S.pool.length - 1){
+    S.i++;
+    S.multiSel = [];
+    S.shortRevealed = false;
+    renderQ();
+    window.scrollTo({top:0, behavior:"smooth"});
+  }else{
+    showResult();
+  }
+}
+
+/* ================== 结果 ================== */
+function reviewAnswer(q, chosen){
+  if(q.t === "short"){
+    return `<b class="ok">参考要点：</b><br>${esc(q.ref).replace(/\n/g, "<br>")}`;
+  }
+  const blank = chosen === "__blank__";
+  let your = "";
+  let correct = "";
+  if(q.t === "multi"){
+    your = blank ? "未作答" : (chosen.length ? chosen.map(i => LETTERS[i]).join("、") : "未选");
+    correct = q.a.map(i => `${LETTERS[i]}．${esc(q.o[i])}`).join("　");
+  }else{
+    your = blank ? "未作答" : `${LETTERS[chosen]}．${esc(q.o[chosen])}`;
+    correct = `${LETTERS[q.a[0]]}．${esc(q.o[q.a[0]])}`;
+  }
+  return `你的选择：<b class="no">${your}</b>　·　正确答案：<b class="ok">${correct}</b>`;
+}
+
+function showResult(){
+  const total = S.pool.length;
+  const right = S.pool.reduce((n, q, i) => n + (isCorrect(q, S.picked[i]) ? 1 : 0), 0);
+  const pct = total ? Math.round(right / total * 100) : 0;
+  const secs = Math.round((Date.now() - S.t0) / 1000);
+  const mm = Math.floor(secs / 60), ss = secs % 60;
+
+  const missed = [];
+  S.pool.forEach((q, i)=>{
+    const p = S.picked[i];
+    if(p === null || p === undefined) missed.push({q, chosen:"__blank__"});
+    else if(!isCorrect(q, p)) missed.push({q, chosen:p});
+  });
+  S.missed = missed;
+
+  $("view-quiz").classList.add("hidden");
+  $("view-result").classList.remove("hidden");
+  $("ring").style.setProperty("--p", pct + "%");
+  $("ring-p").innerHTML = pct + "<i>%</i>";
+  $("res-title").textContent = pct >= 90 ? "太稳了，可以上场 🎉" : pct >= 70 ? "基础不错，再刷两组 💪" : pct >= 50 ? "过半了，错题再练练 📘" : "别急，先把错题吃透 🔍";
+  $("res-sub").textContent = `答对 ${right} / ${total} 题　·　用时 ${mm}分${ss}秒`;
+
+  const box = $("review");
+  if(!missed.length){
+    box.innerHTML = `<h3>错题回顾</h3><div class="ok-all">本组全对，没有错题 ✨</div>`;
+    $("btn-wrong").classList.add("hidden");
+  }else{
+    $("btn-wrong").classList.remove("hidden");
+    box.innerHTML = `<h3>错题回顾（${missed.length} 题）</h3>` + missed.map(({q, chosen})=>`
+      <div class="wrong-item">
+        <div class="wq">${esc(q.q)}</div>
+        <div class="wa">
+          ${reviewAnswer(q, chosen)}
+          ${q.e ? `<br>解析：${esc(q.e)}` : ""}
+        </div>
+      </div>`).join("");
+  }
+  window.scrollTo(0,0);
+}
+
+/* ================== 知识清单 ================== */
+function hl(text, kw){
+  const safe = esc(text);
+  if(!kw) return safe;
+  const k = esc(kw);
+  return safe.split(k).join(`<mark>${k}</mark>`);
+}
+function renderKnow(){
+  const kw = $("kn-search").value.trim();
+  let html = "";
+  let total = 0;
+  let shown = 0;
+  KNOW.forEach(sec=>{
+    total += sec.items.length;
+    const items = kw ? sec.items.filter(t => t.includes(kw)) : sec.items;
+    if(!items.length) return;
+    shown += items.length;
+    html += `<div class="kn-sec">
+        <h2>${esc(sec.title)}<span>${items.length} 条</span></h2>
+        <ul class="kn-list">${items.map(t => `<li>${hl(t, kw)}</li>`).join("")}</ul>
+      </div>`;
+  });
+  if(!html) html = `<div class="kn-empty">没有找到与「${esc(kw)}」相关的内容</div>`;
+  $("kn-body").innerHTML = html;
+  $("kn-count").textContent = kw ? shown : total;
+}
+function openKnow(){
+  $("view-home").classList.add("hidden");
+  $("view-result").classList.add("hidden");
+  $("view-quiz").classList.add("hidden");
+  $("view-know").classList.remove("hidden");
+  renderKnow();
+  window.scrollTo(0,0);
+}
+function closeKnow(){
+  $("view-know").classList.add("hidden");
+  $("view-home").classList.remove("hidden");
+  window.scrollTo(0,0);
+}
+
+/* ================== 交互绑定 ================== */
+$("btn-start").onclick = ()=> startQuiz();
+$("btn-know").onclick = openKnow;
+$("btn-book").onclick = openBook;
+$("btn-back-home").onclick = closeKnow;
+$("btn-back-home2").onclick = closeKnow;
+$("kn-search").addEventListener("input", renderKnow);
+$("btn-quit").onclick = ()=>{ if(confirm("结束本组并查看结果？未答题目计为未作答。")) showResult(); };
+$("btn-again").onclick = ()=>{
+  $("view-result").classList.add("hidden");
+  $("view-home").classList.remove("hidden");
+  window.scrollTo(0,0);
+};
+$("btn-wrong").onclick = ()=>{
+  const pool = S.missed.map(m => m.q);
+  if(pool.length) startQuiz(pool);
+};
+
+document.addEventListener("keydown", e=>{
+  if($("view-quiz").classList.contains("hidden")) return;
+  const q = S.pool[S.i];
+  if(!q) return;
+  if(/^[1-6]$/.test(e.key)){
+    const idx = parseInt(e.key) - 1;
+    if(idx >= q.o.length) return;
+    if(q.t === "single" || q.t === "judge") chooseSingle(idx);
+    else if(q.t === "multi") toggleMulti(idx);
+    return;
+  }
+  if(e.key === "Enter"){
+    if(e.target && e.target.tagName === "BUTTON") return;
+    if(S.picked[S.i] !== null && S.picked[S.i] !== undefined){
+      next();
+      return;
+    }
+    if(q.t === "multi" && S.multiSel.length){ submitMulti(); }
+  }
+});
+
+buildChips();
+updateBookBadge();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('./sw.js').catch(function(){});
+  });
+}
+</script>
+</body>
+</html>
