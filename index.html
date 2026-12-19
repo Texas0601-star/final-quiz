@@ -1,0 +1,200 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14532D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="期末刷题">
+<meta name="format-detection" content="telephone=no">
+<title>大一上期末 · 刷题</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314532D'/%3E%3Ctext x='32' y='45' font-size='34' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%E5%88%B7%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="icon-hub.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root{
+    --ink:#1B2A22;
+    --muted:#68796E;
+    --line:#DFE9E2;
+    --bg:#F0F5F1;
+    --card:#FFFFFF;
+    --green:#14532D;
+    --green-2:#2E7D4F;
+    --olive:#4B5D3A;
+    --olive-2:#6F8455;
+    --gold:#B8860B;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1000px 500px at 10% -10%, #DCEFE3 0%, rgba(220,239,227,0) 60%),
+      radial-gradient(900px 500px at 100% 0%, #E9F0DA 0%, rgba(233,240,218,0) 55%),
+      var(--bg);
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:640px;margin:0 auto;padding:24px 16px calc(48px + env(safe-area-inset-bottom));}
+  .hero{
+    background:linear-gradient(135deg,#123B22 0%,#1E6B3C 55%,#3C8C5A 100%);
+    border-radius:24px;color:#fff;padding:28px 22px 24px;
+    box-shadow:0 14px 34px rgba(20,83,45,.26);
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-60px;top:-70px;width:220px;height:220px;
+    background:rgba(255,255,255,.08);border-radius:50%;
+  }
+  .hero .eyebrow{font-size:12px;letter-spacing:2px;color:rgba(255,255,255,.7);margin-bottom:8px;}
+  .hero h1{margin:0 0 8px;font-size:27px;letter-spacing:.5px;}
+  .hero p{margin:0;font-size:13.5px;line-height:1.75;color:rgba(255,255,255,.86);}
+  .hero .stat{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;}
+  .hero .stat div{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:8px 14px;font-size:12px;color:rgba(255,255,255,.92);
+  }
+  .hero .stat b{font-size:16px;color:#fff;margin-right:3px;}
+
+  .label{margin:22px 4px 10px;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.5px;}
+
+  .cards{display:flex;flex-direction:column;gap:14px;}
+  .card{
+    display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;
+    background:var(--card);border-radius:20px;padding:18px 18px;
+    box-shadow:0 8px 26px rgba(20,83,45,.07);border:1px solid rgba(223,233,226,.9);
+    transition:.2s;
+  }
+  .card:active{transform:scale(.99);}
+  .card .ico{
+    flex:0 0 52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;
+    font-size:25px;background:#EAF4EE;
+  }
+  .card.mil .ico{background:#F1F1E3;}
+  .card .body{flex:1;min-width:0;}
+  .card h2{margin:0 0 4px;font-size:18px;letter-spacing:.3px;}
+  .card .meta{margin:0;font-size:12.5px;color:var(--muted);line-height:1.6;}
+  .card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;}
+  .card .tags span{font-size:11.5px;padding:3px 9px;border-radius:7px;background:#EAF4EE;color:#2C7A4B;font-weight:600;}
+  .card.mil .tags span{background:#F1F1E3;color:#5B6740;}
+  .card .arrow{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:#F4F8F5;color:#2E7D4F;
+    display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;}
+
+  .note{
+    margin-top:18px;background:#fff;border-radius:18px;padding:16px 18px;
+    border:1px solid rgba(223,233,226,.9);box-shadow:0 6px 22px rgba(20,83,45,.05);
+    font-size:12.5px;color:var(--muted);line-height:1.8;
+  }
+  .note b{color:#2C3C32;}
+  .foot{margin-top:16px;text-align:center;font-size:11.5px;color:#8A998F;line-height:1.7;}
+  .hidden{display:none !important;}
+  .install-wrap{margin-top:16px;}
+  .install-btn{
+    display:block;width:100%;border:1.5px solid #9AD3AE;border-radius:16px;padding:15px;
+    font-size:15.5px;font-weight:700;color:#14532D;background:#fff;cursor:pointer;font-family:inherit;
+    box-shadow:0 8px 20px rgba(20,83,45,.08);touch-action:manipulation;
+  }
+  .install-btn:active{transform:translateY(1px);}
+  .install-tip{
+    margin-top:12px;background:#fff;border:1px solid #DFE9E2;border-radius:16px;
+    padding:14px 16px;font-size:12.5px;line-height:1.8;color:#5A6B60;text-align:left;
+  }
+  .install-tip b{color:#2C3C32;}
+  @media (max-width:420px){
+    .wrap{padding-left:14px;padding-right:14px;}
+    .hero{padding:24px 18px 20px;}
+    .hero h1{font-size:24px;}
+    .card{padding:16px 15px;gap:12px;}
+    .card .ico{flex-basis:46px;height:46px;font-size:22px;}
+    .card h2{font-size:16.5px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="eyebrow">FINAL REVIEW</div>
+    <h1>大一上期末 · 刷题</h1>
+    <p>点开科目就能刷，答完立刻知道对错；错题自动记在这台手机的浏览器里。</p>
+    <div class="stat">
+      <div><b>2</b>个科目</div>
+      <div><b>511</b>道题</div>
+      <div><b>4</b>种题型</div>
+    </div>
+  </div>
+
+  <div class="label">选择科目</div>
+  <div class="cards">
+    <a class="card eco" href="eco.html">
+      <div class="ico">🌿</div>
+      <div class="body">
+        <h2>生态文明教育</h2>
+        <p class="meta">109 题 · 单选 43 / 多选 40 / 判断 25 / 简答 1</p>
+        <div class="tags"><span>附知识清单</span><span>带解析</span></div>
+      </div>
+      <div class="arrow">›</div>
+    </a>
+    <a class="card mil" href="military.html">
+      <div class="ico">🎖️</div>
+      <div class="body">
+        <h2>军事理论</h2>
+        <p class="meta">402 题 · 单选 135 / 多选 111 / 判断 156</p>
+        <div class="tags"><span>附题库速览</span><span>可搜索答案</span></div>
+      </div>
+      <div class="arrow">›</div>
+    </a>
+  </div>
+
+  <div class="install-wrap">
+    <button class="install-btn hidden" id="btn-install" type="button">📲 安装到手机（电脑关机也能用）</button>
+    <div class="install-tip hidden" id="ios-install-tip">
+      <b>iPhone 安装：</b>点 Safari 底部“分享” → “添加到主屏幕”。装好后打开一次，等题目加载完，之后电脑关机、断网也能刷。
+    </div>
+  </div>
+
+  <div class="note">
+    <b>离线使用：</b>点浏览器菜单里的“安装应用 / 添加到主屏幕”（出现安装按钮时也可以直接点），装好后打开一次，等首页和两个科目都加载完；之后电脑关机、断网也能刷。首次安装需要联网。<br>
+    错题保存在这台手机的浏览器里，换一台手机或清除浏览器数据后不会同步。
+  </div>
+  <div class="foot">共 511 题 · 支持安装到手机离线使用</div>
+</div>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('./sw.js').catch(function(){});
+    });
+  }
+  (function(){
+    var btn = document.getElementById('btn-install');
+    var tip = document.getElementById('ios-install-tip');
+    var deferred = null;
+    var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
+      window.navigator.standalone === true;
+    var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    window.addEventListener('beforeinstallprompt', function(e){
+      e.preventDefault();
+      deferred = e;
+      if (!standalone && btn) btn.classList.remove('hidden');
+    });
+    if (btn) {
+      btn.addEventListener('click', function(){
+        if (!deferred) return;
+        deferred.prompt();
+        deferred.userChoice.then(function(){
+          deferred = null;
+          btn.classList.add('hidden');
+        }).catch(function(){});
+      });
+    }
+    window.addEventListener('appinstalled', function(){
+      if (btn) btn.classList.add('hidden');
+      if (tip) tip.classList.add('hidden');
+    });
+    if (isIOS && !standalone && tip) tip.classList.remove('hidden');
+  })();
+</script>
+</body>
+</html>
