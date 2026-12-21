@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14532D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="源文档下载">
+<meta name="format-detection" content="telephone=no">
+<title>源文档下载 · 期末刷题</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314532D'/%3E%3Ctext x='32' y='45' font-size='34' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%E4%B8%8B%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="icon-hub.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root{--main:#14532D;--main-2:#2E7D4F;--ink:#1B2A22;--muted:#6B7C71;--line:#DFE9E2;--bg:#F0F5F1;--card:#fff;}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    color:var(--ink);min-height:100vh;-webkit-font-smoothing:antialiased;
+    background:
+      radial-gradient(1200px 500px at 10% -10%, #DCEFE3 0%, rgba(220,239,227,0) 60%),
+      radial-gradient(900px 500px at 100% 0%, #E9F0DA 0%, rgba(233,240,218,0) 55%),
+      var(--bg);
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px calc(64px + env(safe-area-inset-bottom));}
+  .back{display:inline-block;color:#3C5848;font-size:14px;font-weight:600;text-decoration:none;padding:4px 0;margin-bottom:6px;}
+  .back:hover{color:var(--main);}
+  .hero{
+    background:linear-gradient(135deg,#14532D 0%,#1E6B3C 55%,#3C8C5A 100%);
+    border-radius:22px;color:#fff;padding:26px 22px 24px;
+    box-shadow:0 14px 34px rgba(20,83,45,.26);position:relative;overflow:hidden;
+  }
+  .hero::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;background:rgba(255,255,255,.08);border-radius:50%;}
+  .eyebrow{font-size:11px;letter-spacing:2px;opacity:.75;margin-bottom:8px;}
+  .hero h1{margin:0 0 6px;font-size:24px;letter-spacing:.4px;}
+  .hero p{margin:0;font-size:13.5px;color:rgba(255,255,255,.86);line-height:1.75;}
+  .note{background:#fff;border:1px solid rgba(223,233,226,.95);border-radius:16px;padding:13px 15px;margin-top:14px;font-size:12.5px;color:var(--muted);line-height:1.75;box-shadow:0 4px 16px rgba(20,83,45,.04);}
+  .note b{color:#334A3B;}
+  .sec{margin-top:18px;}
+  .sec-h{display:flex;align-items:center;gap:8px;margin:0 4px 10px;}
+  .sec-h h2{margin:0;font-size:16px;color:var(--main);letter-spacing:.3px;}
+  .sec-h .cnt{font-size:12px;color:var(--muted);background:#E7F0EA;border-radius:999px;padding:2px 8px;}
+  .sec-h .ico{font-size:18px;}
+  .doc{
+    display:flex;align-items:center;gap:12px;background:#fff;border:1px solid rgba(223,233,226,.95);
+    border-radius:16px;padding:13px 14px;margin-top:9px;text-decoration:none;color:inherit;
+    box-shadow:0 4px 16px rgba(20,83,45,.05);transition:.16s;
+  }
+  .doc:hover{border-color:#B9D6C4;transform:translateY(-1px);box-shadow:0 8px 20px rgba(20,83,45,.09);}
+  .fmt{flex:0 0 46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;letter-spacing:.3px;color:#fff;}
+  .fmt.pdf{background:linear-gradient(135deg,#C0392B,#E05A4A);}
+  .fmt.docx{background:linear-gradient(135deg,#2B579A,#3B7DD8);}
+  .info{flex:1;min-width:0;}
+  .info b{display:block;font-size:14.5px;line-height:1.55;color:#1B2A22;font-weight:700;word-break:break-word;}
+  .info small{display:block;font-size:12px;color:var(--muted);margin-top:2px;line-height:1.5;}
+  .dl{flex:0 0 auto;font-size:12.5px;font-weight:700;color:var(--main);background:#EAF5EE;border-radius:10px;padding:7px 10px;white-space:nowrap;}
+  .tip{margin-top:16px;font-size:12px;color:var(--muted);line-height:1.75;text-align:center;}
+  .open315{display:block;text-align:center;margin-top:14px;padding:14px;border-radius:15px;background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;text-decoration:none;font-size:14.5px;font-weight:700;box-shadow:0 10px 22px rgba(20,83,45,.22);}
+  .foot{text-align:center;color:#8B9C90;font-size:12px;margin-top:22px;}
+  @media (max-width:420px){
+    .wrap{padding-left:14px;padding-right:14px;}
+    .hero{padding:22px 18px 20px;}
+    .hero h1{font-size:22px;}
+    .doc{padding:12px;gap:10px;}
+    .fmt{flex-basis:42px;height:42px;}
+    .info b{font-size:13.8px;}
+    .dl{padding:6px 8px;font-size:12px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 返回刷题首页</a>
+
+  <div class="hero">
+    <div class="eyebrow">SOURCE DOCUMENTS</div>
+    <h1>源文档下载</h1>
+    <p>三科题库、知识清单、大题模板，以及生态文明教育 315 题 PDF。<br>点击即可直接下载，无需登录。</p>
+  </div>
+
+  <div class="note">
+    <b>下载说明：</b>下列均为原始源文档，下载时会保留原文件名。部分手机浏览器可能先打开预览，长按文件或点菜单即可保存。
+  </div>
+
+  <div class="sec">
+    <div class="sec-h"><span class="ico">🌿</span><h2>生态文明教育</h2><span class="cnt">4 份</span></div>
+    <a class="doc" href="eco-315-review.pdf" download="生态文明教育期末复习题库（分类排序版）.pdf">
+      <span class="fmt pdf">PDF</span>
+      <span class="info"><b>生态文明教育期末复习题库（分类排序版）</b><small>315 题 · 单选 119 / 多选 102 / 判断 94</small></span>
+      <span class="dl">下载 ↓</span>
+    </a>
+    <a class="doc" href="eco-109-bank.docx" download="生态文明教育-按题型题库(109题).docx">
+      <span class="fmt docx">DOCX</span>
+      <span class="info"><b>生态文明教育-按题型题库(109题)</b><small>当前刷题 App 题库源文档</small></span>
+      <span class="dl">下载 ↓</span>
+    </a>
+    <a class="doc" href="eco-knowledge.docx" download="生态文明教育-知识清单.docx">
+      <span class="fmt docx">DOCX</span>
+      <span class="info"><b>生态文明教育-知识清单</b><small>知识清单源文档</small></span>
+      <span class="dl">下载 ↓</span>
+    </a>
+    <a class="doc" href="eco-big-questions.docx" download="生态文明教育-大题模板.docx">
+      <span class="fmt docx">DOCX</span>
+      <span class="info"><b>生态文明教育-大题模板</b><small>简答 / 大题参考模板</small></span>
+      <span class="dl">下载 ↓</span>
+    </a>
+    <a class="open315" href="eco-review.html">📚 打开 315 题复习库 →</a>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h"><span class="ico">🎖️</span><h2>军事理论</h2><span class="cnt">2 份</span></div>
+    <a class="doc" href="military-402-bank.docx" download="军事理论-按题型题库(402题).docx">
+      <span class="fmt docx">DOCX</span>
+      <span class="info"><b>军事理论-按题型题库(402题)</b><small>当前刷题 App 题库源文档</small></span>
+      <span class="dl">下载 ↓</span>
+    </a>
+    <a class="doc" href="military-372-bank.docx" download="军事理论题库(372题).docx">
+      <span class="fmt docx">DOCX</span>
+      <span class="info"><b>军事理论题库(372题)</b><small>旧版题库源文档</small></span>
+      <span class="dl">下载 ↓</span>
+    </a>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h"><span class="ico">🏮</span><h2>中华民族共同体概论</h2><span class="cnt">3 份</span></div>
+    <a class="doc" href="community-138-bank.docx" download="中华民族共同体概论-按题型题库(138题).docx">
+      <span class="fmt docx">DOCX</span>
+      <span class="info"><b>中华民族共同体概论-按题型题库(138题)</b><small>当前刷题 App 题库源文档</small></span>
+      <span class="dl">下载 ↓</span>
+    </a>
+    <a class="doc" href="community-knowledge.docx" download="中华民族共同体概论-知识清单.docx">
+      <span class="fmt docx">DOCX</span>
+      <span class="info"><b>中华民族共同体概论-知识清单</b><small>知识清单源文档（含数字口诀）</small></span>
+      <span class="dl">下载 ↓</span>
+    </a>
+    <a class="doc" href="community-big-questions.docx" download="中华民族共同体概论-大题模板.docx">
+      <span class="fmt docx">DOCX</span>
+      <span class="info"><b>中华民族共同体概论-大题模板</b><small>简答 / 大题参考模板</small></span>
+      <span class="dl">下载 ↓</span>
+    </a>
+  </div>
+
+  <div class="tip">源文档仅供本班同学期末复习使用，请勿用于商业传播。</div>
+  <div class="foot">共 9 份源文档 · 公开下载通道</div>
+</div>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('./sw.js').catch(function(){});
+    });
+  }
+</script>
+</body>
+</html>
