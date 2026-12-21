@@ -12,3 +12,5 @@
 在线地址：https://texas0601-star.github.io/final-quiz/
 
 访客页面由 GitHub Pages 托管，不依赖任何个人电脑。
+
+装饰图片来自 Unsplash（免费使用）。

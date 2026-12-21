@@ -28,7 +28,7 @@
   .back{display:inline-block;color:#3C5848;font-size:14px;font-weight:600;text-decoration:none;padding:4px 0;margin-bottom:6px;}
   .back:hover{color:var(--main);}
   .hero{
-    background:linear-gradient(135deg,#14532D 0%,#1E6B3C 55%,#3C8C5A 100%);
+    background:linear-gradient(135deg,rgba(20,83,45,.94) 0%,rgba(21,70,44,.86) 48%,rgba(30,80,50,.55) 100%),url('hero-downloads.jpg') center 45%/cover no-repeat;
     border-radius:22px;color:#fff;padding:26px 22px 24px;
     box-shadow:0 14px 34px rgba(20,83,45,.26);position:relative;overflow:hidden;
   }
@@ -42,7 +42,8 @@
   .sec-h{display:flex;align-items:center;gap:8px;margin:0 4px 10px;}
   .sec-h h2{margin:0;font-size:16px;color:var(--main);letter-spacing:.3px;}
   .sec-h .cnt{font-size:12px;color:var(--muted);background:#E7F0EA;border-radius:999px;padding:2px 8px;}
-  .sec-h .ico{font-size:18px;}
+  .sec-h .ico{flex:0 0 34px;width:34px;height:34px;border-radius:10px;overflow:hidden;display:block;font-size:0;}
+  .sec-h .ico img{width:100%;height:100%;object-fit:cover;display:block;}
   .doc{
     display:flex;align-items:center;gap:12px;background:#fff;border:1px solid rgba(223,233,226,.95);
     border-radius:16px;padding:13px 14px;margin-top:9px;text-decoration:none;color:inherit;
@@ -85,7 +86,7 @@
   </div>
 
   <div class="sec">
-    <div class="sec-h"><span class="ico">🌿</span><h2>生态文明教育</h2><span class="cnt">4 份</span></div>
+    <div class="sec-h"><span class="ico"><img src="card-eco.jpg" alt=""></span><h2>生态文明教育</h2><span class="cnt">4 份</span></div>
     <a class="doc" href="eco-315-review.pdf" download="生态文明教育期末复习题库（分类排序版）.pdf">
       <span class="fmt pdf">PDF</span>
       <span class="info"><b>生态文明教育期末复习题库（分类排序版）</b><small>315 题 · 单选 119 / 多选 102 / 判断 94</small></span>
@@ -110,7 +111,7 @@
   </div>
 
   <div class="sec">
-    <div class="sec-h"><span class="ico">🎖️</span><h2>军事理论</h2><span class="cnt">2 份</span></div>
+    <div class="sec-h"><span class="ico"><img src="card-mil.jpg" alt=""></span><h2>军事理论</h2><span class="cnt">2 份</span></div>
     <a class="doc" href="military-402-bank.docx" download="军事理论-按题型题库(402题).docx">
       <span class="fmt docx">DOCX</span>
       <span class="info"><b>军事理论-按题型题库(402题)</b><small>当前刷题 App 题库源文档</small></span>
@@ -124,7 +125,7 @@
   </div>
 
   <div class="sec">
-    <div class="sec-h"><span class="ico">🏮</span><h2>中华民族共同体概论</h2><span class="cnt">3 份</span></div>
+    <div class="sec-h"><span class="ico"><img src="card-community.jpg" alt=""></span><h2>中华民族共同体概论</h2><span class="cnt">3 份</span></div>
     <a class="doc" href="community-138-bank.docx" download="中华民族共同体概论-按题型题库(138题).docx">
       <span class="fmt docx">DOCX</span>
       <span class="info"><b>中华民族共同体概论-按题型题库(138题)</b><small>当前刷题 App 题库源文档</small></span>
@@ -143,7 +144,7 @@
   </div>
 
   <div class="tip">源文档仅供本班同学期末复习使用，请勿用于商业传播。</div>
-  <div class="foot">共 9 份源文档 · 公开下载通道</div>
+  <div class="foot">共 9 份源文档 · 公开下载通道 · 图片：Unsplash</div>
 </div>
 <script>
   if ('serviceWorker' in navigator) {

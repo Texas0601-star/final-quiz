@@ -39,7 +39,10 @@
   }
   .wrap{max-width:640px;margin:0 auto;padding:24px 16px calc(48px + env(safe-area-inset-bottom));}
   .hero{
-    background:linear-gradient(135deg,#123B22 0%,#1E6B3C 55%,#3C8C5A 100%);
+    background-color:#123B22;
+    background:
+      linear-gradient(135deg,rgba(9,45,26,.94) 0%,rgba(16,64,36,.86) 45%,rgba(30,97,55,.62) 100%),
+      url('hero-home.jpg') center 55%/cover no-repeat;
     border-radius:24px;color:#fff;padding:28px 22px 24px;
     box-shadow:0 14px 34px rgba(20,83,45,.26);
     position:relative;overflow:hidden;
@@ -70,8 +73,9 @@
   .card:active{transform:scale(.99);}
   .card .ico{
     flex:0 0 52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;
-    font-size:25px;background:#EAF4EE;
+    font-size:25px;background:#EAF4EE;overflow:hidden;
   }
+  .card .ico img{width:100%;height:100%;object-fit:cover;display:block;}
   .card.mil .ico{background:#F1F1E3;}
   .card.community .ico{background:#FBEAEA;}
   .card .body{flex:1;min-width:0;}
@@ -105,12 +109,16 @@
   }
   .install-tip b{color:#2C3C32;}
   .src-link{
-    display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
-    margin-top:16px;padding:15px 16px;border:1.5px solid #BFD8C8;border-radius:16px;
-    background:#fff;color:#14532D;font-size:15px;font-weight:700;text-decoration:none;
+    display:flex;align-items:center;gap:12px;width:100%;
+    margin-top:16px;padding:10px 14px 10px 10px;border:1.5px solid #BFD8C8;border-radius:16px;
+    background:#fff;color:#14532D;text-decoration:none;
     box-shadow:0 8px 20px rgba(20,83,45,.07);
   }
   .src-link:hover{border-color:#9AD3AE;}
+  .src-link img{flex:0 0 46px;width:46px;height:46px;border-radius:12px;object-fit:cover;display:block;}
+  .src-txt{flex:1;min-width:0;text-align:left;font-size:14.5px;font-weight:700;line-height:1.4;}
+  .src-txt small{display:block;font-weight:400;font-size:11.5px;color:#6B7C71;margin-top:3px;}
+  .src-arrow{font-size:22px;color:#2E7D4F;font-weight:700;line-height:1;}
   @media (max-width:420px){
     .wrap{padding-left:14px;padding-right:14px;}
     .hero{padding:24px 18px 20px;}
@@ -137,7 +145,7 @@
   <div class="label">选择科目</div>
   <div class="cards">
     <a class="card eco" href="eco.html">
-      <div class="ico">🌿</div>
+      <div class="ico"><img src="card-eco.jpg" alt=""></div>
       <div class="body">
         <h2>生态文明教育</h2>
         <p class="meta">109 题 · 单选 43 / 多选 40 / 判断 25 / 简答 1</p>
@@ -146,7 +154,7 @@
       <div class="arrow">›</div>
     </a>
     <a class="card mil" href="military.html">
-      <div class="ico">🎖️</div>
+      <div class="ico"><img src="card-mil.jpg" alt=""></div>
       <div class="body">
         <h2>军事理论</h2>
         <p class="meta">402 题 · 单选 135 / 多选 111 / 判断 156</p>
@@ -155,7 +163,7 @@
       <div class="arrow">›</div>
     </a>
     <a class="card community" href="community.html">
-      <div class="ico">🏮</div>
+      <div class="ico"><img src="card-community.jpg" alt=""></div>
       <div class="body">
         <h2>中华民族共同体概论</h2>
         <p class="meta">138 题 · 单选 43 / 多选 33 / 判断 16 / 填空 19 / 简答 27</p>
@@ -165,7 +173,11 @@
     </a>
   </div>
 
-  <a class="src-link" href="downloads.html">📥 源文档下载（PDF / Word）</a>
+  <a class="src-link" href="downloads.html">
+    <img src="card-downloads.jpg" alt="">
+    <span class="src-txt">源文档下载<small>9 份 PDF / Word 源文件</small></span>
+    <span class="src-arrow">›</span>
+  </a>
 
   <div class="install-wrap">
     <button class="install-btn hidden" id="btn-install" type="button">📲 安装到手机（电脑关机也能用）</button>
@@ -178,7 +190,7 @@
     <b>离线使用：</b>点浏览器菜单里的“安装应用 / 添加到主屏幕”（出现安装按钮时也可以直接点），装好后打开一次，等首页和三个科目都加载完；之后电脑关机、断网也能刷。首次安装需要联网。<br>
     错题保存在这台手机的浏览器里，换一台手机或清除浏览器数据后不会同步。
   </div>
-  <div class="foot">共 649 题 · 支持安装到手机离线使用</div>
+  <div class="foot">共 649 题 · 支持安装到手机离线使用 · 图片：Unsplash</div>
 </div>
 <script>
   if ('serviceWorker' in navigator) {
