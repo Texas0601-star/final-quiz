@@ -322,6 +322,7 @@ if (navigator.onLine) {
   <div class="quick">
     <button id="btn-know">🔎 题库速览</button>
     <button id="btn-word">📄 Word题库</button>
+    <button id="btn-review">📘 通识78背题</button>
     <button id="btn-book" class="hidden">🔖 错题本 · <span id="book-n">0</span></button>
   </div>
   <p class="tip">
@@ -836,6 +837,7 @@ function closeKnow(){
 $("btn-start").onclick = ()=> startQuiz();
 $("btn-know").onclick = openKnow;
 $("btn-word").onclick = ()=>{ window.location.href = "ai-68-bank.docx"; };
+$("btn-review").onclick = ()=>{ window.location.href = "ai-general.html"; };
 $("btn-book").onclick = openBook;
 $("btn-back-home").onclick = closeKnow;
 $("btn-back-home2").onclick = closeKnow;
