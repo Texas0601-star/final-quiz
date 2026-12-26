@@ -321,8 +321,7 @@ if (navigator.onLine) {
   <button class="start" id="btn-start">开始答题</button>
   <div class="quick">
     <button id="btn-know">🔎 题库速览</button>
-    <button id="btn-word">📄 68题Word</button>
-    <button id="btn-word2">📄 通识78Word</button>
+    <button id="btn-word">📄 146题Word</button>
     <button id="btn-book" class="hidden">🔖 错题本 · <span id="book-n">0</span></button>
   </div>
   <p class="tip">
@@ -848,8 +847,7 @@ function closeKnow(){
 /* ================== 交互绑定 ================== */
 $("btn-start").onclick = ()=> startQuiz();
 $("btn-know").onclick = openKnow;
-$("btn-word").onclick = ()=>{ window.location.href = "ai-68-bank.docx"; };
-$("btn-word2").onclick = ()=>{ window.location.href = "ai-general-bank.docx"; };
+$("btn-word").onclick = ()=>{ window.location.href = "ai-146-bank.docx"; };
 $("btn-book").onclick = openBook;
 $("btn-back-home").onclick = closeKnow;
 $("btn-back-home2").onclick = closeKnow;
