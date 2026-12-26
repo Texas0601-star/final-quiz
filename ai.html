@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14532D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="人工智能刷题">
+<meta name="format-detection" content="telephone=no">
+<title>人工智能 · 刷题</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23343F2F'/%3E%3Ctext x='32' y='45' font-size='34' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%E5%86%9B%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root{
+    --main:#14532D;
+    --main-2:#2E7D4F;
+    --ink:#1B2A22;
+    --muted:#6B7C71;
+    --line:#DFE9E2;
+    --bg:#F0F5F1;
+    --green:#1E7F45;
+    --green-bg:#E4F5E9;
+    --green-line:#9AD3AE;
+    --red:#C0392B;
+    --red-bg:#FDECEA;
+    --red-line:#F0A9A1;
+    --amber:#B8860B;
+    --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+  button,.opt,.chip{touch-action:manipulation;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1200px 500px at 10% -10%, #DCEFE3 0%, rgba(220,239,227,0) 60%),
+      radial-gradient(900px 500px at 100% 0%, #E9F0DA 0%, rgba(233,240,218,0) 55%),
+      var(--bg);
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:24px 16px calc(64px + env(safe-area-inset-bottom));}
+
+  /* ---------- 首页 ---------- */
+  .hero{
+    background:linear-gradient(135deg,#14532D 0%,#1E6B3C 55%,#3C8C5A 100%);
+    border-radius:22px;color:#fff;padding:26px 22px 24px;
+    box-shadow:0 14px 34px rgba(20,83,45,.26);position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;
+    background:rgba(255,255,255,.08);border-radius:50%;
+  }
+  .hero h1{margin:0 0 6px;font-size:24px;letter-spacing:.5px;}
+  .hero p{margin:0;font-size:13.5px;color:rgba(255,255,255,.85);line-height:1.7;}
+  .hero .stat{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;}
+  .hero .stat div{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:8px 14px;font-size:12px;color:rgba(255,255,255,.92);
+  }
+  .hero .stat b{font-size:16px;color:#fff;margin-right:3px;}
+
+  .panel{background:var(--card);border-radius:20px;padding:20px 18px;margin-top:16px;
+    box-shadow:0 6px 22px rgba(20,83,45,.06);border:1px solid rgba(223,233,226,.9);}
+  .panel h3{margin:0 0 14px;font-size:14px;color:var(--muted);font-weight:600;letter-spacing:.5px;}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:#41564A;
+    border-radius:999px;padding:9px 15px;font-size:13.5px;cursor:pointer;
+    transition:.18s;font-family:inherit;
+  }
+  .chip:hover{border-color:#B9D6C4;}
+  .chip.on{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 6px 14px rgba(20,83,45,.22);}
+
+  .start{
+    width:100%;margin-top:18px;border:0;border-radius:16px;padding:17px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:16.5px;
+    font-weight:700;letter-spacing:1px;cursor:pointer;font-family:inherit;
+    box-shadow:0 12px 26px rgba(20,83,45,.28);transition:.2s;
+  }
+  .start:active{transform:translateY(1px);box-shadow:0 6px 16px rgba(20,83,45,.26);}
+
+  .quick{display:flex;gap:10px;margin-top:10px;}
+  .quick button{
+    flex:1;border:1.5px solid var(--line);border-radius:15px;padding:13px;
+    background:#fff;color:#3C5848;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;
+    transition:.18s;
+  }
+  .quick button:hover{border-color:#B9D6C4;background:#FAFDFB;}
+
+  .tip{margin-top:12px;font-size:12px;color:var(--muted);line-height:1.7;}
+  .tip-touch{display:inline;}
+  .tip-kbd{display:none;}
+  @media (hover:hover) and (pointer:fine){
+    .tip-touch{display:none;}
+    .tip-kbd{display:inline;}
+  }
+
+  /* ---------- 答题页 ---------- */
+  .bar{
+    position:sticky;top:0;z-index:20;background:rgba(240,245,241,.88);
+    backdrop-filter:saturate(180%) blur(12px);padding:12px 0 10px;
+  }
+  .bar-in{max-width:760px;margin:0 auto;padding:0 16px;}
+  .bar-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#41564A;margin-bottom:9px;}
+  .bar-top b{font-size:15px;color:var(--main);}
+  .track{height:7px;background:#D9E7DD;border-radius:99px;overflow:hidden;}
+  .fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#3F8F5E,#14532D);transition:width .35s ease;}
+
+  .qcard{background:var(--card);border-radius:22px;padding:22px 18px;margin-top:6px;
+    box-shadow:0 8px 28px rgba(20,83,45,.07);border:1px solid rgba(223,233,226,.9);}
+  .qmeta{display:flex;gap:8px;align-items:center;margin-bottom:14px;flex-wrap:wrap;}
+  .tag{font-size:11.5px;padding:4px 10px;border-radius:8px;background:#EAF4EE;color:#2C7A4B;font-weight:600;}
+  .tag.t-single{background:#E8F1FB;color:#2F5E9E;}
+  .tag.t-multi{background:#FFF4E0;color:#A86B00;}
+  .tag.t-judge{background:#E8F5EA;color:#2C7A4B;}
+  .tag.t-short{background:#F0EAFB;color:#6A4BA8;}
+  .qtext{font-size:17px;line-height:1.75;font-weight:600;color:#16261C;letter-spacing:.2px;}
+
+  .opts{margin-top:18px;display:flex;flex-direction:column;gap:11px;}
+  .opt{
+    display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;
+    background:#fff;border:1.6px solid var(--line);border-radius:15px;
+    padding:14px 15px;font-size:15px;line-height:1.6;color:#26382D;
+    cursor:pointer;transition:.16s;font-family:inherit;
+  }
+  .opt:hover{border-color:#B9D6C4;background:#FAFDFB;}
+  .opt .badge{
+    flex:0 0 26px;height:26px;border-radius:8px;background:#EAF4EE;color:#2C7A4B;
+    font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;
+    transition:.16s;
+  }
+  .opt .txt{flex:1;}
+  .opt.sel{border-color:#7FBF97;background:#F1F9F3;}
+  .opt.sel .badge{background:var(--main-2);color:#fff;}
+  .opt.correct{border-color:var(--green-line);background:var(--green-bg);}
+  .opt.correct .badge{background:var(--green);color:#fff;}
+  .opt.wrong{border-color:var(--red-line);background:var(--red-bg);}
+  .opt.wrong .badge{background:var(--red);color:#fff;}
+  .opt.dim{opacity:.55;}
+  .opt.locked{cursor:default;}
+  .opt.locked:hover{border-color:var(--line);background:#fff;}
+  .opt.correct.locked:hover{border-color:var(--green-line);background:var(--green-bg);}
+  .opt.wrong.locked:hover{border-color:var(--red-line);background:var(--red-bg);}
+  .opt.sel.locked:hover{border-color:#7FBF97;background:#F1F9F3;}
+
+  .mark{font-size:12.5px;font-weight:700;margin-left:6px;white-space:nowrap;}
+  .mark.ok{color:var(--green);}
+  .mark.no{color:var(--red);}
+
+  .fb{margin-top:16px;border-radius:15px;padding:14px 15px;font-size:14px;line-height:1.75;display:none;}
+  .fb.show{display:block;animation:pop .28s ease;}
+  @keyframes pop{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+  .fb.good{background:var(--green-bg);border:1px solid var(--green-line);color:#14512C;}
+  .fb.bad{background:var(--red-bg);border:1px solid var(--red-line);color:#7A241B;}
+  .fb .fb-h{font-weight:800;margin-bottom:6px;font-size:14.5px;}
+  .fb .fb-e{color:#4A5468;font-weight:400;margin-top:8px;}
+
+  .submit{
+    width:100%;margin-top:14px;border:0;border-radius:15px;padding:15px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:15.5px;font-weight:700;
+    cursor:pointer;font-family:inherit;box-shadow:0 10px 22px rgba(20,83,45,.24);
+  }
+  .submit:disabled{background:#C9D9CE;box-shadow:none;cursor:not-allowed;}
+
+  .refbox{margin-top:16px;border-radius:15px;padding:14px 15px;font-size:14px;line-height:1.85;
+    background:#F4F8F5;border:1px solid var(--line);color:#33453A;}
+  .refbox .ref-h{font-weight:800;color:var(--main);margin-bottom:6px;}
+
+  .self-row{display:flex;gap:10px;margin-top:12px;}
+  .self{flex:1;border-radius:14px;padding:13px;font-size:14.5px;font-weight:700;cursor:pointer;font-family:inherit;border:1.5px solid;}
+  .self.ok{background:var(--green-bg);border-color:var(--green-line);color:#14512C;}
+  .self.no{background:var(--red-bg);border-color:var(--red-line);color:#7A241B;}
+
+  .next{
+    width:100%;margin-top:16px;border:0;border-radius:15px;padding:16px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:16px;font-weight:700;
+    cursor:pointer;font-family:inherit;box-shadow:0 10px 22px rgba(20,83,45,.24);
+  }
+  .next:disabled{background:#C9D9CE;box-shadow:none;cursor:not-allowed;}
+  .ghost{
+    width:100%;margin-top:10px;border:1.5px solid var(--line);border-radius:15px;padding:14px;
+    background:#fff;color:#41564A;font-size:14.5px;font-weight:600;cursor:pointer;font-family:inherit;
+  }
+
+  /* ---------- 结果页 ---------- */
+  .score-card{
+    background:linear-gradient(135deg,#14532D,#3A8A5C);color:#fff;border-radius:22px;
+    padding:28px 20px;text-align:center;box-shadow:0 16px 36px rgba(20,83,45,.26);
+  }
+  .ring{width:132px;height:132px;margin:6px auto 14px;border-radius:50%;
+    background:conic-gradient(#7FE3A7 var(--p),rgba(255,255,255,.16) 0);
+    display:flex;align-items:center;justify-content:center;position:relative;}
+  .ring::before{content:"";position:absolute;inset:11px;border-radius:50%;background:#1B4A2E;}
+  .ring span{position:relative;font-size:34px;font-weight:800;letter-spacing:-1px;}
+  .ring span i{font-size:15px;font-style:normal;font-weight:600;opacity:.75;}
+  .score-card h2{margin:0 0 4px;font-size:18px;}
+  .score-card p{margin:0;font-size:13px;color:rgba(255,255,255,.82);}
+
+  .review{background:#fff;border-radius:20px;padding:18px;margin-top:16px;box-shadow:0 6px 22px rgba(20,83,45,.06);}
+  .review h3{margin:0 0 12px;font-size:15px;color:var(--main);}
+  .wrong-item{border-left:3px solid var(--red-line);padding:2px 0 2px 12px;margin-bottom:16px;}
+  .wrong-item .wq{font-size:14.5px;line-height:1.65;font-weight:600;margin-bottom:7px;}
+  .wrong-item .wa{font-size:13px;line-height:1.8;color:#5A6B60;}
+  .wrong-item .wa b.no{color:var(--red);}
+  .wrong-item .wa b.ok{color:var(--green);}
+  .ok-all{text-align:center;color:var(--muted);font-size:14px;padding:18px 0;}
+
+  /* ---------- 知识清单 ---------- */
+  .kn-head{display:flex;flex-direction:column;align-items:flex-start;}
+  .back{border:0;background:transparent;color:#3C5848;font-size:14px;font-weight:600;
+    padding:4px 0;cursor:pointer;font-family:inherit;}
+  .back:hover{color:var(--main);}
+  .kn-head h1{font-size:22px;margin:10px 0 4px;color:var(--main);letter-spacing:.5px;}
+  .kn-head p{margin:0;color:var(--muted);font-size:13px;}
+  .kn-head p b{color:var(--main);}
+  .kn-search{margin-top:14px;padding:8px 0;position:sticky;top:0;z-index:10;
+    background:rgba(240,245,241,.92);backdrop-filter:blur(8px);}
+  .kn-search input{
+    width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;
+    font-size:14.5px;font-family:inherit;outline:none;background:#fff;color:var(--ink);
+  }
+  .kn-search input:focus{border-color:#9CC9AD;}
+  .kn-sec{background:#fff;border-radius:18px;padding:16px 18px;margin-top:14px;
+    box-shadow:0 6px 22px rgba(20,83,45,.05);border:1px solid rgba(223,233,226,.9);}
+  .kn-sec h2{font-size:15.5px;margin:0 0 10px;color:var(--main);}
+  .kn-sec h2 span{font-size:12px;color:var(--muted);font-weight:500;margin-left:6px;}
+  .kn-list{margin:0;padding:0;list-style:none;}
+  .kn-list li{position:relative;padding:8px 0 8px 16px;font-size:14px;line-height:1.75;
+    color:#2C3C32;border-bottom:1px dashed #E6EEE7;}
+  .kn-list li:last-child{border-bottom:0;}
+  .kn-list li::before{content:"";position:absolute;left:0;top:16px;width:6px;height:6px;
+    border-radius:50%;background:#7FBF97;}
+  .kn-empty{text-align:center;color:var(--muted);font-size:14px;padding:34px 0;}
+  mark{background:#FFF1B8;color:inherit;border-radius:3px;padding:0 1px;}
+
+  /* ---------- 题库速览 ---------- */
+  .bk-list{display:flex;flex-direction:column;}
+  .bk-item{border-bottom:1px dashed #E6EEE7;padding:2px 0;}
+  .bk-item:last-child{border-bottom:0;}
+  .bk-item summary{
+    cursor:pointer;list-style:none;position:relative;padding:9px 20px 9px 0;
+    font-size:14px;line-height:1.7;color:#2C3C32;
+  }
+  .bk-item summary::-webkit-details-marker{display:none;}
+  .bk-item summary::after{
+    content:"+";position:absolute;right:2px;top:9px;color:#7FBF97;
+    font-weight:700;font-size:16px;line-height:1;
+  }
+  .bk-item[open] summary::after{content:"−";}
+  .bk-stem{font-weight:600;}
+  .bk-ans{display:inline-block;margin-left:6px;color:var(--green);font-weight:700;font-size:12.5px;white-space:nowrap;}
+  .bk-opts{padding:0 0 10px 2px;display:flex;flex-direction:column;gap:6px;}
+  .bk-opt{font-size:13.5px;line-height:1.6;color:#3C4F44;display:flex;gap:8px;align-items:flex-start;}
+  .bk-opt .badge{
+    flex:0 0 22px;height:22px;border-radius:6px;background:#EAF4EE;color:#2C7A4B;
+    font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
+  }
+  .bk-opt.ok{color:#14512C;font-weight:600;}
+  .bk-opt.ok .badge{background:var(--green);color:#fff;}
+  .bk-note{font-size:12px;color:var(--muted);padding:0 0 8px 2px;}
+
+  .hidden{display:none !important;}
+  .fade{animation:fade .3s ease;}
+  @keyframes fade{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+  @media (max-width:420px){
+    .wrap{padding-left:14px;padding-right:14px;}
+    .hero{padding:22px 18px 20px;}
+    .hero h1{font-size:22px;}
+    .panel{padding:18px 15px;}
+    .qcard{padding:18px 15px;}
+    .qtext{font-size:16px;}
+    .opt{font-size:14.5px;}
+    .quick{flex-direction:column;}
+  }
+</style>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+if (navigator.onLine) {
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zyf4rg00rs");
+}
+</script>
+</head>
+<body>
+
+<!-- ===== 视图：首页 ===== -->
+<div id="view-home" class="wrap fade">
+  <div class="hero">
+    <h1>人工智能 · 刷题</h1>
+    <p>答完立刻知道对错，错题自动记录。<br>选好范围，开始吧 👇</p>
+    <div class="stat">
+      <div><b>68</b>题</div>
+      <div><b>3</b>种题型</div>
+      <div><b>7</b>组题目</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>① 选题型</h3>
+    <div class="chips" id="type-chips"></div>
+  </div>
+
+  <div class="panel">
+    <h3>② 选题量</h3>
+    <div class="chips" id="num-chips"></div>
+  </div>
+
+  <div class="panel">
+    <h3>③ 出题顺序</h3>
+    <div class="chips" id="ord-chips"></div>
+  </div>
+
+  <button class="start" id="btn-start">开始答题</button>
+  <div class="quick">
+    <button id="btn-know">🔎 题库速览</button>
+    <button id="btn-word">📄 Word题库</button>
+    <button id="btn-book" class="hidden">🔖 错题本 · <span id="book-n">0</span></button>
+  </div>
+  <p class="tip">
+    <span class="tip-touch">提示：点选项作答；多选题选好后点“提交答案”。</span>
+    <span class="tip-kbd">提示：答题时可用键盘 1 / 2 / 3 / 4 选项，回车进入下一题；多选题可用 1-6 多选，按回车或点“提交答案”提交。</span>
+  </p>
+</div>
+
+<!-- ===== 视图：答题 ===== -->
+<div id="view-quiz" class="hidden">
+  <div class="bar">
+    <div class="bar-in">
+      <div class="bar-top">
+        <span>第 <b id="cur">1</b> / <span id="total">20</span> 题</span>
+        <span id="score-live">已答对 0</span>
+      </div>
+      <div class="track"><div class="fill" id="fill"></div></div>
+    </div>
+  </div>
+  <div class="wrap" style="padding-top:6px;">
+    <div class="qcard" id="qcard"></div>
+    <button class="ghost" id="btn-quit">结束本组 · 看结果</button>
+  </div>
+</div>
+
+<!-- ===== 视图：结果 ===== -->
+<div id="view-result" class="wrap hidden">
+  <div class="score-card">
+    <div class="ring" id="ring"><span id="ring-p">0<i>%</i></span></div>
+    <h2 id="res-title">本组完成</h2>
+    <p id="res-sub"></p>
+  </div>
+  <div class="review" id="review"></div>
+  <button class="start" id="btn-again">再来一组</button>
+  <button class="ghost" id="btn-wrong" style="margin-top:10px;">只练错题</button>
+</div>
+
+<!-- ===== 视图：题库速览 ===== -->
+<div id="view-know" class="wrap hidden">
+  <div class="kn-head">
+    <button class="back" id="btn-back-home">← 返回刷题</button>
+    <h1>题库速览</h1>
+    <p>68 题 · 含答案 · 点题目展开选项</p>
+  </div>
+  <div class="kn-search">
+    <input id="kn-search" type="search" placeholder="搜索题目，例如：机器学习、传感器、大数据">
+  </div>
+  <div id="kn-body"></div>
+  <p class="tip">注：判断题按“对 / 错”显示，答案以图片题库原答案为准。</p>
+  <button class="ghost" id="btn-back-home2">返回刷题</button>
+</div>
+
+<script>
+/* ================== 数据 ================== */
+const DATA = [{"t":"single","q":"智能制造中，AI驱动的“数字孪生”技术核心作用是？","o":["打印实体产品原型","记录生产员工绩效","构建虚拟模型模拟真实生产场景","计算产品销售利润"],"a":[2],"no":1},{"t":"single","q":"智能医疗中，AI处理医学影像（如 MRI）时，主要目标是？","o":["美化影像画面","统计影像拍摄数量","压缩影像文件大小","自动识别病灶（如肿瘤、结节）"],"a":[3],"no":2},{"t":"single","q":"以下哪项是 AI 在智能制造“质量控制”中的典型应用？","o":["人工抽查产品合格率","用计算机视觉实时识别产品表面划痕","手写记录质检结果","制定产品定价策略"],"a":[1],"no":3},{"t":"single","q":"智能医疗中，AI无法直接实现的功能是？","o":["分析基因数据预测遗传病风险","为患者进行外科手术操作","辅助医生解读病理报告","预测传染病传播趋势"],"a":[1],"no":4},{"t":"single","q":"智慧城市的基础通信网络构成是？","o":["通信网+互联网+电力网","互联网+物联网+传感网","通信网+广电网+物联网","通信网+互联网+物联网"],"a":[3],"no":5},{"t":"single","q":"构建智慧城市系统架构需要打造一个统一平台和设立？","o":["城市监控中心","城市运营中心","城市数据中心","城市应急中心"],"a":[2],"no":6},{"t":"single","q":"军事信息不包括以下哪一项？","o":["武器性能","作战计划","商业广告","战场情报"],"a":[2],"no":7},{"t":"single","q":"在 AI+医疗行业中，AI图像识别技术主要用于解决什么问题？","o":["医院人事管理","医疗影像诊断","药品库存管理","患者挂号排队"],"a":[1],"no":8},{"t":"single","q":"军用机器人的技术创新主要体现在？","o":["自主决策、智能控制、人机协作","降低制造成本、简化操作、批量生产","增强火力、提高速度、延长续航","改变外形、减小体积、增加隐蔽性"],"a":[0],"no":9},{"t":"single","q":"能够自主决策并执行致命性攻击的武器系统被称为（ ）。","o":["精确制导武器系统","自主武器系统","智能单兵装备系统","网络战武器系统"],"a":[1],"no":10},{"t":"single","q":"关于传感器的定义，下列选项中最为准确和完整的是：","o":["传感器是一种能够将非电量转换为电量的装置。","传感器是一种能够检测被测信息并将其按一定规律转换为有用输出信号的器件或装置。","传感器是一种能够感受规定的被测量并直接输出标准信号的装置。","传感器是自动化系统中用于替代人类感官的检测元件。"],"a":[1],"no":11},{"t":"single","q":"激光雷达（LiDAR）作为一种光学遥感技术，其核心功能是基于下列哪一项原理实现的？","o":["通过发射高频声波并计算其反射时间来测量目标物的距离和形状。","通过接收目标物体自身辐射的红外线来生成其热分布图像。","通过向目标发射无线电波并分析其反射波的频率变化来测定相对速度。","通过发射激光束并精确测量其从发射到被目标反射回来的飞行时间，从而获取目标的位置和三维信息。"],"a":[3],"no":12},{"t":"single","q":"在评估一个大数据系统时，我们常说它需要处理数据的“3V”或“5V”特性。其中，描述数据以极高的速率产生和到达，并要求系统进行快速处理的特性被称为：","o":["大量(Volume)","高速(Velocity)","多样(Variety)","真实性(Veracity)","价值(Value)"],"a":[1],"no":13},{"t":"single","q":"在大数据领域，我们常常用特定的术语来描述数据的规模。其中，“太字节”和“拍字节”是常见的单位。请问，1拍字节（1PB）相当于多少太字节（TB）？","o":["10TB","100TB","1024TB","1000TB"],"a":[2],"no":14},{"t":"single","q":"大数据的核心技术体系纷繁复杂，但其基础与支柱可以概括为三大核心方面。以下哪一项最准确地表述了这三个方面？","o":["数据采集、数据清洗、数据可视化","海量存储、分布式计算、数据处理与分析","物联网技术、5G通信、人工智能","数据加密、数据备份、数据恢复"],"a":[1],"no":15},{"t":"single","q":"在数据科学项目中，当面临“小数据”（即数据量有限，通常样本量在数百到数千级别）的挑战时，以下哪种方法是最不恰当或效果最可能不佳的？","o":["采用数据增强技术，如通过添加噪声、旋转、缩放等方式人工创建新的训练样本。","使用复杂的高容量模型（例如深度神经网络 with 数百层）来全力挖掘数据中潜在的复杂模式。","优先选择简单、解释性强的模型（如线性模型、决策树），并强调特征工程的重要性。","应用迁移学习，利用在大规模数据集上预训练好的模型，并对其进行微调以适应小数据任务。"],"a":[1],"no":16},{"t":"single","q":"在机器学习中，迁移学习（Transfer Learning）的核心思想是：","o":["将一个任务上训练好的模型和知识，应用于另一个不同但相关的任务中，以提升新任务的学习效率或性能。","将一个大型数据集上的模型，直接部署到计算资源受限的小型设备上运行。","在训练过程中，将模型的部分参数从一个设备迁移到另一个设备，以实现分布式训练。","指模型在学习新类别时，能够完全忘记旧类别的信息，避免知识之间的干扰。"],"a":[0],"no":17},{"t":"single","q":"在计算机科学中，“并行计算技术”的精确定义是什么？","o":["一种通过增加单个处理器的主频来提升计算速度的技术。","一种将大型复杂问题分解成多个较小部分，并同时利用多个计算资源来处理这些部分，从而加快问题解决速度的计算方法。","一种将数据备份到多个不同物理磁盘上，以实现数据安全和冗余的技术。","一种在网络中多台计算机之间共享文件和计算资源的组织方式。"],"a":[1],"no":18},{"t":"single","q":"在异构并行计算架构中，CPU 和 GPU 通常协同工作。以下关于两者在并行计算中角色和特点的描述，不正确的是：","o":["CPU通常负责执行复杂的控制逻辑和串行任务，而GPU则专注于大规模数据并行计算。","GPU拥有数以千计的计算核心，但其单个核心的处理能力（如时钟频率、分支预测）通常强于CPU的单个核心。","CPU的设计目标是低延迟（Latency），快速完成单个任务；而GPU的设计目标是高吞吐量（Throughput），同时处理大量轻量级任务。","在典型的 CPU-GPU 协作中，CPU作为主机（Host）负责管理任务流程和数据传输，GPU作为设备（Device）负责执行大规模并行计算内核（Kernel）。"],"a":[1],"no":19},{"t":"single","q":"并行计算技术与现代人工智能（尤其是深度学习）的蓬勃发展密不可分。下列哪一项最准确地阐述了两者之间的核心关系？","o":["并行计算主要解决了AI模型的存储问题，使得超大型模型参数得以保存。","AI算法的理论复杂性因并行计算的出现而显著降低，变得更容易理解和设计。","人工智能的计算本质是大规模矩阵运算，而并行计算架构（如GPU）为此提供了必需的算力支撑。","并行计算技术确保了AI应用在分布式网络中的低延迟通信，从而改善了用户体验。"],"a":[2],"no":20},{"t":"single","q":"人工智能与什么学科交叉能试图回答“机器能思考吗？”“机器能像人类一样解决问题吗？”","o":["数学","物理","哲学","心理学"],"a":[2],"no":21},{"t":"single","q":"下列哪一项最贴切地描述了“强人工智能”的目标？","o":["执行特定任务，如下棋或人脸识别。","模拟人类的外在行为，而不关心内部处理过程。","创造出一个具有自我意识、知觉和真正推理能力的机器心智。","使用大量数据进行模式识别和预测。"],"a":[2],"no":22},{"t":"single","q":"下列关于人工智能的描述中，哪个是最贴切的？","o":["人工智能就是让机器变得像人一样有情感和意识。","人工智能是研究、开发用于模拟、延伸和扩展人的智能的理论、方法、技术及应用系统的一门新的技术科学。","人工智能就是编写程序让计算机解决复杂的数学问题。","人工智能的目标是创造完全自主、不受人类控制的智能体。"],"a":[1],"no":23},{"t":"single","q":"被誉为“人工智能之父”，并提出了“图灵测试”这一概念的科学家是？","o":["约翰·麦卡锡","艾伦·图灵","马文·明斯基","赫伯特·西蒙"],"a":[1],"no":24},{"t":"single","q":"AI 预测明天是否会下雨，它说有 70% 的几率，这个 70% 在数学上描述该事件的什么？","o":["相关性","概率","标准差","梯度"],"a":[1],"no":25},{"t":"single","q":"谁在 1950 年提出了著名的“图灵测试”，作为衡量机器智能的标准？","o":["约翰·麦卡锡","艾伦·图灵","马文·明斯基","赫伯特·西蒙"],"a":[1],"no":26},{"t":"single","q":"“人工智能”这一术语在哪次会议上被正式提出和确立？","o":["1969年国际人工智能联合会议","1973年斯坦福研究院会议","1956年达特茅斯会议","1980年 AAAI 第一次全国会议"],"a":[2],"no":27},{"t":"single","q":"在人工智能发展的早期，哪种方法通过模拟人类专家解决特定领域问题的知识和经验，取得了商业上的成功？","o":["神经网络","专家系统","支持向量机","强化学习"],"a":[1],"no":28},{"t":"single","q":"20 世纪 70 年代，由于之前的乐观预测未能实现，以及“莱特希尔报告”的批评，人工智能领域经历了一个资金和兴趣锐减的时期，这个时期被称为？","o":["人工智能之春","算力危机","人工智能寒冬","算法瓶颈"],"a":[2],"no":29},{"t":"single","q":"2012 年，由 Geoffrey Hinton 团队设计的（ ）模型在 ImageNet 图像识别大赛中取得突破性胜利，标志着深度学习浪潮的兴起。","o":["AlexNet","LeNet","ResNet","Transformer"],"a":[0],"no":30},{"t":"single","q":"以下哪项不属于人工智能伦理原则？","o":["尊重用户隐私","公平公正","自主创新","透明度高"],"a":[2],"no":31},{"t":"single","q":"人工智能机器人在医疗领域的应用中，最优先考虑的伦理道德问题是？","o":["技术进步的速度","成本控制","数据隐私保护","功能多样性"],"a":[2],"no":32},{"t":"single","q":"人工智能在司法领域做出决策时，最应遵循的原则是？","o":["追求效率最大化","确保透明公正","最大化经济效益","严格遵守操作规程"],"a":[1],"no":33},{"t":"single","q":"人工智能机器人在教育领域对教师角色最大的影响是？","o":["取代教师","辅助教师","提高教师工资","改变教师教学方法"],"a":[1],"no":34},{"t":"single","q":"人工智能机器人的研发过程中，以下哪项最能体现伦理道德的重要性？","o":["研发速度","技术创新","市场竞争力","人类福祉"],"a":[3],"no":35},{"t":"single","q":"人工智能机器人在工作中侵犯人类劳动者权益时，首要的解决措施是？","o":["技术改进","法律监管","经济补偿","媒体宣传"],"a":[1],"no":36},{"t":"single","q":"人工智能在自主决策时，最应遵守的伦理原则是？","o":["最小伤害原则","最大利益原则","自我利益最大化原则","随机决策原则"],"a":[0],"no":37},{"t":"single","q":"人工智能机器人在家庭服务中，最需要关注的问题是？","o":["能耗效率","交互安全","价格成本","功能丰富性"],"a":[1],"no":38},{"t":"single","q":"人工智能机器人在军事领域的应用，最需要避免的问题是？","o":["提高作战效率","减少人员伤亡","影响军事机密","增强自主性"],"a":[2],"no":39},{"t":"single","q":"按照任务类型划分，机器学习可以分为回归模型、（ ）和结构化学习模型。","o":["线性模型","非线性模型","深度模型","分类模型"],"a":[3],"no":40},{"t":"single","q":"人工神经网络中，负责对输入进行加权求和并加上偏置，然后通过一个非线性函数产生输出的基本结构是？","o":["层","损失函数","神经元","优化器"],"a":[2],"no":41},{"t":"single","q":"在机器学习中，从带有标签的数据中学习模型的算法被称为？","o":["无监督学习","监督学习","强化学习","半监督学习"],"a":[1],"no":42},{"t":"single","q":"以下哪一项是人工神经网络的典型应用？","o":["电子邮件客户端","图像识别","文本编辑器","网页浏览器"],"a":[1],"no":43},{"t":"single","q":"以下哪项技术常用于增加图像数据的多样性，以帮助防止模型过拟合？","o":["数据增强","数据删除","数据加密","数据压缩"],"a":[0],"no":44},{"t":"single","q":"在数字图像处理中，用于检测图像中物体边界的操作通常是？","o":["模糊","边缘检测","颜色空间转换","对比度拉伸"],"a":[1],"no":45},{"t":"single","q":"以下哪个术语指的是模型根据输入预测出的结果与真实值之间的差距？","o":["准确率","损失","学习率","梯度"],"a":[1],"no":46},{"t":"multi","q":"以下属于 AI 在智能制造“供应链管理”中的应用场景有？","o":["预测原材料需求避免库存积压","优化物流路线降低运输成本","监控生产设备能耗","追溯产品全生命周期的物料信息"],"a":[0,1,3],"no":1},{"t":"multi","q":"智能医疗中，AI在“慢病管理”领域的应用包括？","o":["通过可穿戴设备实时监测血糖、血压","自动提醒患者服药时间","基于患者数据调整治疗方案","为患者提供饮食、运动建议"],"a":[0,1,2,3],"no":2},{"t":"multi","q":"人工智能在发展的过程中，出现了哪些学派","o":["行为主义","连接主义","符号主义","认知主义"],"a":[0,1,2],"no":3},{"t":"multi","q":"下列哪些属于人工智能的研究与应用领域？","o":["使用计算机视觉技术对医疗影像进行自动分析","利用自然语言处理技术构建智能客服系统","通过推荐算法向用户推送他们可能喜欢的商品","使用微软 Excel 对销售数据进行求和与排序"],"a":[0,1,2],"no":4},{"t":"multi","q":"以下哪些是人工智能发展史上的重要里程碑或事件？","o":["IBM的“深蓝”计算机击败国际象棋世界冠军卡斯帕罗夫","斯坦福研究院制造的 Shakey 机器人，是第一个能够感知、推理和行动的移动机器人","谷歌的 AlphaGo 程序击败世界围棋冠军李世石","约瑟夫·魏岑鲍姆开发了早期的自然语言处理程序 ELIZA"],"a":[0,1,2,3],"no":5},{"t":"multi","q":"关于符号主义人工智能（Symbolic AI）和连接主义（Connectionism），以下描述正确的有？","o":["符号主义认为智能源于对抽象符号的操纵和逻辑推理。","连接主义通过模拟人脑神经元网络的结构和功能来实现智能。","早期的专家系统是符号主义的典型代表。","深度学习是连接主义在当代的成功体现。"],"a":[0,1,2,3],"no":6},{"t":"multi","q":"人工智能在伦理问题上的挑战主要包括（ ）。","o":["数据安全","算法偏见","机器自主决策","人机关系"],"a":[0,1,2,3],"no":7},{"t":"judge","q":"智能制造中的 AI 算法，无需依赖传感器采集的设备运行数据就能实现预测性维护。","o":["对","错"],"a":[1],"no":1},{"t":"judge","q":"智能医疗的 AI 分诊系统，可根据患者症状快速匹配对应科室，提升就诊效率。","o":["对","错"],"a":[0],"no":2},{"t":"judge","q":"虚拟人是文字、语音、对话 AI 技术融合的综合体，具备虚拟形象的多模态交互能力。","o":["对","错"],"a":[0],"no":3},{"t":"judge","q":"“无人机蜂群”战术中，每一架无人机都需要人类远程实时操控。","o":["对","错"],"a":[1],"no":4},{"t":"judge","q":"军用机器人目前只能执行侦察任务，无法执行运输或救援任务。","o":["对","错"],"a":[1],"no":5},{"t":"judge","q":"人工智能在军事领域的应用，其战略价值之一是处理远超人类能力的海量信息。","o":["对","错"],"a":[0],"no":6},{"t":"judge","q":"通过图灵测试是判断一个机器是否具有智能的唯一标准。","o":["对","错"],"a":[1],"no":7},{"t":"judge","q":"自动驾驶技术是一个纯粹的计算机视觉问题，只要 AI 能精准识别出道路上的车辆、行人和交通标志，就能实现完全自动驾驶。","o":["对","错"],"a":[1],"no":8},{"t":"judge","q":"在心理学和认知科学领域，研究人类如何解决问题，可以为设计和改进人工智能的搜索与推理算法提供灵感。","o":["对","错"],"a":[0],"no":9},{"t":"judge","q":"约翰·麦卡锡不仅是“人工智能”术语的提出者之一，还发明了 LISP 编程语言，它对 AI 研究产生了深远影响。","o":["对","错"],"a":[0],"no":10},{"t":"judge","q":"“感知机”是由弗兰克·罗森布拉特在 1958 年提出的，它是一个单层神经网络模型，其局限性直接导致了第一次人工智能寒冬的到来。","o":["对","错"],"a":[0],"no":11},{"t":"judge","q":"人工智能的发展历程是一帆风顺的，从未经历过任何低谷期。","o":["对","错"],"a":[1],"no":12},{"t":"judge","q":"数字图像是由一个个称为“像素”的微小点阵构成的。","o":["对","错"],"a":[0],"no":13},{"t":"judge","q":"人工神经网络的结构和算法是完全模仿人类大脑的生物机制设计的。","o":["对","错"],"a":[1],"no":14},{"t":"judge","q":"监督学习和无监督学习的主要区别在于训练数据是否带有标签。","o":["对","错"],"a":[0],"no":15}];
+const TYPES = {single:"单选题", multi:"多选题", judge:"判断题"};
+const LETTERS = "ABCDEF";
+const BOOK_KEY = "ai_quiz_wrongbook_v1";
+
+/* ================== 状态 ================== */
+const S = {
+  type: "all",
+  count: 20,
+  shuffle: true,
+  pool: [],
+  i: 0,
+  picked: [],
+  missed: [],
+  t0: 0,
+  multiSel: [],
+  shortRevealed: false
+};
+const $ = id => document.getElementById(id);
+
+/* ================== 通用 ================== */
+function esc(s){
+  return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+}
+function shuffle(a){
+  for(let i=a.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [a[i],a[j]] = [a[j],a[i]];
+  }
+  return a;
+}
+function sameSet(a, b){
+  return a.length === b.length && a.every(x => b.includes(x));
+}
+function isCorrect(q, p){
+  if(p === null || p === undefined) return false;
+  if(q.t === "single" || q.t === "judge") return p === q.a[0];
+  if(q.t === "multi") return Array.isArray(p) && sameSet(p, q.a);
+  if(q.t === "short") return p === true;
+  return false;
+}
+
+/* ================== 错题本 ================== */
+function loadBook(){
+  try{
+    const a = JSON.parse(localStorage.getItem(BOOK_KEY) || "[]");
+    return Array.isArray(a) ? a : [];
+  }catch(e){ return []; }
+}
+function saveBook(a){
+  try{ localStorage.setItem(BOOK_KEY, JSON.stringify(a)); }catch(e){}
+}
+function qid(q){ return q.t + "#" + q.no; }
+function updateBookBadge(){
+  const n = loadBook().length;
+  $("btn-book").classList.toggle("hidden", n === 0);
+  $("book-n").textContent = n;
+}
+function addToBook(q){
+  const a = loadBook();
+  if(!a.includes(qid(q))){ a.push(qid(q)); saveBook(a); }
+  updateBookBadge();
+}
+function removeFromBook(q){
+  const a = loadBook();
+  const b = a.filter(x => x !== qid(q));
+  if(b.length !== a.length){ saveBook(b); updateBookBadge(); }
+}
+function openBook(){
+  const map = new Map(DATA.map(q => [qid(q), q]));
+  const pool = loadBook().map(id => map.get(id)).filter(Boolean);
+  if(pool.length) startQuiz(pool);
+}
+
+/* ================== 首页筛选 ================== */
+const TYPE_ITEMS = [["all","全部"],["single","单选题"],["multi","多选题"],["judge","判断题"]];
+function countOf(t){
+  return t === "all" ? DATA.length : DATA.filter(q => q.t === t).length;
+}
+function buildChips(){
+  const typeBox = $("type-chips");
+  typeBox.innerHTML = "";
+  TYPE_ITEMS.forEach(([k,label])=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (k === S.type ? " on" : "");
+    b.innerHTML = `<span>${label} · ${countOf(k)}</span>`;
+    b.onclick = ()=>{ S.type = k; buildChips(); };
+    typeBox.appendChild(b);
+  });
+
+  const numBox = $("num-chips");
+  numBox.innerHTML = "";
+  [10,20,50,0].forEach(n=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (n === S.count ? " on" : "");
+    b.innerHTML = `<span>${n === 0 ? "全部" : n + " 题"}</span>`;
+    b.onclick = ()=>{ S.count = n; buildChips(); };
+    numBox.appendChild(b);
+  });
+
+  const ordBox = $("ord-chips");
+  ordBox.innerHTML = "";
+  [[true,"随机打乱"],[false,"按题库顺序"]].forEach(([v,label])=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (v === S.shuffle ? " on" : "");
+    b.innerHTML = `<span>${label}</span>`;
+    b.onclick = ()=>{ S.shuffle = v; buildChips(); };
+    ordBox.appendChild(b);
+  });
+}
+
+/* ================== 组卷 / 开始 ================== */
+function makePool(){
+  let list = S.type === "all" ? DATA.slice() : DATA.filter(q => q.t === S.type);
+  if(S.shuffle) shuffle(list);
+  if(S.count && S.count < list.length) list = list.slice(0, S.count);
+  return list;
+}
+function startQuiz(poolOverride){
+  S.pool = poolOverride || makePool();
+  if(!S.pool.length) return;
+  S.i = 0;
+  S.picked = new Array(S.pool.length).fill(null);
+  S.missed = [];
+  S.t0 = Date.now();
+  S.multiSel = [];
+  S.shortRevealed = false;
+  $("view-home").classList.add("hidden");
+  $("view-know").classList.add("hidden");
+  $("view-result").classList.add("hidden");
+  $("view-quiz").classList.remove("hidden");
+  $("total").textContent = S.pool.length;
+  renderQ();
+  window.scrollTo(0,0);
+}
+
+/* ================== 渲染一题 ================== */
+function renderQ(){
+  const q = S.pool[S.i];
+  const picked = S.picked[S.i];
+  const answered = picked !== null && picked !== undefined;
+  const card = $("qcard");
+
+  $("cur").textContent = S.i + 1;
+  $("fill").style.width = ((S.i + (answered ? 1 : 0)) / S.pool.length * 100) + "%";
+  const right = S.pool.reduce((n, qq, idx) => n + (isCorrect(qq, S.picked[idx]) ? 1 : 0), 0);
+  $("score-live").textContent = "已答对 " + right;
+
+  const tags = `<span class="tag t-${q.t}">${TYPES[q.t]}</span>
+    <span class="tag">题库第 ${q.no} 题</span>${q.origin ? `<span class="tag">${esc(q.origin)}</span>` : ""}`;
+
+  let inner = "";
+  if(q.t === "single" || q.t === "judge"){
+    inner = renderSingle(q, picked);
+  }else if(q.t === "multi"){
+    inner = renderMulti(q, picked);
+  }else{
+    inner = renderShort(q, picked);
+  }
+
+  card.innerHTML = `<div class="qmeta">${tags}</div>
+    <div class="qtext">${esc(q.q)}</div>
+    ${inner}
+    <button class="next" id="btn-next" ${answered ? "" : "disabled"}>${S.i === S.pool.length - 1 ? "查看结果" : "下一题"}</button>`;
+
+  bindQ(q);
+}
+
+function renderSingle(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  const ans = q.a[0];
+  const optHtml = q.o.map((t, i)=>{
+    let cls = "opt";
+    let mark = "";
+    if(answered){
+      cls += " locked";
+      if(i === ans){ cls += " correct"; mark = '<span class="mark ok">正确答案</span>'; }
+      else if(i === picked){ cls += " wrong"; mark = '<span class="mark no">你的选择</span>'; }
+      else{ cls += " dim"; }
+    }
+    return `<button class="${cls}" data-i="${i}" ${answered ? "disabled" : ""}>
+        <span class="badge">${LETTERS[i]}</span>
+        <span class="txt">${esc(t)} ${mark}</span>
+      </button>`;
+  }).join("");
+
+  let fb = "";
+  if(answered){
+    const ok = picked === ans;
+    fb = `<div class="fb show ${ok ? "good" : "bad"}">
+        <div class="fb-h">${ok ? "✅ 回答正确" : "❌ 回答错误"}</div>
+        <div>正确答案：${LETTERS[ans]}．${esc(q.o[ans])}</div>
+        ${q.e ? `<div class="fb-e">解析：${esc(q.e)}</div>` : ""}
+      </div>`;
+  }
+  return `<div class="opts">${optHtml}</div>${fb}`;
+}
+
+function renderMulti(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  const sel = answered ? picked : S.multiSel;
+  const optHtml = q.o.map((t, i)=>{
+    let cls = "opt";
+    let mark = "";
+    const isSel = sel.includes(i);
+    if(answered){
+      cls += " locked";
+      const isAns = q.a.includes(i);
+      if(isAns && isSel){ cls += " correct"; mark = '<span class="mark ok">选对</span>'; }
+      else if(isAns){ cls += " correct"; mark = '<span class="mark ok">正确答案</span>'; }
+      else if(isSel){ cls += " wrong"; mark = '<span class="mark no">错选</span>'; }
+      else{ cls += " dim"; }
+    }else if(isSel){
+      cls += " sel";
+    }
+    return `<button class="${cls}" data-i="${i}" ${answered ? "disabled" : ""}>
+        <span class="badge">${LETTERS[i]}</span>
+        <span class="txt">${esc(t)} ${mark}</span>
+      </button>`;
+  }).join("");
+
+  let fb = "";
+  if(answered){
+    const ok = sameSet(picked, q.a);
+    const ansLetters = q.a.map(i => LETTERS[i]).join("、");
+    fb = `<div class="fb show ${ok ? "good" : "bad"}">
+        <div class="fb-h">${ok ? "✅ 回答正确" : "❌ 回答错误"}</div>
+        <div>正确答案：${ansLetters}</div>
+        ${q.e ? `<div class="fb-e">解析：${esc(q.e)}</div>` : ""}
+      </div>`;
+  }
+  const submitHtml = answered ? "" : `<button class="submit" id="btn-submit" ${S.multiSel.length ? "" : "disabled"}>提交答案</button>`;
+  return `<div class="opts">${optHtml}</div>${submitHtml}${fb}`;
+}
+
+function renderShort(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  let html = "";
+  if(!S.shortRevealed && !answered){
+    html += `<button class="ghost" id="btn-reveal" style="margin-top:16px;">查看参考答案</button>`;
+  }else{
+    html += `<div class="refbox"><div class="ref-h">参考要点</div><div>${esc(q.ref).replace(/\n/g, "<br>")}</div></div>`;
+    if(answered){
+      const ok = picked === true;
+      html += `<div class="fb show ${ok ? "good" : "bad"}">
+          <div class="fb-h">${ok ? "✅ 已标记：我答对了" : "❌ 已标记：没答对"}</div>
+          <div class="fb-e">简答题按参考答案自评，答对计入“已答对”。</div>
+        </div>`;
+    }else{
+      html += `<div class="self-row">
+          <button class="self ok" id="btn-self-ok">我答对了</button>
+          <button class="self no" id="btn-self-no">没答对</button>
+        </div>`;
+    }
+  }
+  return html;
+}
+
+/* ================== 作答 ================== */
+function afterAnswer(q, correct){
+  if(correct) removeFromBook(q);
+  else addToBook(q);
+}
+
+function chooseSingle(idx){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  S.picked[S.i] = idx;
+  afterAnswer(q, idx === q.a[0]);
+  renderQ();
+}
+
+function toggleMulti(idx){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const pos = S.multiSel.indexOf(idx);
+  if(pos >= 0) S.multiSel.splice(pos, 1);
+  else S.multiSel.push(idx);
+  S.multiSel.sort((a,b)=>a-b);
+  renderQ();
+}
+
+function submitMulti(){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  if(!S.multiSel.length) return;
+  const sel = [...S.multiSel].sort((a,b)=>a-b);
+  S.picked[S.i] = sel;
+  afterAnswer(q, sameSet(sel, q.a));
+  S.multiSel = [];
+  renderQ();
+}
+
+function selfAssess(ok){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  S.picked[S.i] = ok;
+  afterAnswer(q, ok);
+  S.shortRevealed = true;
+  renderQ();
+}
+
+function bindQ(q){
+  const answered = S.picked[S.i] !== null && S.picked[S.i] !== undefined;
+  if(!answered){
+    if(q.t === "single" || q.t === "judge"){
+      $("qcard").querySelectorAll(".opt").forEach(b => {
+        b.onclick = ()=> chooseSingle(parseInt(b.dataset.i));
+      });
+    }else if(q.t === "multi"){
+      $("qcard").querySelectorAll(".opt").forEach(b => {
+        b.onclick = ()=> toggleMulti(parseInt(b.dataset.i));
+      });
+      const sb = $("btn-submit");
+      if(sb) sb.onclick = submitMulti;
+    }else{
+      const r = $("btn-reveal");
+      if(r) r.onclick = ()=>{ S.shortRevealed = true; renderQ(); };
+      const okb = $("btn-self-ok");
+      if(okb) okb.onclick = ()=> selfAssess(true);
+      const nob = $("btn-self-no");
+      if(nob) nob.onclick = ()=> selfAssess(false);
+    }
+  }
+  const nb = $("btn-next");
+  if(nb) nb.onclick = next;
+}
+
+function next(){
+  const p = S.picked[S.i];
+  if(p === null || p === undefined) return;
+  if(S.i < S.pool.length - 1){
+    S.i++;
+    S.multiSel = [];
+    S.shortRevealed = false;
+    renderQ();
+    window.scrollTo({top:0, behavior:"smooth"});
+  }else{
+    showResult();
+  }
+}
+
+/* ================== 结果 ================== */
+function reviewAnswer(q, chosen){
+  if(q.t === "short"){
+    return `<b class="ok">参考要点：</b><br>${esc(q.ref).replace(/\n/g, "<br>")}`;
+  }
+  const blank = chosen === "__blank__";
+  let your = "";
+  let correct = "";
+  if(q.t === "multi"){
+    your = blank ? "未作答" : (chosen.length ? chosen.map(i => LETTERS[i]).join("、") : "未选");
+    correct = q.a.map(i => `${LETTERS[i]}．${esc(q.o[i])}`).join("　");
+  }else{
+    your = blank ? "未作答" : `${LETTERS[chosen]}．${esc(q.o[chosen])}`;
+    correct = `${LETTERS[q.a[0]]}．${esc(q.o[q.a[0]])}`;
+  }
+  return `你的选择：<b class="no">${your}</b>　·　正确答案：<b class="ok">${correct}</b>`;
+}
+
+function showResult(){
+  const total = S.pool.length;
+  const right = S.pool.reduce((n, q, i) => n + (isCorrect(q, S.picked[i]) ? 1 : 0), 0);
+  const pct = total ? Math.round(right / total * 100) : 0;
+  const secs = Math.round((Date.now() - S.t0) / 1000);
+  const mm = Math.floor(secs / 60), ss = secs % 60;
+
+  const missed = [];
+  S.pool.forEach((q, i)=>{
+    const p = S.picked[i];
+    if(p === null || p === undefined) missed.push({q, chosen:"__blank__"});
+    else if(!isCorrect(q, p)) missed.push({q, chosen:p});
+  });
+  S.missed = missed;
+
+  $("view-quiz").classList.add("hidden");
+  $("view-result").classList.remove("hidden");
+  $("ring").style.setProperty("--p", pct + "%");
+  $("ring-p").innerHTML = pct + "<i>%</i>";
+  $("res-title").textContent = pct >= 90 ? "太稳了，可以上场 🎉" : pct >= 70 ? "基础不错，再刷两组 💪" : pct >= 50 ? "过半了，错题再练练 📘" : "别急，先把错题吃透 🔍";
+  $("res-sub").textContent = `答对 ${right} / ${total} 题　·　用时 ${mm}分${ss}秒`;
+
+  const box = $("review");
+  if(!missed.length){
+    box.innerHTML = `<h3>错题回顾</h3><div class="ok-all">本组全对，没有错题 ✨</div>`;
+    $("btn-wrong").classList.add("hidden");
+  }else{
+    $("btn-wrong").classList.remove("hidden");
+    box.innerHTML = `<h3>错题回顾（${missed.length} 题）</h3>` + missed.map(({q, chosen})=>`
+      <div class="wrong-item">
+        <div class="wq">${esc(q.q)}</div>
+        <div class="wa">
+          ${reviewAnswer(q, chosen)}
+          ${q.e ? `<br>解析：${esc(q.e)}` : ""}
+        </div>
+      </div>`).join("");
+  }
+  window.scrollTo(0,0);
+}
+
+/* ================== 题库速览 ================== */
+function hl(text, kw){
+  const safe = esc(text);
+  if(!kw) return safe;
+  const k = esc(kw);
+  return safe.split(k).join(`<mark>${k}</mark>`);
+}
+function answerText(q){
+  if(q.t === "judge") return q.a[0] === 0 ? "对" : "错";
+  return q.a.map(i => LETTERS[i]).join("、");
+}
+function bankMatches(q, kw){
+  const hay = [q.q, q.o.join(" "), q.a.map(i => LETTERS[i]).join(""), q.t === "judge" ? "对错" : ""].join(" ");
+  return hay.includes(kw);
+}
+function bankItem(q, kw){
+  const opts = q.o.map((o, i)=>`<div class="bk-opt ${q.a.includes(i) ? "ok" : ""}">
+      <span class="badge">${LETTERS[i]}</span><span>${hl(o, kw)}</span>
+    </div>`).join("");
+  return `<details class="bk-item">
+      <summary>
+        <span class="bk-stem">${q.no}. ${hl(q.q, kw)}</span>
+        <span class="bk-ans">答案：${answerText(q)}</span>
+      </summary>
+      <div class="bk-opts">${opts}</div>
+      ${q.origin ? `<div class="bk-note">${esc(q.origin)}</div>` : ""}
+    </details>`;
+}
+function renderKnow(){
+  const kw = $("kn-search").value.trim();
+  let html = "";
+  ["single","multi","judge"].forEach(t=>{
+    const all = DATA.filter(q => q.t === t);
+    const items = kw ? all.filter(q => bankMatches(q, kw)) : all;
+    if(!items.length) return;
+    html += `<div class="kn-sec">
+        <h2>${TYPES[t]}<span>${items.length} 题</span></h2>
+        <div class="bk-list">${items.map(q => bankItem(q, kw)).join("")}</div>
+      </div>`;
+  });
+  if(!html) html = `<div class="kn-empty">没有找到与「${esc(kw)}」相关的内容</div>`;
+  $("kn-body").innerHTML = html;
+}
+function openKnow(){
+  $("view-home").classList.add("hidden");
+  $("view-result").classList.add("hidden");
+  $("view-quiz").classList.add("hidden");
+  $("view-know").classList.remove("hidden");
+  renderKnow();
+  window.scrollTo(0,0);
+}
+function closeKnow(){
+  $("view-know").classList.add("hidden");
+  $("view-home").classList.remove("hidden");
+  window.scrollTo(0,0);
+}
+
+/* ================== 交互绑定 ================== */
+$("btn-start").onclick = ()=> startQuiz();
+$("btn-know").onclick = openKnow;
+$("btn-word").onclick = ()=>{ window.location.href = "ai-68-bank.docx"; };
+$("btn-book").onclick = openBook;
+$("btn-back-home").onclick = closeKnow;
+$("btn-back-home2").onclick = closeKnow;
+$("kn-search").addEventListener("input", renderKnow);
+$("btn-quit").onclick = ()=>{ if(confirm("结束本组并查看结果？未答题目计为未作答。")) showResult(); };
+$("btn-again").onclick = ()=>{
+  $("view-result").classList.add("hidden");
+  $("view-home").classList.remove("hidden");
+  window.scrollTo(0,0);
+};
+$("btn-wrong").onclick = ()=>{
+  const pool = S.missed.map(m => m.q);
+  if(pool.length) startQuiz(pool);
+};
+
+document.addEventListener("keydown", e=>{
+  if($("view-quiz").classList.contains("hidden")) return;
+  const q = S.pool[S.i];
+  if(!q) return;
+  if(/^[1-6]$/.test(e.key)){
+    const idx = parseInt(e.key) - 1;
+    if(idx >= q.o.length) return;
+    if(q.t === "single" || q.t === "judge") chooseSingle(idx);
+    else if(q.t === "multi") toggleMulti(idx);
+    return;
+  }
+  if(e.key === "Enter"){
+    if(e.target && e.target.tagName === "BUTTON") return;
+    if(S.picked[S.i] !== null && S.picked[S.i] !== undefined){
+      next();
+      return;
+    }
+    if(q.t === "multi" && S.multiSel.length){ submitMulti(); }
+  }
+});
+
+buildChips();
+updateBookBadge();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('./sw.js').catch(function(){});
+  });
+}
+</script>
+</body>
+</html>
