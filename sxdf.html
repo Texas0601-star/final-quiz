@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14532D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="思想道德与法治刷题">
+<meta name="format-detection" content="telephone=no">
+<title>思想道德与法治 · 刷题</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23343F2F'/%3E%3Ctext x='32' y='45' font-size='34' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3E%E5%86%9B%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root{
+    --main:#14532D;
+    --main-2:#2E7D4F;
+    --ink:#1B2A22;
+    --muted:#6B7C71;
+    --line:#DFE9E2;
+    --bg:#F0F5F1;
+    --green:#1E7F45;
+    --green-bg:#E4F5E9;
+    --green-line:#9AD3AE;
+    --red:#C0392B;
+    --red-bg:#FDECEA;
+    --red-line:#F0A9A1;
+    --amber:#B8860B;
+    --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;}
+  button,.opt,.chip{touch-action:manipulation;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1200px 500px at 10% -10%, #DCEFE3 0%, rgba(220,239,227,0) 60%),
+      radial-gradient(900px 500px at 100% 0%, #E9F0DA 0%, rgba(233,240,218,0) 55%),
+      var(--bg);
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:24px 16px calc(64px + env(safe-area-inset-bottom));}
+
+  /* ---------- 首页 ---------- */
+  .hero{
+    background:linear-gradient(135deg,#14532D 0%,#1E6B3C 55%,#3C8C5A 100%);
+    border-radius:22px;color:#fff;padding:26px 22px 24px;
+    box-shadow:0 14px 34px rgba(20,83,45,.26);position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;
+    background:rgba(255,255,255,.08);border-radius:50%;
+  }
+  .hero h1{margin:0 0 6px;font-size:24px;letter-spacing:.5px;}
+  .hero p{margin:0;font-size:13.5px;color:rgba(255,255,255,.85);line-height:1.7;}
+  .hero .stat{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap;}
+  .hero .stat div{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:8px 14px;font-size:12px;color:rgba(255,255,255,.92);
+  }
+  .hero .stat b{font-size:16px;color:#fff;margin-right:3px;}
+
+  .panel{background:var(--card);border-radius:20px;padding:20px 18px;margin-top:16px;
+    box-shadow:0 6px 22px rgba(20,83,45,.06);border:1px solid rgba(223,233,226,.9);}
+  .panel h3{margin:0 0 14px;font-size:14px;color:var(--muted);font-weight:600;letter-spacing:.5px;}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .set-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .set-select{border:1.5px solid var(--line);border-radius:14px;background:#fff;color:#20392B;
+    font:inherit;font-size:14px;font-weight:600;padding:10px 14px;cursor:pointer;min-width:180px;max-width:100%;}
+  .set-note{font-size:12px;color:var(--muted);line-height:1.6;}
+  .chip{
+    border:1.5px solid var(--line);background:#fff;color:#41564A;
+    border-radius:999px;padding:9px 15px;font-size:13.5px;cursor:pointer;
+    transition:.18s;font-family:inherit;
+  }
+  .chip:hover{border-color:#B9D6C4;}
+  .chip.on{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 6px 14px rgba(20,83,45,.22);}
+
+  .start{
+    width:100%;margin-top:18px;border:0;border-radius:16px;padding:17px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:16.5px;
+    font-weight:700;letter-spacing:1px;cursor:pointer;font-family:inherit;
+    box-shadow:0 12px 26px rgba(20,83,45,.28);transition:.2s;
+  }
+  .start:active{transform:translateY(1px);box-shadow:0 6px 16px rgba(20,83,45,.26);}
+
+  .quick{display:flex;gap:10px;margin-top:10px;}
+  .quick button{
+    flex:1;border:1.5px solid var(--line);border-radius:15px;padding:13px;
+    background:#fff;color:#3C5848;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;
+    transition:.18s;
+  }
+  .quick button:hover{border-color:#B9D6C4;background:#FAFDFB;}
+
+  .tip{margin-top:12px;font-size:12px;color:var(--muted);line-height:1.7;}
+  .tip-touch{display:inline;}
+  .tip-kbd{display:none;}
+  @media (hover:hover) and (pointer:fine){
+    .tip-touch{display:none;}
+    .tip-kbd{display:inline;}
+  }
+
+  /* ---------- 答题页 ---------- */
+  .bar{
+    position:sticky;top:0;z-index:20;background:rgba(240,245,241,.88);
+    backdrop-filter:saturate(180%) blur(12px);padding:12px 0 10px;
+  }
+  .bar-in{max-width:760px;margin:0 auto;padding:0 16px;}
+  .bar-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#41564A;margin-bottom:9px;}
+  .bar-top b{font-size:15px;color:var(--main);}
+  .track{height:7px;background:#D9E7DD;border-radius:99px;overflow:hidden;}
+  .fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#3F8F5E,#14532D);transition:width .35s ease;}
+
+  .qcard{background:var(--card);border-radius:22px;padding:22px 18px;margin-top:6px;
+    box-shadow:0 8px 28px rgba(20,83,45,.07);border:1px solid rgba(223,233,226,.9);}
+  .qmeta{display:flex;gap:8px;align-items:center;margin-bottom:14px;flex-wrap:wrap;}
+  .tag{font-size:11.5px;padding:4px 10px;border-radius:8px;background:#EAF4EE;color:#2C7A4B;font-weight:600;}
+  .tag.t-single{background:#E8F1FB;color:#2F5E9E;}
+  .tag.t-multi{background:#FFF4E0;color:#A86B00;}
+  .tag.t-judge{background:#E8F5EA;color:#2C7A4B;}
+  .tag.t-short{background:#F0EAFB;color:#6A4BA8;}
+  .qtext{font-size:17px;line-height:1.75;font-weight:600;color:#16261C;letter-spacing:.2px;}
+
+  .opts{margin-top:18px;display:flex;flex-direction:column;gap:11px;}
+  .opt{
+    display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;
+    background:#fff;border:1.6px solid var(--line);border-radius:15px;
+    padding:14px 15px;font-size:15px;line-height:1.6;color:#26382D;
+    cursor:pointer;transition:.16s;font-family:inherit;
+  }
+  .opt:hover{border-color:#B9D6C4;background:#FAFDFB;}
+  .opt .badge{
+    flex:0 0 26px;height:26px;border-radius:8px;background:#EAF4EE;color:#2C7A4B;
+    font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;
+    transition:.16s;
+  }
+  .opt .txt{flex:1;}
+  .opt.sel{border-color:#7FBF97;background:#F1F9F3;}
+  .opt.sel .badge{background:var(--main-2);color:#fff;}
+  .opt.correct{border-color:var(--green-line);background:var(--green-bg);}
+  .opt.correct .badge{background:var(--green);color:#fff;}
+  .opt.wrong{border-color:var(--red-line);background:var(--red-bg);}
+  .opt.wrong .badge{background:var(--red);color:#fff;}
+  .opt.dim{opacity:.55;}
+  .opt.locked{cursor:default;}
+  .opt.locked:hover{border-color:var(--line);background:#fff;}
+  .opt.correct.locked:hover{border-color:var(--green-line);background:var(--green-bg);}
+  .opt.wrong.locked:hover{border-color:var(--red-line);background:var(--red-bg);}
+  .opt.sel.locked:hover{border-color:#7FBF97;background:#F1F9F3;}
+
+  .mark{font-size:12.5px;font-weight:700;margin-left:6px;white-space:nowrap;}
+  .mark.ok{color:var(--green);}
+  .mark.no{color:var(--red);}
+
+  .fb{margin-top:16px;border-radius:15px;padding:14px 15px;font-size:14px;line-height:1.75;display:none;}
+  .fb.show{display:block;animation:pop .28s ease;}
+  @keyframes pop{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+  .fb.good{background:var(--green-bg);border:1px solid var(--green-line);color:#14512C;}
+  .fb.bad{background:var(--red-bg);border:1px solid var(--red-line);color:#7A241B;}
+  .fb .fb-h{font-weight:800;margin-bottom:6px;font-size:14.5px;}
+  .fb .fb-e{color:#4A5468;font-weight:400;margin-top:8px;}
+
+  .submit{
+    width:100%;margin-top:14px;border:0;border-radius:15px;padding:15px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:15.5px;font-weight:700;
+    cursor:pointer;font-family:inherit;box-shadow:0 10px 22px rgba(20,83,45,.24);
+  }
+  .submit:disabled{background:#C9D9CE;box-shadow:none;cursor:not-allowed;}
+
+  .refbox{margin-top:16px;border-radius:15px;padding:14px 15px;font-size:14px;line-height:1.85;
+    background:#F4F8F5;border:1px solid var(--line);color:#33453A;}
+  .refbox .ref-h{font-weight:800;color:var(--main);margin-bottom:6px;}
+
+  .self-row{display:flex;gap:10px;margin-top:12px;}
+  .self{flex:1;border-radius:14px;padding:13px;font-size:14.5px;font-weight:700;cursor:pointer;font-family:inherit;border:1.5px solid;}
+  .self.ok{background:var(--green-bg);border-color:var(--green-line);color:#14512C;}
+  .self.no{background:var(--red-bg);border-color:var(--red-line);color:#7A241B;}
+
+  .next{
+    width:100%;margin-top:16px;border:0;border-radius:15px;padding:16px;
+    background:linear-gradient(135deg,#2E7D4F,#14532D);color:#fff;font-size:16px;font-weight:700;
+    cursor:pointer;font-family:inherit;box-shadow:0 10px 22px rgba(20,83,45,.24);
+  }
+  .next:disabled{background:#C9D9CE;box-shadow:none;cursor:not-allowed;}
+  .ghost{
+    width:100%;margin-top:10px;border:1.5px solid var(--line);border-radius:15px;padding:14px;
+    background:#fff;color:#41564A;font-size:14.5px;font-weight:600;cursor:pointer;font-family:inherit;
+  }
+
+  /* ---------- 结果页 ---------- */
+  .score-card{
+    background:linear-gradient(135deg,#14532D,#3A8A5C);color:#fff;border-radius:22px;
+    padding:28px 20px;text-align:center;box-shadow:0 16px 36px rgba(20,83,45,.26);
+  }
+  .ring{width:132px;height:132px;margin:6px auto 14px;border-radius:50%;
+    background:conic-gradient(#7FE3A7 var(--p),rgba(255,255,255,.16) 0);
+    display:flex;align-items:center;justify-content:center;position:relative;}
+  .ring::before{content:"";position:absolute;inset:11px;border-radius:50%;background:#1B4A2E;}
+  .ring span{position:relative;font-size:34px;font-weight:800;letter-spacing:-1px;}
+  .ring span i{font-size:15px;font-style:normal;font-weight:600;opacity:.75;}
+  .score-card h2{margin:0 0 4px;font-size:18px;}
+  .score-card p{margin:0;font-size:13px;color:rgba(255,255,255,.82);}
+
+  .review{background:#fff;border-radius:20px;padding:18px;margin-top:16px;box-shadow:0 6px 22px rgba(20,83,45,.06);}
+  .review h3{margin:0 0 12px;font-size:15px;color:var(--main);}
+  .wrong-item{border-left:3px solid var(--red-line);padding:2px 0 2px 12px;margin-bottom:16px;}
+  .wrong-item .wq{font-size:14.5px;line-height:1.65;font-weight:600;margin-bottom:7px;}
+  .wrong-item .wa{font-size:13px;line-height:1.8;color:#5A6B60;}
+  .wrong-item .wa b.no{color:var(--red);}
+  .wrong-item .wa b.ok{color:var(--green);}
+  .ok-all{text-align:center;color:var(--muted);font-size:14px;padding:18px 0;}
+
+  /* ---------- 知识清单 ---------- */
+  .kn-head{display:flex;flex-direction:column;align-items:flex-start;}
+  .back{border:0;background:transparent;color:#3C5848;font-size:14px;font-weight:600;
+    padding:4px 0;cursor:pointer;font-family:inherit;}
+  .back:hover{color:var(--main);}
+  .kn-head h1{font-size:22px;margin:10px 0 4px;color:var(--main);letter-spacing:.5px;}
+  .kn-head p{margin:0;color:var(--muted);font-size:13px;}
+  .kn-head p b{color:var(--main);}
+  .kn-search{margin-top:14px;padding:8px 0;position:sticky;top:0;z-index:10;
+    background:rgba(240,245,241,.92);backdrop-filter:blur(8px);}
+  .kn-search input{
+    width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;
+    font-size:14.5px;font-family:inherit;outline:none;background:#fff;color:var(--ink);
+  }
+  .kn-search input:focus{border-color:#9CC9AD;}
+  .kn-sec{background:#fff;border-radius:18px;padding:16px 18px;margin-top:14px;
+    box-shadow:0 6px 22px rgba(20,83,45,.05);border:1px solid rgba(223,233,226,.9);}
+  .kn-sec h2{font-size:15.5px;margin:0 0 10px;color:var(--main);}
+  .kn-sec h2 span{font-size:12px;color:var(--muted);font-weight:500;margin-left:6px;}
+  .kn-list{margin:0;padding:0;list-style:none;}
+  .kn-list li{position:relative;padding:8px 0 8px 16px;font-size:14px;line-height:1.75;
+    color:#2C3C32;border-bottom:1px dashed #E6EEE7;}
+  .kn-list li:last-child{border-bottom:0;}
+  .kn-list li::before{content:"";position:absolute;left:0;top:16px;width:6px;height:6px;
+    border-radius:50%;background:#7FBF97;}
+  .kn-empty{text-align:center;color:var(--muted);font-size:14px;padding:34px 0;}
+  mark{background:#FFF1B8;color:inherit;border-radius:3px;padding:0 1px;}
+
+  /* ---------- 题库速览 ---------- */
+  .bk-list{display:flex;flex-direction:column;}
+  .bk-item{border-bottom:1px dashed #E6EEE7;padding:2px 0;}
+  .bk-item:last-child{border-bottom:0;}
+  .bk-item summary{
+    cursor:pointer;list-style:none;position:relative;padding:9px 20px 9px 0;
+    font-size:14px;line-height:1.7;color:#2C3C32;
+  }
+  .bk-item summary::-webkit-details-marker{display:none;}
+  .bk-item summary::after{
+    content:"+";position:absolute;right:2px;top:9px;color:#7FBF97;
+    font-weight:700;font-size:16px;line-height:1;
+  }
+  .bk-item[open] summary::after{content:"−";}
+  .bk-stem{font-weight:600;}
+  .bk-ans{display:inline-block;margin-left:6px;color:var(--green);font-weight:700;font-size:12.5px;white-space:nowrap;}
+  .bk-opts{padding:0 0 10px 2px;display:flex;flex-direction:column;gap:6px;}
+  .bk-opt{font-size:13.5px;line-height:1.6;color:#3C4F44;display:flex;gap:8px;align-items:flex-start;}
+  .bk-opt .badge{
+    flex:0 0 22px;height:22px;border-radius:6px;background:#EAF4EE;color:#2C7A4B;
+    font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
+  }
+  .bk-opt.ok{color:#14512C;font-weight:600;}
+  .bk-opt.ok .badge{background:var(--green);color:#fff;}
+  .bk-note{font-size:12px;color:var(--muted);padding:0 0 8px 2px;}
+
+  .hidden{display:none !important;}
+  .fade{animation:fade .3s ease;}
+  @keyframes fade{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+  @media (max-width:420px){
+    .wrap{padding-left:14px;padding-right:14px;}
+    .hero{padding:22px 18px 20px;}
+    .hero h1{font-size:22px;}
+    .panel{padding:18px 15px;}
+    .qcard{padding:18px 15px;}
+    .qtext{font-size:16px;}
+    .opt{font-size:14.5px;}
+    .quick{flex-direction:column;}
+  }
+</style>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+if (navigator.onLine) {
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zyf4rg00rs");
+}
+</script>
+</head>
+<body>
+
+<!-- ===== 视图：首页 ===== -->
+<div id="view-home" class="wrap fade">
+  <div class="hero">
+    <h1>思想道德与法治 · 刷题</h1>
+    <p>答完立刻知道对错，错题自动记录。<br>选好范围，开始吧 👇</p>
+    <div class="stat">
+      <div><b>712</b>题</div>
+      <div><b>3</b>种题型</div>
+      <div><b>7</b>章</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>① 选章节</h3>
+    <div class="set-row">
+      <select id="chapter-select" class="set-select" aria-label="选择章节"></select>
+      <span class="set-note">绪论 + 第一章至第六章，可按章节刷题</span>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>② 选题型</h3>
+    <div class="chips" id="type-chips"></div>
+  </div>
+
+  <div class="panel">
+    <h3>③ 选题量</h3>
+    <div class="chips" id="num-chips"></div>
+  </div>
+
+  <div class="panel">
+    <h3>④ 出题顺序</h3>
+    <div class="chips" id="ord-chips"></div>
+  </div>
+
+  <button class="start" id="btn-start">开始答题</button>
+  <div class="quick">
+    <button id="btn-know">🔎 题库速览</button>
+    <button id="btn-word">📄 Word题库</button>
+    <button id="btn-book" class="hidden">🔖 错题本 · <span id="book-n">0</span></button>
+  </div>
+  <p class="tip">
+    <span class="tip-touch">提示：点选项作答；多选题选好后点“提交答案”。</span>
+    <span class="tip-kbd">提示：答题时可用键盘 1 / 2 / 3 / 4 选项，回车进入下一题；多选题可用 1-6 多选，按回车或点“提交答案”提交。</span>
+  </p>
+</div>
+
+<!-- ===== 视图：答题 ===== -->
+<div id="view-quiz" class="hidden">
+  <div class="bar">
+    <div class="bar-in">
+      <div class="bar-top">
+        <span>第 <b id="cur">1</b> / <span id="total">20</span> 题</span>
+        <span id="score-live">已答对 0</span>
+      </div>
+      <div class="track"><div class="fill" id="fill"></div></div>
+    </div>
+  </div>
+  <div class="wrap" style="padding-top:6px;">
+    <div class="qcard" id="qcard"></div>
+    <button class="ghost" id="btn-quit">结束本组 · 看结果</button>
+  </div>
+</div>
+
+<!-- ===== 视图：结果 ===== -->
+<div id="view-result" class="wrap hidden">
+  <div class="score-card">
+    <div class="ring" id="ring"><span id="ring-p">0<i>%</i></span></div>
+    <h2 id="res-title">本组完成</h2>
+    <p id="res-sub"></p>
+  </div>
+  <div class="review" id="review"></div>
+  <button class="start" id="btn-again">再来一组</button>
+  <button class="ghost" id="btn-wrong" style="margin-top:10px;">只练错题</button>
+</div>
+
+<!-- ===== 视图：题库速览 ===== -->
+<div id="view-know" class="wrap hidden">
+  <div class="kn-head">
+    <button class="back" id="btn-back-home">← 返回刷题</button>
+    <h1>题库速览</h1>
+    <p>712 题 · 含答案 · 点题目展开选项</p>
+  </div>
+  <div class="kn-search">
+    <input id="kn-search" type="search" placeholder="搜索题目，例如：理想信念、道德、法律">
+  </div>
+  <div id="kn-body"></div>
+  <p class="tip">注：判断题按“对 / 错”显示，答案以原题库为准；题干中已去掉答案字母，答题时请自行作答。</p>
+  <button class="ghost" id="btn-back-home2">返回刷题</button>
+</div>
+
+<script>
+/* ================== 数据 ================== */
+const DATA = [{"t":"single","no":1,"q":"党的十八大以来，在奋进新时代的伟大实践中，以习近平同志为核心的党中央团结带领全国各族人民，完成了（ ）的历史任务，实现了第一个百年奋斗目标，成功推进和拓展了中国式现代化。","o":["全面建成小康社会","全面建成现代化国家","彻底实现共同富裕","实现共产主义"],"a":[0],"origin":"绪论"},{"t":"single","no":2,"q":"新时代十年来，我们经历的对党和人民事业具有重大现实意义和深远历史意义的三件大事不包括（ ）。","o":["迎来中国共产党成立一百周年","中国特色社会主义进入新时代","完成脱贫攻坚、全面建成小康社会的历史任务，实现第一个百年奋斗目标","建成了富强民主文明和谐美丽的社会主义现代化国家"],"a":[3],"origin":"绪论"},{"t":"single","no":3,"q":"大学生在面对外部诱惑时要（ ）。","o":["保持定力、严守规矩","人云亦云、盲目跟风","投机取巧、自作聪明","趋之若鹜、曲意迎合"],"a":[0],"origin":"绪论"},{"t":"single","no":4,"q":"大学生应把（ ）作为首要任务。","o":["赚钱","成婚","学习","消费"],"a":[2],"origin":"绪论"},{"t":"single","no":5,"q":"中国特色社会主义进入新时代，意味着（ ）在21世纪的中国焕发出强大生机活力，在世界上高高举起了中国特色社会主义伟大旗帜。","o":["空想主义","科学社会主义","自由主义","实用主义"],"a":[1],"origin":"绪论"},{"t":"single","no":6,"q":"（ ）是指人们学习法律知识、理解法律本质、运用法治思维、依法维护权利与依法履行义务的品质和能力。","o":["思想道德素质","法治素养","道德修养","人文素养"],"a":[1],"origin":"绪论"},{"t":"single","no":7,"q":"（ ）就是人们关于人生目的、人生态度、人生价值等问题的总观点和总看法。","o":["人生观","世界观","价值观","历史观"],"a":[0],"origin":"第一章"},{"t":"single","no":8,"q":"人的本质属性是（ ）。","o":["自然属性","社会属性","精神属性","文化属性"],"a":[1],"origin":"第一章"},{"t":"single","no":9,"q":"关于个人与社会的关系，以下表述不正确的是（ ）。","o":["个人与社会对立统一，相互依存、相互制约、相互促进","个人与社会的关系中最根本的是个人利益与社会利益的关系","个人与社会相互独立，个人脱离社会也能生活下去","人的社会性决定了人只有在推动社会进步的过程中，才能实现自我的发展"],"a":[2],"origin":"第一章"},{"t":"single","no":10,"q":"（ ）决定人生道路的方向，也决定人们行为选择的价值取向和用什么方式对待实际生活。","o":["人生观","人生问题","人生经验","人生教训"],"a":[0],"origin":"第一章"},{"t":"single","no":11,"q":"（ ）是人们在社会实践中关于自身行为的根本指向和人生追求。","o":["人生经验","人生目的","人生道路","人生教训"],"a":[1],"origin":"第一章"},{"t":"single","no":12,"q":"人生目的是对（ ）这一人生根本问题的认识和回答。","o":["人为什么活着","人应当如何活着","什么样的人生才有价值","人应该怎样对待生活"],"a":[0],"origin":"第一章"},{"t":"single","no":13,"q":"（ ）是人生观的核心，在人生实践中具有重要作用。","o":["人生价值","人生态度","人生目的","人生道路"],"a":[2],"origin":"第一章"},{"t":"single","no":14,"q":"（ ）是指人们通过生活实践形成的对人生问题的一种相对稳定的心理倾向和精神状态。","o":["人生态度","人生目的","人生价值","人生理想"],"a":[0],"origin":"第一章"},{"t":"single","no":15,"q":"以下表述中，属于乐观向上的人生态度的是（ ）。","o":["看破红尘","当一天和尚撞一天钟","及时行乐","珍惜韶华、只争朝夕"],"a":[3],"origin":"第一章"},{"t":"single","no":16,"q":"一个人有什么样的人生观就会有什么样的人生态度，人生态度主要回答的问题是（ ）。","o":["人为什么活着","世界的本原是什么","什么样的人生才有意义","人应当如何活着"],"a":[3],"origin":"第一章"},{"t":"single","no":17,"q":"（ ）是指人的生命及其实践活动对于社会和个人所具有的作用和意义。","o":["人生目的","人生态度","人生价值","人生理想"],"a":[2],"origin":"第一章"},{"t":"single","no":18,"q":"人生价值内在地包含了人生的自我价值和社会价值两个方面，人生的自我价值是（ ）。","o":["社会对个人的尊重和满足","个体的人生活动对自己的生存和发展所具有的价值","国家对个人的积极评价","个人通过劳动、创造为社会和人民所做的贡献"],"a":[1],"origin":"第一章"},{"t":"single","no":19,"q":"（ ）是人们对生活在其中的世界以及人与世界的关系的总体看法和根本观点。","o":["世界观","价值观","义利观","历史观"],"a":[0],"origin":"第一章"},{"t":"single","no":20,"q":"关于人生观和世界观的关系，下列表述中不正确的是（ ）。","o":["世界观决定人生观，有什么样的世界观，就有什么样的人生观","树立正确的人生观离不开马克思主义科学世界观的指导","世界观是人生观的重要组成部分","人生观对世界观的巩固、发展和变化起着重要作用"],"a":[2],"origin":"第一章"},{"t":"single","no":21,"q":"人的家庭关系、地缘关系、经济关系、政治关系、法律关系等社会关系的总和决定了（ ）。","o":["人生愿望","人生态度","人生价值","人的本质"],"a":[3],"origin":"第一章"},{"t":"single","no":22,"q":"人的（ ）决定了人只有在推动社会进步的过程中，才能实现自我的发展。","o":["个人属性","社会性","人生态度","价值观"],"a":[1],"origin":"第一章"},{"t":"single","no":23,"q":"人生观的主要内容不包括（ ）。","o":["人生目的","人生态度","人生价值","人生幻想"],"a":[3],"origin":"第一章"},{"t":"single","no":24,"q":"树立正确的人生观，思考人生为了什么、该如何对待人生、怎样的人生才有意义等问题，离不开（ ）科学世界观的指导。","o":["实用主义","马克思主义","功利主义","资本主义"],"a":[1],"origin":"第一章"},{"t":"single","no":25,"q":"（ ）规定了人生活动的方向，对人们所从事的具体活动起着定向的作用。","o":["人生态度","人生价值","人生目的","人生理想"],"a":[2],"origin":"第一章"},{"t":"single","no":26,"q":"关于人的本质，下列说法中正确的是（ ）。","o":["人的本质就是人的自然属性","人的本质是自由","人的本质是自私","人的本质是一切社会关系的总和"],"a":[3],"origin":"第一章"},{"t":"single","no":27,"q":"“人的本质不是单个人所固有的抽象物，在其现实性上，它是一切社会关系的总和。”这一论断表明（ ）。","o":["自然属性是人的本质属性","社会属性是人的本质属性","自然属性和社会属性都不是人的本质属性","自然属性和社会属性都是人的本质属性"],"a":[1],"origin":"第一章"},{"t":"single","no":28,"q":"社会成员素质的不断提高是社会发展的重要基础，推动和实现（ ）是社会发展的根本目标。","o":["经济发展","人的全面发展","社会和谐","全面小康"],"a":[1],"origin":"第一章"},{"t":"single","no":29,"q":"对人的认识，核心在于认识（ ）。","o":["人的属性","人生目的","人的本质","人生态度"],"a":[2],"origin":"第一章"},{"t":"single","no":30,"q":"（ ）的思想以其科学而高尚的品质，代表了人类社会迄今最先进的人生追求。","o":["为小群体服务","服务人民、奉献社会","为少数统治者服务","为个人和家庭服务"],"a":[1],"origin":"第一章"},{"t":"single","no":31,"q":"对理想和现实的关系，理解正确的是（ ）。","o":["理想就是现实","有了坚定的信念，理想就一定能变成现实","理想源于现实，而且超越现实","现实都是过去的理想"],"a":[2],"origin":"第二章"},{"t":"single","no":32,"q":"理想的（ ），不仅体现为它受时代条件的制约，而且体现为它随着时代的发展而发展。","o":["超越性","实践性","时代性","多样性"],"a":[2],"origin":"第二章"},{"t":"single","no":33,"q":"科学的理想是人的主观能动性与（ ）的一致性的反映。","o":["职业规划","人生目标","道德品质","社会发展客观趋势"],"a":[3],"origin":"第二章"},{"t":"single","no":34,"q":"信念是人类特有的精神现象，以下关于信念的理解正确的是（ ）。","o":["信念完全是情感的产物","信念是认知、情感、意志的有机统一体","信念缺少多样性","信念只凭认知就可以形成"],"a":[1],"origin":"第二章"},{"t":"single","no":35,"q":"信念一旦形成，就不会轻易改变。这说明信念具有（ ）。","o":["支撑性","多样性","执着性","超越性"],"a":[2],"origin":"第二章"},{"t":"single","no":36,"q":"“面向未来，走好新时代的长征路，我们更需要坚定理想信念、矢志拼搏奋斗。”以下关于信念的表述中，不正确的是（ ）。","o":["信念一旦形成，就不会轻易改变","信念是一个人经受实践考验而始终坚守理想的精神力量","不同的人由于社会环境、思想观念、利益需要、人生经历和性格特征等方面的差异，会形成不同的信念","离开理想这个人们确信和追求的目标，信念可以单独存在"],"a":[3],"origin":"第二章"},{"t":"single","no":37,"q":"信仰是最高层次的信念，具有最大的统摄力，以下关于信仰的表述中，不正确的是（ ）。","o":["信仰有盲目和科学之分","对虚幻的世界、不切实际的观念、荒谬的理论等对象的迷信和狂热崇拜是盲目的信仰","科学的信仰来自人们对自然界和人类社会发展规律的正确认识","信仰脱离现实，凭空产生"],"a":[3],"origin":"第二章"},{"t":"single","no":38,"q":"理想信念能够在人们遭遇挫折、经受考验的时候，做到知难而进、迎难而上，顽强奋斗直至战胜艰难险阻。这说明理想信念能够（ ）。","o":["提高知识水平","提供精神支柱","提供经济支持","提供物质条件"],"a":[1],"origin":"第二章"},{"t":"single","no":39,"q":"大学生只有（ ），才能激发起为民族复兴和人民幸福而发愤学习的强烈责任感与使命感，掌握建设祖国、服务人民的本领。","o":["拥有大量的金钱财富","树立崇高的理想信念","依靠亲戚朋友","一心只读圣贤书"],"a":[1],"origin":"第二章"},{"t":"single","no":40,"q":"大学生要把个人的奋斗志向同（ ）紧紧联系在一起，才能使理想信念之花结出丰硕的成长成才之果。","o":["经济回报","社会声望","家族荣誉","国家和民族的前途命运"],"a":[3],"origin":"第二章"},{"t":"single","no":41,"q":"理想信念是人类特有的（ ）。","o":["物质现象","精神现象","自然现象","经济现象"],"a":[1],"origin":"第二章"},{"t":"single","no":42,"q":"纵观人类社会发展史，共同的（ ）凝聚着一个国家、一个民族的集体意志，为社会理想的实现提供强大的精神力量。","o":["利益","信念","行为","经历"],"a":[1],"origin":"第二章"},{"t":"single","no":43,"q":"坚定的理想信念，必须建立在对（ ）的坚定信仰上，建立在对历史规律的深刻把握上。","o":["个人主义","马克思主义","功利主义","实用主义"],"a":[1],"origin":"第二章"},{"t":"single","no":44,"q":"马克思主义深刻揭示了自然界、人类社会、人类思维发展的普遍规律，为人类社会发展进步指明了方向，这鲜明体现了马克思主义的（ ）。","o":["科学性","坚定性","实践性","时代性"],"a":[0],"origin":"第二章"},{"t":"single","no":45,"q":"在伦敦海格特公墓的马克思墓碑上，镌刻着马克思的一句名言：“哲学家们只是用不同的方式解释世界，而问题在于改变世界。”这鲜明地表明了马克思（ ）。","o":["马克思主义只关注现实","马克思主义只重视理论","马克思主义是一个封闭的理论体系","马克思主义重视实践、以改造世界为己任的基本特征"],"a":[3],"origin":"第二章"},{"t":"single","no":46,"q":"中国共产党从成立之日起，就确立了（ ）的远大理想，始终团结带领中国人民朝着这个伟大理想前行。","o":["社会主义","中国特色社会主义","共产主义","马克思主义"],"a":[2],"origin":"第二章"},{"t":"single","no":47,"q":"在当代中国，坚持（ ），就是真正坚持科学社会主义。","o":["实用主义","中国特色社会主义","资本主义","个人主义"],"a":[1],"origin":"第二章"},{"t":"single","no":48,"q":"马克思主义坚持远大理想和现实目标相结合、历史必然性和发展阶段性相统一，坚信人类社会必然走向（ ）。","o":["封建主义","资本主义","共产主义","奴隶主义"],"a":[2],"origin":"第二章"},{"t":"single","no":49,"q":"（ ）作为我们立党立国的根本指导思想，是近代以来中国历史发展的必然结果，是中国人民长期探索的历史选择。","o":["空想社会主义","资本主义","马克思主义","封建主义"],"a":[2],"origin":"第二章"},{"t":"single","no":50,"q":"（ ）是我们认识世界、改造世界的强大思想武器。","o":["功利主义","马克思主义","实用主义","新自由主义"],"a":[1],"origin":"第二章"},{"t":"single","no":51,"q":"在马克思之前，社会上占统治地位的理论都是为（ ）服务的。","o":["无产阶级","统治阶级","工人阶级","被统治阶级"],"a":[1],"origin":"第二章"},{"t":"single","no":52,"q":"马克思主义不仅致力于科学解释世界，而且致力于积极改变世界，这深刻说明马克思主义是（ ），指引着人民改造世界的行动。","o":["保守的理论","实践的理论","空想的理论","封闭的理论"],"a":[1],"origin":"第二章"},{"t":"single","no":53,"q":"马克思主义是不断发展的（ ）理论，始终站在时代前沿。","o":["永恒的","开放的","抽象的","历史的"],"a":[1],"origin":"第二章"},{"t":"single","no":54,"q":"经过（ ），中华民族获得了独立，中国人民得到了解放，实现了站起来的愿望。","o":["新民主主义革命","改革开放","共产主义革命","社会主义革命"],"a":[0],"origin":"第二章"},{"t":"single","no":55,"q":"（ ）是联系理想与现实的桥梁。","o":["实践","理论","财富","道德"],"a":[0],"origin":"第二章"},{"t":"single","no":56,"q":"理想信念是一个思想认识问题，更是一个（ ）。","o":["实践问题","理论问题","思想问题","观念问题"],"a":[0],"origin":"第二章"},{"t":"single","no":57,"q":"个人理想与社会理想的关系实质上是（ ）关系在理想层面的反映。","o":["公民与国家","个人与家庭","个人与社会","个人与集体"],"a":[2],"origin":"第二章"},{"t":"single","no":58,"q":"在整个理想体系中，（ ）是最根本、最重要的。","o":["社会理想","个人理想","职业理想","家庭理想"],"a":[0],"origin":"第二章"},{"t":"single","no":59,"q":"（ ）是指处于一定历史条件和社会关系中的个体对于自己未来的物质生活、精神生活所产生的向往和追求。","o":["社会理想","个人理想","国家理想","民族理想"],"a":[1],"origin":"第二章"},{"t":"single","no":60,"q":"（ ）是指社会集体乃至社会全体成员的共同理想，即在全社会占主导地位的共同奋斗目标。","o":["个人理想","社会理想","家庭理想","职业理想"],"a":[1],"origin":"第二章"},{"t":"single","no":61,"q":"以下各项中，关于个人理想和社会理想的关系，理解不正确的是（ ）。","o":["个人理想以社会理想为指引","社会理想是个人理想的汇聚和升华","二者相互联系、相互影响、相互制约","社会理想从属于个人理想"],"a":[3],"origin":"第二章"},{"t":"single","no":62,"q":"中国古人重视并崇尚精神生活，在义利观上的主张不包括（ ）。","o":["见利思义","以义制利","先义后利","见利忘义"],"a":[3],"origin":"第三章"},{"t":"single","no":63,"q":"矢志不渝地追求和坚守（ ），是中国古人崇尚精神的典型体现。","o":["利益","权力","理想","物质"],"a":[2],"origin":"第三章"},{"t":"single","no":64,"q":"（ ）是激励个体的精神内驱力，是凝聚社会整体的精神力量。","o":["权力","家庭","金钱","理想"],"a":[3],"origin":"第三章"},{"t":"single","no":65,"q":"（ ）把“兼相爱，交相利”作为理想，提倡为兴天下之利、除天下之害而摩顶放踵。","o":["儒家","道家","法家","墨家"],"a":[3],"origin":"第三章"},{"t":"single","no":66,"q":"中国传统文化十分强调道德修养和道德教化，提出了“三不朽”，其中不包括（ ）。","o":["立言","立功","立德","立威"],"a":[3],"origin":"第三章"},{"t":"single","no":67,"q":"中华民族崇尚精神的优秀传统，表现为对物质生活与（ ）相互关系的独到理解。","o":["精神生活","政治生活","经济生活","现实生活"],"a":[0],"origin":"第三章"},{"t":"single","no":68,"q":"（ ）是一个民族在长期共同生活和社会实践中形成的，为本民族大多数成员所认同的价值取向、思维方式、道德规范、精神气质的总和，是一个民族赖以生存和发展的精神支柱。","o":["陈规陋习","民族精神","传统风俗","历史遗产"],"a":[1],"origin":"第三章"},{"t":"single","no":69,"q":"（ ）之爱反映了对民族利益共同体的自觉认同，是检验一个人对祖国忠诚程度的试金石。","o":["灿烂文化","骨肉同胞","自然风光","民俗文化"],"a":[1],"origin":"第三章"},{"t":"single","no":70,"q":"当今世界，（ ）仍然是民族存在的最高组织形式，是国际社会活动中的独立主体。","o":["社会","国家","国际合作组织","联合国"],"a":[1],"origin":"第三章"},{"t":"single","no":71,"q":"在中国特色社会主义新时代，爱国主义主要表现不包括（ ）。","o":["在党的领导下全面建成小康社会","开启全面建设社会主义现代化国家新征程","为实现中华民族强起来而奋斗","固守中国民族特色，排斥一切外来文化"],"a":[3],"origin":"第三章"},{"t":"single","no":72,"q":"以下不属于改革创新的责任感的表现是（ ）。","o":["不甘落后","奋勇争先","追求进步","安于现状"],"a":[3],"origin":"第三章"},{"t":"single","no":73,"q":"以下各项中，不属于树立改革创新的自觉意识的是（ ）。","o":["树立突破陈规陋习的自觉意识","树立大胆探索未知领域的信心","绝对地相信权威的观点","树立勇于创新创造的思想观念"],"a":[2],"origin":"第三章"},{"t":"single","no":74,"q":"下列各项中，与改革创新思想观念相悖的是（ ）。","o":["敢于突破陈规","大胆探索未知","勇于创新创造","因循守旧"],"a":[3],"origin":"第三章"},{"t":"single","no":75,"q":"以（ ）为标志，我国开启了改革开放的历史征程。","o":["党的十一届三中全会","党的十二届三中全会","党的十一届五中全会","党的十一届六中全会"],"a":[0],"origin":"第三章"},{"t":"single","no":76,"q":"社会主义核心价值观集中体现（ ）的本质属性，代表全体人民共同的价值追求。","o":["资本主义","社会主义","功利主义","个人主义"],"a":[1],"origin":"第四章"},{"t":"single","no":77,"q":"马克思说：“随着每一次社会秩序的巨大历史变革，人们的观点和观念也会发生变革。”这说明价值观具有（ ）。","o":["阶级性","时代性","永恒性","抽象性"],"a":[1],"origin":"第四章"},{"t":"single","no":78,"q":"以下关于价值观时代性的表述中，不正确的是（ ）。","o":["回应着特殊的时代性问题","表现一定时代人们的需要和利益诉求","反映着特定的时代精神","抽象的、超历史的、一成不变的价值观是存在的"],"a":[3],"origin":"第四章"},{"t":"single","no":79,"q":"价值观的（ ）体现着一个民族区别于其他民族的精神气质。","o":["时代性","现实性","具体性","民族性"],"a":[3],"origin":"第四章"},{"t":"single","no":80,"q":"社会主义核心价值观回答的问题不包括（ ）。","o":["建设什么样的国家","建设什么样的社会","构建什么样的世界","培育什么样的公民"],"a":[2],"origin":"第四章"},{"t":"single","no":81,"q":"富强、民主、文明、和谐从（ ）标注了社会主义核心价值观的时代刻度。","o":["国家层面","社会层面","公民层面","全球层面"],"a":[0],"origin":"第四章"},{"t":"single","no":82,"q":"自由、平等、公正、法治这一价值追求，回答的是我们要（ ）的重大问题。","o":["建设什么样的国家","建设什么样的社会","构建什么样的世界","培育什么样的公民"],"a":[1],"origin":"第四章"},{"t":"single","no":83,"q":"关于社会主义核心价值观所倡导的平等，下列理解中不正确的是（ ）。","o":["兼顾效率与公平","不患寡而患不均","政治上平等参与","经济上共同富裕"],"a":[1],"origin":"第四章"},{"t":"single","no":84,"q":"爱国、敬业、诚信、友善，这一价值追求回答的是我们要（ ）的重大问题。","o":["建设什么样的国家","建设什么样的社会","弘扬什么样的文化","培育什么样的公民"],"a":[3],"origin":"第四章"},{"t":"single","no":85,"q":"社会主义核心价值观，集中体现了（ ）所倡导的价值理念，是中国特色社会主义的根本价值导向。","o":["个人主义","马克思主义","实用主义","功利主义"],"a":[1],"origin":"第四章"},{"t":"single","no":86,"q":"富强、民主、文明、和谐的价值追求，回答了我们要（ ）的重大问题，揭示了当代中国经济社会发展的价值目标。","o":["构建什么样的世界","培育什么样的公民","建设什么样的国家","建设什么样的社会"],"a":[2],"origin":"第四章"},{"t":"single","no":87,"q":"社会主义核心价值观倡导的自由，是（ ）、实质上的、真实的自由。","o":["少数人的","形式上的","虚伪的","绝大多数人的"],"a":[3],"origin":"第四章"},{"t":"single","no":88,"q":"敬业的“业”，涵盖了人们所从事的一切促进人类生存与发展的生产劳动领域，本质上就是由（ ）重要地位决定的。","o":["认识","劳动","学习","意识"],"a":[1],"origin":"第四章"},{"t":"single","no":89,"q":"2018年3月，（ ）通过宪法修正案，把国家倡导社会主义核心价值观正式写入宪法，进一步凸显了社会主义核心价值观的重大意义。","o":["十三届全国人大一次会议","十三届全国人大二次会议","十三届全国人大三次会议","十三届全国人大四次会议"],"a":[0],"origin":"第四章"},{"t":"single","no":90,"q":"社会主义核心价值观的（ ）集中体现在它是社会主义所坚持和追求的价值理念。","o":["空想性","先进性","抽象性","保守性"],"a":[1],"origin":"第四章"},{"t":"single","no":91,"q":"社会主义核心价值观的历史底蕴集中体现在（ ）。","o":["拒绝学习一切西方文化","以儒家思想为指导思想","源远流长的中华优秀传统文化","以道家思想为指导思想"],"a":[2],"origin":"第四章"},{"t":"single","no":92,"q":"（ ）是社会主义核心价值观的根本特性。","o":["时代性","人民性","现实性","具体性"],"a":[1],"origin":"第四章"},{"t":"single","no":93,"q":"中国的民主不是装饰品，不是用来做摆设的，而是用来解决人民需要解决的问题的，这说明社会主义核心价值观以及价值观的一个重要区别在于其（ ）。","o":["永恒性","时代性","抽象性","真实性"],"a":[3],"origin":"第四章"},{"t":"single","no":94,"q":"共同向往的价值观，是由先进科学理论支撑、人民基于历史必然性提出自己的价值目标、价值取向和价值追求。（ ）的价值观，是站在人类历史发展的客观规律基础上，指引人们向着人类解放的方向前进。","o":["资本主义","功利主义","科学社会主义","实用主义"],"a":[2],"origin":"第四章"},{"t":"single","no":95,"q":"加快推进社会主义现代化，实现中华民族伟大复兴，必须坚定不移地坚持和发展（ ）。","o":["功利主义","实用主义","中国特色社会主义","个人主义"],"a":[2],"origin":"第四章"},{"t":"single","no":96,"q":"新时代中国特色社会主义所取得的开创性成就，使（ ）在21世纪的中国焕发出强大的生机和活力，彰显了社会主义制度的独特创造力和强大生命力。","o":["功利主义","科学社会主义","个人主义","实用主义"],"a":[1],"origin":"第四章"},{"t":"single","no":97,"q":"西方国家所谓的“普世价值”并非指人类道德评价、审美评价的普遍性或共性，而是特指（ ）价值观。","o":["共产主义","资本主义","封建主义","社会主义"],"a":[1],"origin":"第四章"},{"t":"single","no":98,"q":"（ ）的价值取向决定着未来整个社会的价值取向。","o":["中年","青年","青年","老年"],"a":[2],"origin":"第四章"},{"t":"single","no":99,"q":"养大德方可成大业，以下不属于“大德”的是（ ）。","o":["报效祖国","服务人民","奉献社会","明哲保身"],"a":[3],"origin":"第四章"},{"t":"single","no":100,"q":"新时代青年有着大好机遇，无论学习还是创业，关键是要迈稳步子、夯实根基、（ ）。","o":["心浮气躁","久久为功","朝三暮四","丧失底线"],"a":[1],"origin":"第四章"},{"t":"single","no":101,"q":"（ ）道德观是科学世界观、人生观、价值观在道德领域的反映与体现。","o":["封建主义","资本主义","个人主义","马克思主义"],"a":[3],"origin":"第五章"},{"t":"single","no":102,"q":"把道德的起源或者归结为与生俱来的善性，或者归结为先天存在的良心、理念或精神，这是（ ）。","o":["“天意神启论”","“先天人性论”","“情感欲望论”","“动物本能论”"],"a":[1],"origin":"第五章"},{"t":"single","no":103,"q":"（ ）认为道德起源于人们的情感欲望，是人们为实现情感欲望而形成的行为要求。","o":["“动物本能论”","“情感欲望论”","“天意神启论”","“先天人性论”"],"a":[1],"origin":"第五章"},{"t":"single","no":104,"q":"道德起源的首要前提是（ ）。","o":["社会关系","社会经济","人类自我意识","劳动"],"a":[3],"origin":"第五章"},{"t":"single","no":105,"q":"（ ）创造了人、社会和社会关系，也创造了道德。","o":["自然","劳动","动物进化","语言"],"a":[1],"origin":"第五章"},{"t":"single","no":106,"q":"马克思主义在人类思想史上第一次科学而全面地论述了道德的起源问题，强调道德属于（ ）。","o":["经济范畴","法律范畴","上层建筑的范畴","艺术范畴"],"a":[2],"origin":"第五章"},{"t":"single","no":107,"q":"（ ）在人类思想史上第一次科学而全面地论述了道德的起源问题，强调道德是一种特殊的社会意识形态。","o":["马克思主义","黑格尔主义","实用主义","社会达尔文主义"],"a":[0],"origin":"第五章"},{"t":"single","no":108,"q":"道德的产生、发展和变化，归根结底源于（ ）。","o":["在法律上的反映","全体人民的意愿","统治阶级的意志","社会经济关系"],"a":[3],"origin":"第五章"},{"t":"single","no":109,"q":"不同阶级之间的道德或多或少有一些共同之处，反映着道德的（ ）。","o":["时代性","阶级性","普遍性","相对独立性"],"a":[2],"origin":"第五章"},{"t":"single","no":110,"q":"道德的主要功能不包括（ ）。","o":["调节功能","认识功能","处罚功能","规范功能"],"a":[2],"origin":"第五章"},{"t":"single","no":111,"q":"道德的（ ）是指道德通过评价等方式指导和纠正人们的行为和实践活动、协调社会关系和人际关系的功能与能力。","o":["调节功能","认识功能","处罚功能","规范功能"],"a":[0],"origin":"第五章"},{"t":"single","no":112,"q":"社会主义道德的原则是（ ）。","o":["个人主义","金钱至上","集体主义","实用主义"],"a":[2],"origin":"第五章"},{"t":"single","no":113,"q":"（ ）强调国家利益、社会整体利益和个人利益的辩证统一。","o":["实用主义","集体主义","功利主义","个人主义"],"a":[1],"origin":"第五章"},{"t":"single","no":114,"q":"集体主义强调，在个人利益与国家利益、社会整体利益发生矛盾冲突的时候，要（ ）。","o":["坚持国家利益、社会整体利益服从个人利益","坚持国家利益、社会整体利益高于个人利益","为国家利益、社会整体利益无条件牺牲个人利益","为个人利益暂时放弃国家利益、社会整体利益"],"a":[1],"origin":"第五章"},{"t":"single","no":115,"q":"集体主义原则强调国家利益、社会整体利益高于个人利益的同时，也强调（ ）。","o":["维护小团体的利益","先私后公","先己后人","重视和保障个人的正当利益"],"a":[3],"origin":"第五章"},{"t":"single","no":116,"q":"原始的劳动分工与协作，使（ ）之间的相互依赖、相互扶持自觉不自觉地成为当时最自然、最朴实的道德生活状态。","o":["人与人","人与社会","人与自然","人与家庭"],"a":[0],"origin":"第五章"},{"t":"single","no":117,"q":"（ ）是人类道德合乎规律发展的必然产物，是人类道德发展史上的一种崭新类型的道德。","o":["功利主义道德","资本主义道德","封建主义道德","社会主义和共产主义道德"],"a":[3],"origin":"第五章"},{"t":"single","no":118,"q":"（ ）是道德的核心问题，决定并体现着道德建设的根本性质和发展方向，规定并制约着道德领域中的所有道德现象。","o":["如何提升自身修养","为什么人服务","怎样引导人们正确实践","对错误行为如何处罚"],"a":[1],"origin":"第五章"},{"t":"single","no":119,"q":"在正确善恶观的指引下，规范社会成员在社会公共领域、职业领域、家庭领域的行为，并规范个人品德的养成，引导并促进人们崇德向善。这是道德的（ ）。","o":["认识功能","调节功能","规范功能","处罚功能"],"a":[2],"origin":"第五章"},{"t":"single","no":120,"q":"传统道德中的义利之辨、理欲之辨，其核心和本质是（ ）。","o":["忠孝之辨","公私之辨","和战之辨","儒法之辨"],"a":[1],"origin":"第五章"},{"t":"single","no":121,"q":"中华传统美德把（ ）的实现看作人生诸需要中最高层次的需要。","o":["世俗功名","荣华富贵","道德理想","子孙满堂"],"a":[2],"origin":"第五章"},{"t":"single","no":122,"q":"（ ）认为道德建设的最终目标就是要恢复中国“固有文化”，形成以中国传统文化为主体的道德体系。","o":["“万能论”","“复古论”","“虚无论”","“无用论”"],"a":[1],"origin":"第五章"},{"t":"single","no":123,"q":"中国革命道德萌芽于（ ）。","o":["土地革命时期","抗日战争时期","解放战争时期","五四运动前后"],"a":[3],"origin":"第五章"},{"t":"single","no":124,"q":"共产党人和革命者从事革命活动的目的就是要为革命利益而奋斗，当个人利益与革命利益发生矛盾时，以下做法不正确的是（ ）。","o":["以革命利益为第一生命","以个人利益服从革命利益","必要时应当牺牲自己的利益","首先保障个人利益"],"a":[3],"origin":"第五章"},{"t":"single","no":125,"q":"弘扬社会主义道德，推进新时代公民道德建设，必须坚持（ ），充分吸收借鉴各种优秀道德成果。","o":["资本主义道德观","马克思主义道德观","东亚传统道德观","西方传统道德观"],"a":[1],"origin":"第五章"},{"t":"single","no":126,"q":"（ ）是人们社会生活的重要领域。","o":["公共生活","情感困境","私人生活","恋爱关系"],"a":[0],"origin":"第五章"},{"t":"single","no":127,"q":"社会公德是指人们在社会交往和公共生活中应该遵守的（ ）。","o":["法律准则","职业要求","家庭美德","行为准则"],"a":[3],"origin":"第五章"},{"t":"single","no":128,"q":"“赠人玫瑰，手留余香”属于社会公德主要内容中（ ）的要求。","o":["遵纪守法","助人为乐","爱护公物","保护环境"],"a":[1],"origin":"第五章"},{"t":"single","no":129,"q":"在社会公德要求中，（ ）是调整和规范人际关系的行为准则。","o":["爱护公物","文明礼貌","保护环境","遵纪守法"],"a":[1],"origin":"第五章"},{"t":"single","no":130,"q":"大学生要文明上网，自觉维护良好网络秩序。以下做法不正确的是（ ）。","o":["进行健康网络交往","自觉避免沉迷网络","加强网络道德自律","享受网络绝对自由"],"a":[3],"origin":"第五章"},{"t":"single","no":131,"q":"职业道德，是指从事一定职业的人在职业生活中应当遵循的具有职业特征的道德要求和（ ）。","o":["发展目标","法律法规","行为准则","文学素养"],"a":[2],"origin":"第五章"},{"t":"single","no":132,"q":"家庭教育涉及很多方面，但最重要的是（ ），是如何做人的教育。","o":["物质教育","品德教育","智力教育","体育教育"],"a":[1],"origin":"第五章"},{"t":"single","no":133,"q":"家庭关系中的男女平等主要是（ ）平等，以及夫妻权利和义务上的平等。","o":["人格地位","消费支出","家务分配","工资收入"],"a":[0],"origin":"第五章"},{"t":"single","no":134,"q":"以下有关爱情的观点，正确的是（ ）。","o":["爱情至上","不在乎天长地久，只在乎曾经拥有","异性之间只有爱情、没有友谊","恋爱成功与失败都是正常现象"],"a":[3],"origin":"第五章"},{"t":"single","no":135,"q":"（ ）是通过社会道德教育和个人自觉的道德修养所形成的稳定的心理状态和行为习惯。","o":["社会公德","个人品德","职业道德","家庭美德"],"a":[1],"origin":"第五章"},{"t":"single","no":136,"q":"志愿服务精神的精髓是指（ ）。","o":["奉献","友爱","互助","进步"],"a":[0],"origin":"第五章"},{"t":"single","no":137,"q":"（ ）要求从业人员在工作岗位上兢兢业业地为社会和他人作贡献，是社会主义职业道德中最高层次的要求，体现了社会主义职业道德的最高目标指向。","o":["爱岗敬业","办事公道","热情服务","奉献社会"],"a":[3],"origin":"第五章"},{"t":"single","no":138,"q":"法律由国家制定和认可，由（ ）保证实施。","o":["公民自觉","国家强制力","宗族会议","行业约束"],"a":[1],"origin":"第六章"},{"t":"single","no":139,"q":"法律是（ ）意志的体现。","o":["生产者","消费者","统治阶级","被统治阶级"],"a":[2],"origin":"第六章"},{"t":"single","no":140,"q":"法律作为上层建筑的重要组成部分，它的基本内容和性质总是与所在社会的（ ）相适应的。","o":["人口数量","生产关系","自然地理环境","人口结构"],"a":[1],"origin":"第六章"},{"t":"single","no":141,"q":"（ ）是人类历史上以公有制为基础的新型法律。","o":["奴隶制法律","封建制法律","资本主义法律","社会主义法律"],"a":[3],"origin":"第六章"},{"t":"single","no":142,"q":"资本主义法律是（ ）共同意志的体现，是资产阶级统治工人阶级和其他劳动人民的工具。","o":["奴隶主阶级","封建地主阶级","资产阶级","最广大人民群众"],"a":[2],"origin":"第六章"},{"t":"single","no":143,"q":"我国是中国共产党领导下的社会主义国家，人民是国家的主人，制定法律的权力属于（ ）。","o":["法院","党员","检察院","人民"],"a":[3],"origin":"第六章"},{"t":"single","no":144,"q":"法律制定是指有（ ）的国家机关，依照法定职权和程序制定规范性法律文件的活动。","o":["立法权","司法权","行政权","监察权"],"a":[0],"origin":"第六章"},{"t":"single","no":145,"q":"根据宪法规定，（ ）负责修改宪法、制定基本法律。","o":["全国人民代表大会","全国人民代表大会常务委员会","国务院","国家监察委员会"],"a":[0],"origin":"第六章"},{"t":"single","no":146,"q":"走中国特色社会主义法治道路，是由（ ）所决定的。","o":["我国的经济状况","我国的人口情况","我国社会主义国家性质","我国人均教育水平"],"a":[2],"origin":"第六章"},{"t":"single","no":147,"q":"推进全面依法治国，根本目的是（ ）。","o":["让中华文明走向世界","促进经济高质量发展","依法保障人民权益","让生态更加美丽"],"a":[2],"origin":"第六章"},{"t":"single","no":148,"q":"1954年宪法是中华人民共和国第（ ）部宪法。","o":["一","二","三","四"],"a":[0],"origin":"第六章"},{"t":"single","no":149,"q":"（ ）在中国特色社会主义法律体系中居于核心地位。","o":["宪法","民法","商法","刑法"],"a":[0],"origin":"第六章"},{"t":"single","no":150,"q":"（ ）根据宪法规定行使宪法解释权，依照宪法精神对宪法规定的内容、含义和界限作出解释。","o":["全国人大","全国人大常委会","中央办公厅","中央书记处"],"a":[1],"origin":"第六章"},{"t":"single","no":151,"q":"（ ）是人民当家作主的根本保证，是中国特色社会主义最本质的特征，是中国特色社会主义制度最大优势。","o":["依法治国","党的领导","公平正义","依宪治国"],"a":[1],"origin":"第六章"},{"t":"single","no":152,"q":"（ ）具有最高的法律效力，是其他一切法律的依据。","o":["宪法","道德规范","行业规范","宗教规范"],"a":[0],"origin":"第六章"},{"t":"single","no":153,"q":"政府对需要救济的社会成员提供的救济服务一律平等，不得区别对待，指的是救济公平中的（ ）。","o":["司法救济公平","行政救济公平","社会救济公平","财产救济公平"],"a":[1],"origin":"第六章"},{"t":"single","no":154,"q":"（ ）指的是社会对需要救济的社会成员提供的社会救济服务要一律平等，不得厚此薄彼。","o":["司法救济公平","行政救济公平","社会救济公平","财产救济公平"],"a":[2],"origin":"第六章"},{"t":"single","no":155,"q":"做一件事情，往往需要按照一定的程序，只有按照程序做，才能防止主观任性、无序混乱，这体现出的法治思维是（ ）。","o":["程序正当","法律至上","权力制约","权利保障"],"a":[0],"origin":"第六章"},{"t":"single","no":156,"q":"（ ），这是法律权利区别于其他权利的根本所在。","o":["由国家强制力保障其实现","由社会舆论保障其实现","由道德强制力保障其实现","由宗教强制力保障其实现"],"a":[0],"origin":"第六章"},{"t":"single","no":157,"q":"法律义务具有法定的（ ），违反法律义务必须承担法律责任。","o":["局限性","强制性","随意性","参与性"],"a":[1],"origin":"第六章"},{"t":"single","no":158,"q":"（ ），是公民参与国家政治活动的权利和自由的统称。","o":["政治权利","财产权利","社会经济权利","宗教信仰自由"],"a":[0],"origin":"第六章"},{"t":"single","no":159,"q":"（ ）是指公民的人身不受非法侵犯的权利。它是公民参加国家政治、经济与社会生活的基础，是公民权利的重要内容。","o":["政治权利","人身权利","财产权利","社会经济权利"],"a":[1],"origin":"第六章"},{"t":"single","no":160,"q":"（ ）是人最根本、最原始的权利，具有神圣性与不可转让性，不可非法剥夺，享有该权利是人享有其他各项权利的前提。","o":["劳动权","生命权","休息权","财产权"],"a":[1],"origin":"第六章"},{"t":"single","no":161,"q":"权利所需要的法定条件下可从国家和社会获得物质帮助的权利称为（ ），如国家发展为公民享受这些权利所需要的社会保险、社会救济和医疗卫生事业。","o":["劳动权","休息权","社会保障权","物质帮助权"],"a":[3],"origin":"第六章"},{"t":"single","no":162,"q":"根据《中华人民共和国兵役法》，普通高等学校毕业生的征集年龄可以放宽到（ ）周岁。","o":["18","20","22","24"],"a":[3],"origin":"第六章"},{"t":"multi","no":1,"q":"新时代意味着中国特色社会主义（ ）不断发展，拓展了发展中国家走向现代化的途径，给世界上那些既希望加快发展又希望保持自身独立性的国家和民族提供了全新选择，为解决人类问题贡献了中国智慧和中国方案。","o":["道路","理论","制度","文化"],"a":[0,1,2,3],"origin":"绪论"},{"t":"multi","no":2,"q":"新时代为大学生成长成才、勤学报国提供了广阔的空间和无限的机遇，包括（ ）等，都是当代大学生贡献聪明才智、书写青春篇章的热土。","o":["经济建设主战场","文化发展大舞台","社会建设新领域","科技创新最前沿"],"a":[0,1,2,3],"origin":"绪论"},{"t":"multi","no":3,"q":"大学生肩负历史使命，要（ ），努力成为堪当民族复兴重任的时代新人。","o":["立大志","明大德","成大才","担大任"],"a":[0,1,2,3],"origin":"绪论"},{"t":"multi","no":4,"q":"大学生应坚定中国特色社会主义的（ ）。","o":["道路自信","理论自信","制度自信","文化自信"],"a":[0,1,2,3],"origin":"绪论"},{"t":"multi","no":5,"q":"大学生的担当精神体现为（ ）。","o":["奉献祖国","服务人民","尽心尽力","勇于担责"],"a":[0,1,2,3],"origin":"绪论"},{"t":"multi","no":6,"q":"关于思想道德和法律两者的关系，描述正确的是（ ）。","o":["社会主义思想道德建设和法治建设紧密联系，相互补充、相互促进","思想道德建设为法治建设提供思想指引和价值基础","两者在调节领域上相同，在调节方式和调节目标上不同","法治建设为思想道德建设提供制度支撑和法律保障"],"a":[0,1,3],"origin":"绪论"},{"t":"multi","no":7,"q":"大学生要下苦功夫、求真学问、练真本领，通过学习知识，掌握事物发展规律，丰富学识，增长见识，打好扎实基础，为及时更新。以下做法正确的有（ ）。","o":["既打牢扎实基础，又及时更新知识","既刻苦钻研理论，又积极掌握技能","既向书本学，又向实践学、向群众学","既立足优秀传统，又面向时代前沿"],"a":[0,1,2,3],"origin":"绪论"},{"t":"multi","no":8,"q":"大学生要自觉树立（ ），把个人的前途命运与国家、民族的前途命运紧紧地联系在一起，在尽责集体、服务社会、奉献国家中实现人生理想和人生价值。","o":["国家意识","民族意识","责任意识","利己意识"],"a":[0,1,2],"origin":"绪论"},{"t":"multi","no":9,"q":"当代大学生要立志做（ ）的新时代好青年，让青春在全面建设社会主义现代化国家的火热实践中绽放绚丽之花。","o":["有理想","敢担当","能吃苦","肯奋斗"],"a":[0,1,2,3],"origin":"绪论"},{"t":"multi","no":10,"q":"在我们国家，尽管社会主流价值观念积极健康，但现实中还存在（ ）等种种错误观念和看法。","o":["拜金主义","享乐主义","集体主义","极端个人主义"],"a":[0,1,3],"origin":"第一章"},{"t":"multi","no":11,"q":"习近平说：“现在，青春是用来奋斗的；将来，青春是用来回忆的。”对此理解正确的有（ ）。","o":["青春的底色永远离不开“奋斗”两字","要享受眼前的幸福，更要不断奋斗，创造未来的幸福，在奋斗中创造幸福人生","追求幸福的过程就是不满足于现状、不断追求和创造更美好生活的过程","我们现在享受的幸福生活，是一代又一代前辈接力奋斗创造的"],"a":[0,1,2,3],"origin":"第一章"},{"t":"multi","no":12,"q":"当代大学生要正确认识世界和中国的发展大势，尊重并顺应历史的选择和人民的选择，做到（ ）。","o":["增强历史自觉","坚定历史自信","与历史同步伐","与时代共命运"],"a":[0,1,2,3],"origin":"第一章"},{"t":"multi","no":13,"q":"理想是人的精神世界的核心，具有（ ）。","o":["超越性","实践性","时代性","虚幻性"],"a":[0,1,2],"origin":"第二章"},{"t":"multi","no":14,"q":"理想是多方面和多类型的，根据不同的标准，可以分为个人理想和社会理想，近期理想和远期理想，也可以分为（ ）等。","o":["生活理想","职业理想","道德理想","政治理想"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":15,"q":"作为一定的社会实践的产物，理想是处在特定历史条件下的人们对社会实践活动理性认识的结晶。对这一说法，理解正确的是（ ）。","o":["离开了实践，任何理想的产生都是不可思议的","理想的实现离不开实践","只有在改造客观世界和主观世界的实践过程中，才能化理想为现实","理想在实践中产生，在实践中发展，也只有在实践中才能得以实现"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":16,"q":"信念是（ ）的有机统一体，为人们矢志不渝、百折不挠地追求理想目标提供了强大的精神动力。","o":["认知","情感","行为","意志"],"a":[0,1,3],"origin":"第二章"},{"t":"multi","no":17,"q":"信念为人们追求理想目标提供了强大的精神动力，具有（ ）。","o":["支撑性","执着性","超越性","多样性"],"a":[0,1,3],"origin":"第二章"},{"t":"multi","no":18,"q":"当一个人抱有坚定的信念时，他就会全身心投入为实现目标而努力奋斗的事业中，（ ）。","o":["精神上高度集中","态度上充满热情","行为上坚定不移","情绪上萎靡不振"],"a":[0,1,2],"origin":"第二章"},{"t":"multi","no":19,"q":"不同的人因（ ）以及性格特征等方面差异，会形成不同的信念。","o":["社会环境","思想观念","利益需要","人生经历"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":20,"q":"关于理想和信念的关系表述中，正确的是（ ）。","o":["理想和信念总是相互依存","理想是信念所指的对象，信念是理想实现的保障","离开理想，信念无法产生","离开信念，理想寸步难行"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":21,"q":"一个人在社会实践中会形成不同类型和层次的信念，并由此构成其信念体系，关于信念体系，下列说法中正确的有（ ）。","o":["高层次的信念决定低层次的信念","低层次的信念决定高层次的信念","高层次的信念服从低层次的信念","低层次的信念服从高层次的信念"],"a":[0,3],"origin":"第二章"},{"t":"multi","no":22,"q":"追求理想和实现理想的过程是人的精神世界（ ）的过程，也是一个人沿着自我成长和完善的阶梯不断攀登、逐步提升精神境界的过程。","o":["从狭隘走向高远","从空虚走向充实","从犹疑走向执着","从富有走向贫穷"],"a":[0,1,2],"origin":"第二章"},{"t":"multi","no":23,"q":"一个人如果没有崇高坚定的理想信念，就有可能（ ），甚至腐化堕落、走上邪路。","o":["浑浑噩噩","庸庸碌碌","虚度一生","披荆斩棘"],"a":[0,1,2],"origin":"第二章"},{"t":"multi","no":24,"q":"大学生人生目标的确立、（ ）以及如何选择奋斗、如何面对挫折、如何克服困难等问题的解决，都需要一个总的原则和目标，都离不开理想信念的指引和激励。","o":["生活态度的形成","知识才能的丰富","发展方向的设定","工作岗位的选择"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":25,"q":"大学生要树立崇高的理想信念，增强对（ ）的信仰，在错综复杂的社会现象中看清本质、明确方向。","o":["马克思主义","共产主义","资本主义","个人主义"],"a":[0,1],"origin":"第二章"},{"t":"multi","no":26,"q":"马克思主义只有同（ ）相结合，才能焕发出强大的生命力、创造力和感召力。","o":["中国具体实际","中华优秀传统文化","宗教文化","空想主义"],"a":[0,1],"origin":"第二章"},{"t":"multi","no":27,"q":"大学生坚定马克思主义信仰，最重要的是学习和掌握马克思主义的（ ），准确把握时代发展潮流，以科学的理想信念指引人生前进的道路和方向。","o":["立场","观点","全部原文","方法"],"a":[0,1,3],"origin":"第二章"},{"t":"multi","no":28,"q":"共产主义社会是（ ）的社会。","o":["物质财富极大丰富","实现按需分配","人的精神境界极大提高","每个人自由而全面发展"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":29,"q":"改革开放以来我们取得一切成绩和进步的根本原因，归结起来就是（ ）。","o":["开辟了中国特色社会主义道路","形成了中国特色社会主义理论体系","确立了中国特色社会主义制度","发展了中国特色社会主义文化"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":30,"q":"中国特色社会主义制度是当代中国发展进步的根本制度保障，是具有（ ）的先进制度。","o":["鲜明中国特色","明显制度优势","强大自我完善能力","苏联模式特有特点"],"a":[0,1,2],"origin":"第二章"},{"t":"multi","no":31,"q":"要实现（ ），离不开崇高理想信念的有力支撑。","o":["国家的繁荣富强","民族的伟大复兴","人民的美好生活","个人的理想追求"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":32,"q":"新时代的青年大学生肩负建设社会主义现代化强国、实现中华民族伟大复兴的中国梦的时代使命，需要（ ）。","o":["全面、准确、科学地认识马克思主义","把握马克思主义的科学价值和实践意义","增强对马克思主义的信仰","正确运用马克思主义提出问题、分析问题和解决问题"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":33,"q":"马克思主义第一次站在人民的立场探求人类自由解放的道路，以科学的理论为最终建立一个（ ）的理想社会指明了方向。","o":["没有压迫","没有剥削","人人平等","人人自由"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":34,"q":"中国特色社会主义的成功实践，无可辩驳地证明了马克思主义具有鲜活的（ ），证明了马克思主义在中国的实践伟力。","o":["实践性","创造性","历史性","空想性"],"a":[0,1],"origin":"第二章"},{"t":"multi","no":35,"q":"经过社会主义革命和建设特别是改革开放以来的中国特色社会主义建设，中华民族实现了富起来的愿望，不仅人民群众的生活得到了巨大改善，国家的（ ）也进入世界前列，国际地位实现前所未有的提升。","o":["经济实力","科技实力","国防实力","综合国力"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":36,"q":"走好新时代的长征路，大学生要不断增强中国特色社会主义（ ），自觉做共产主义远大理想和中国特色社会主义共同理想的坚定信仰者、忠实实践者，为崇高理想信念而矢志奋斗。","o":["道路自信","理论自信","制度自信","文化自信"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":37,"q":"在追求理想的过程中，人们常常会感受到理想与现实之间的矛盾，正确认识理想与现实的关系要（ ）。","o":["把理想和现实对立起来","辩证看待理想与现实的矛盾","认识到实现理想的长期性、艰巨性和曲折性","认识到艰苦奋斗是实现理想的重要条件"],"a":[1,2,3],"origin":"第二章"},{"t":"multi","no":38,"q":"理想的实现是一个过程，具有（ ）。","o":["长期性","艰巨性","曲折性","偶然性"],"a":[0,1,2],"origin":"第二章"},{"t":"multi","no":39,"q":"个人理想只有同（ ）相结合，个人的向往和追求只有同社会的需要和人民的利益相一致，才可能变为现实。","o":["国家的前途","民族的命运","拜金的理想","利己的追求"],"a":[0,1],"origin":"第二章"},{"t":"multi","no":40,"q":"大学生肩负实现中华民族伟大复兴的中国梦的历史重任，只有把实现理想的道路建立在脚踏实地的奋斗上，才能放飞青春梦想，实现人生理想，这就要求大学生要（ ）。","o":["立鸿鹄志，做奋斗者","心怀“国之大者”，敢于担当","自觉躬身实践，知行合一","立志做大官"],"a":[0,1,2],"origin":"第二章"},{"t":"multi","no":41,"q":"青年志存高远，就能激发奋进潜力，青春岁月就不会像无舵之舟漂泊不定。以下描述中，反映志向高远的有（ ）。","o":["“长风破浪会有时，直挂云帆济沧海”","“先天下之忧而忧，后天下之乐而乐”","“为中华之崛起而读书”","“穷则独善其身，达则兼济天下”"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":42,"q":"凡有成就者，其（ ），都是从艰苦奋斗中得来的。","o":["渊博的知识","卓越的才能","闪光的智慧","不朽的业绩"],"a":[0,1,2,3],"origin":"第二章"},{"t":"multi","no":43,"q":"大学生要牢记“空谈误国、实干兴邦”，（ ），充分展现自己的抱负和激情，在“真刀真枪”的实干中成就一番事业。","o":["志存高远","脚踏实地","埋头苦干","安于现状"],"a":[0,1,2],"origin":"第二章"},{"t":"multi","no":44,"q":"（ ）是当今国际竞争新优势的集中体现。","o":["对物质生活与精神生活相互关系的独到理解","对理想的不懈追求","对品格养成的重视","对物质生活的无限追求"],"a":[0,1,2],"origin":"第三章"},{"t":"multi","no":45,"q":"古圣先贤认为，人之所以异于禽兽，在于人有道德，有精神追求，以下表述中，反映这一观点的有（ ）。","o":["“不义而富且贵，于我如浮云”","“一箪食，一瓢饮，在陋巷，人不堪其忧，回也不改其乐”","“先天下之忧而忧，后天下之乐而乐”","“人生自古谁无死，留取丹心照汗青”"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":46,"q":"在几千年的历史进程中，中国人民用勤劳和智慧书写了辉煌的中华历史，也培育铸就了独特的中国精神，其丰富内涵包括（ ）。","o":["伟大创造精神","伟大奋斗精神","从改革中来","从创新中来"],"a":[0,1,3],"origin":"第三章"},{"t":"multi","no":47,"q":"爱国主义的基本内涵主要表现（ ）。","o":["爱祖国的大好河山","爱自己的骨肉同胞","爱祖国的灿烂文化","爱自己的国家"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":48,"q":"爱国主义是人们对自己家园以及民族和文化的（ ）的统一。","o":["归属感","认同感","尊严感","荣誉感"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":49,"q":"中国古人在理欲观上主张（ ），强调用道德理性和精神品格对欲望进行引导和控制，时刻对私欲、贪欲保持警惕。","o":["禁欲","导欲","节欲","纵欲"],"a":[1,2],"origin":"第三章"},{"t":"multi","no":50,"q":"在几千年历史长河中，中国人民始终革故鼎新、自强不息，开发和建设了祖国辽阔秀丽的大好河山（ ）。","o":["治理了桀骜不驯的千百条大江大河","战胜了数不清的自然灾害","建设了星罗棋布的城镇乡村","发展了门类齐全的产业"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":51,"q":"以下古代神话中，深刻反映了中国人民勇于追求和实现梦想的执着精神的是（ ）。","o":["伏羲画卦","女娲补天","神农尝草","愚公移山"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":52,"q":"党的百年之源，中国共产党的先驱们创建了中国共产党，形成了（ ）的伟大建党精神，这是中国共产党的精神之源。","o":["坚持真理、坚守理想","践行初心、担当使命","不怕牺牲、英勇斗争","对党忠诚、不负人民"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":53,"q":"（ ），是百余年来中国共产党的发展逻辑和胜利密码。","o":["来自人民","依靠人民","为了人民","脱离人民"],"a":[0,1,2],"origin":"第三章"},{"t":"multi","no":54,"q":"脱贫攻坚伟大斗争，锻造形成了“（ ）、攻坚克难、不负人民”的脱贫攻坚精神。","o":["上下同心","尽锐出战","精准务实","开拓创新"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":55,"q":"大力弘扬新时代爱国主义，必须（ ）。","o":["坚持爱国爱党爱社会主义相统一","维护祖国统一和民族团结","尊重和传承中华民族历史文化","坚持立足中国又面向世界"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":56,"q":"要全面准确、坚定不移贯彻（ ）的方针，坚持依法治港治澳，维护宪法和基本法确定的特别行政区宪制秩序。","o":["“一国两制”","“港人治港”","“澳人治澳”","高度自治"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":57,"q":"在与各民族同胞接触交往的日常生活中，要（ ），不说伤害民族感情的话，不做不利于民族团结和社会稳定的事。","o":["维护和发展各民族的平等团结互助和谐关系","尊重兄弟民族的传统文化、风俗习惯和宗教信仰","多说有利于民族团结、有利于社会稳定的话","多做有利于民族团结、有利于社会稳定的事"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":58,"q":"确立总体国家安全观，必须（ ）。","o":["既重视外部安全，又重视内部安全","既重视国土安全，又重视国民安全","既重视传统安全，又重视非传统安全","既重视发展问题，又重视安全问题"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":59,"q":"在国家安全形势越来越复杂的今天，大学生要（ ），维护国家安全。","o":["增强国家安全意识","对境内外敌对势力的渗透、颠覆、破坏活动保持高度警惕","切实履行维护国家安全的义务","国家安全与大学生无关"],"a":[0,1,2],"origin":"第三章"},{"t":"multi","no":60,"q":"坚持总体国家安全观，要以人民安全为宗旨，（ ），走出一条中国特色国家安全道路。","o":["以政治安全为根本","以经济安全为基础","以军事科技文化社会安全为保障","以促进国际安全为依托"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":61,"q":"当代中国，爱国主义的本质就是坚持（ ）高度统一。","o":["爱国","爱党","爱社会主义","爱资本主义"],"a":[0,1,2],"origin":"第三章"},{"t":"multi","no":62,"q":"我们爱的“国”，是中国共产党领导的社会主义中国，（ ），为国家繁荣发展贡献自己的力量，是爱国主义的基本要求。","o":["拥护国家的基本制度","遵守国家的宪法法律","维护国家安全和统一","捍卫国家的利益"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":63,"q":"“台独”分裂行径（ ），必然走向彻底失败。","o":["损害国家主权、领土完整","破坏台海和平稳定","挑动两岸对抗紧张","损害两岸同胞共同利益"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":64,"q":"多民族是我国的一大特色，各民族共同创造了悠久的中国历史、灿烂的中华文化，造就了我国各民族在（ ），形成了你中有我、我中有你，谁也离不开谁的多元一体格局。","o":["分布上的交错杂居","文化上的兼收并蓄","经济上的相互依存","情感上的相互亲近"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":65,"q":"要认清“藏独”和“疆独”等各种分裂主义势力的险恶用心和反动本质，要（ ），与破坏民族团结的行为作坚决斗争。","o":["坚持原则、明辨是非","不信谣、不传谣","不受分裂分子挑拨煽动","不参与违法犯罪活动"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":66,"q":"中华文化独一无二的（ ），增添了中国人民和中华民族内心深处的自信和自豪。","o":["理念","智慧","气度","神韵"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":67,"q":"大学生既是社会主义现代化建设的有用人才，也是国防建设的后备人才，必须（ ），成为既能建设祖国又能保卫祖国的优秀人才。","o":["具有很强的国防观念和忧患意识","自觉接受国防和军事方面的教育训练","关心国防、了解国防、热爱国防、投身国防","积极履行国防义务"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":68,"q":"改革开放创造的奇迹是来自中国共产党和中国人民的（ ）以及各方面创新。","o":["理论创新","实践创新","制度创新","文化创新"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":69,"q":"青年时期是创新创造的宝贵时期。新时代的大学生置身于实现中华民族伟大复兴的时代洪流之中，应当（ ）。","o":["树立改革创新的自觉意识","增强改革创新的能力本领","勇做改革创新的实践者","将弘扬改革创新精神贯穿于实践中、体现在行动上"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":70,"q":"树立改革创新的自觉意识，要求大学生（ ）。","o":["增强改革创新的责任感","树立敢于突破陈规的意识","树立大胆探索未知领域的信心","直面实践中遇到的困难，锐意进取，奋力前行"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":71,"q":"大学生应当在全面深化改革的伟大实践中（ ），勇做改革创新的实践者和生力军。","o":["发扬改革创新精神","增强改革创新的意识","锤炼改革创新的意志","提高改革创新的能力"],"a":[0,1,2,3],"origin":"第三章"},{"t":"multi","no":72,"q":"大学生富有想象力和创造力，是改革创新的生力军，要在改革创新的实践中（ ），让改革创新成为青春远航的强大动力。","o":["奉献祖国","服务人民","实现价值","循规蹈矩"],"a":[0,1,2],"origin":"第三章"},{"t":"multi","no":73,"q":"大学生在专业学习与社会实践中应（ ），自觉培养创新思维。","o":["只唯书、只唯上","勤于思考","善于发现","勇于创新"],"a":[1,2,3],"origin":"第三章"},{"t":"multi","no":74,"q":"不同阶级由于其（ ）不同而有着不同的价值观。","o":["阶级地位","经济利益","生命价值","思考能力"],"a":[0,1],"origin":"第四章"},{"t":"multi","no":75,"q":"以下关于核心价值观的表述中，正确的是（ ）。","o":["核心价值观是一定社会形态、社会性质的集中体现","核心价值观在一个社会的思想观念体系中处于主导地位","核心价值观体现着社会制度的阶级属性、社会运行的基本原则和社会发展的基本方向","核心价值观作用于经济社会生活的各个方面，对每个社会成员有着深刻的影响"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":76,"q":"党的十八大提出积极培育和践行社会主义核心价值观，内容涉及（ ）等层面。","o":["国家","社会","世界","公民"],"a":[0,1,3],"origin":"第四章"},{"t":"multi","no":77,"q":"社会主义核心价值体系的内容包括（ ）。","o":["马克思主义指导思想","中国特色社会主义共同理想","以爱国主义为核心的民族精神和以改革创新为核心的时代精神","社会主义荣辱观"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":78,"q":"关于社会主义核心价值观和社会主义核心价值体系的关系，理解正确的有（ ）。","o":["两者紧密联系、互为依存、相辅相成","具有内在的一致性","都体现了社会主义意识形态的本质要求","体现了社会主义制度在思想和精神层面的质的规定性"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":79,"q":"社会主义核心价值观体现了社会主义本质要求，继承和吸收了（ ），体现了时代精神。","o":["中华优秀传统文化","世界文明有益成果","所有古代传统文化","世界各国文明形态"],"a":[0,1],"origin":"第四章"},{"t":"multi","no":80,"q":"社会主义核心价值观倡导的民主是（ ）。","o":["最广泛的民主","最真实的民主","最管用的民主","少数人的民主"],"a":[0,1,2],"origin":"第四章"},{"t":"multi","no":81,"q":"社会主义核心价值观倡导的民主没有门槛，不受（ ）、宗教等因素限制。","o":["财产","地位","民族","性别"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":82,"q":"社会主义核心价值观倡导的文明包括（ ）、生态文明。","o":["物质文明","政治文明","精神文明","社会文明"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":83,"q":"社会主义核心价值观倡导的和谐，是（ ）的有机统一。","o":["人与人","人与社会","人与自然","人的自我身心"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":84,"q":"和谐的中国是（ ）相统一的社会主义国家。","o":["民主与法治","公平与效率","活力与秩序","人与自然"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":85,"q":"爱国、敬业、诚信、友善涵盖了（ ）等各个方面，是每一个公民都应当遵守的道德规范。","o":["社会公德","职业道德","家庭美德","个人品德"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":86,"q":"社会主义核心价值观倡导的敬业，要求人们（ ），热爱和认同自己的职业和工作，珍惜和保护他人的劳动成果。","o":["尊重劳动","尊重知识","尊重人才","尊重创造"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":87,"q":"社会主义核心价值观倡导的敬业，要求人们视（ ）为公民的社会责任和义务。","o":["职业","贡献","劳动","创造"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":88,"q":"友善是维系良好人际关系和社会关系的基本价值准则。友善的要求包括（ ）。","o":["善待亲人朋友","对社会抱有善意","与自然和谐共处","对陌生人不用友善"],"a":[0,1,2],"origin":"第四章"},{"t":"multi","no":89,"q":"培育和践行社会主义核心价值观，是（ ）的重大举措。","o":["有效整合我国社会意识","凝聚社会价值共识","解决和化解社会矛盾","聚合磅礴之力"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":90,"q":"在全社会大力弘扬社会主义核心价值观，要坚定中国特色社会主义的（ ）。","o":["道路自信","理论自信","制度自信","文化自信"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":91,"q":"价值观是人们对事物的意义和价值的反映与判断，是人们关于应该做什么和不应该做什么的基本观点，是区分（ ）等的总观念。","o":["好与坏","对与错","善与恶","美与丑"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":92,"q":"核心价值观体现着（ ）。","o":["社会制度的阶级属性","社会运行的基本原则","社会发展的基本方向"],"a":[0,1,2],"origin":"第四章"},{"t":"multi","no":93,"q":"中华人民共和国成立以来特别是改革开放以来，中国共产党带领全国人民在（ ）等方面建立了一套比较成熟的基本制度和体制，成功探索出了一条中国特色社会主义道路。","o":["经济","政治","文化","社会"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":94,"q":"社会主义核心价值观和社会主义核心价值体系，两者的关系是（ ）。","o":["紧密联系","互为依存","相辅相成","相互独立"],"a":[0,1,2],"origin":"第四章"},{"t":"multi","no":95,"q":"推进社会主义核心价值观与社会主义核心价值体系建设，就要（ ）。","o":["弘扬共同理想","凝聚精神力量","引领道德风尚","激化知行矛盾"],"a":[0,1,2],"origin":"第四章"},{"t":"multi","no":96,"q":"全过程人民民主，实现了（ ）相统一，是全链条、全方位、全覆盖的民主。","o":["过程民主和成果民主","程序民主和实质民主","直接民主和间接民主","人民民主和国家意志"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":97,"q":"社会主义核心价值观倡导的自由，是（ ）。","o":["凌驾于社会利益之上的、绝对的个人自由","少数人的、形式上的、虚伪的自由","受到法律和规范制约、权利和义务对等的自由","与一定的经济社会发展条件相适应的自由"],"a":[2,3],"origin":"第四章"},{"t":"multi","no":98,"q":"社会主义核心价值观倡导的平等是要让人人都能（ ），政治上平等参与、经济上共同富裕、文化上共建共享，同祖国和时代一起成长进步。","o":["公平行使社会权利","履行社会义务","分享社会成果","直接参与国家决策"],"a":[0,1,2],"origin":"第四章"},{"t":"multi","no":99,"q":"社会主义社会的各项制度安排，归根结底是将最广大人民的根本利益作为出发点和落脚点，在社会发展过程中尽最大努力（ ）。","o":["实现人民的愿望","满足人民的需要","维护人民的根本利益","实现按需分配"],"a":[0,1,2],"origin":"第四章"},{"t":"multi","no":100,"q":"社会主义核心价值观倡导的爱国，就是（ ）。","o":["把个人价值的实现同推动国家的繁荣发展对接","把人生意义的提升同增进最广大人民的福祉相连","不断加深对祖国悠久历史、灿烂文化的认同","把我们的国家建设好，把我们的民族发展好"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":101,"q":"启蒙运动和法国大革命时期，（ ）的价值理念，使资本主义价值观具有了更加广泛的世界影响。","o":["自由","平等","博爱","大同"],"a":[0,1,2],"origin":"第四章"},{"t":"multi","no":102,"q":"中国特色社会主义既需要不断完善（ ）、生态文明等各方面的制度，也需要不断探索社会主义在精神和价值层面的本质规定性。","o":["经济","政治","文化","社会"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":103,"q":"在复杂的社会变革中，不同价值取向并存，表现出来的是具体利益、观念观点之争，但折射出来的是价值观的分歧。培育和践行社会主义核心价值观，能够（ ）。","o":["在具体利益矛盾、各种思想差异之上最广泛地形成价值共识","有效引领整合纷繁复杂的社会思想意识","有效避免利益格局调整可能带来的思想对立和混乱","形成团结奋斗的强大精神力量"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":104,"q":"社会主义核心价值观以其（ ）站在人类道义制高点上，彰显出独特而强大的价值观优势。","o":["先进性","抽象性","人民性","真实性"],"a":[0,2,3],"origin":"第四章"},{"t":"multi","no":105,"q":"中国特色社会主义民主通过选举民主、协商民主、基层民主，保证人民依法实行民主选举、（ ）。","o":["民主协商","民主决策","民主管理","民主监督"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":106,"q":"在世界几大古代文明中，中华文明之所以能够没有中断并延续发展至今，一个重要原因就是中华民族有一脉相承的（ ）。","o":["精神追求","精神特质","精神脉络","物质追求"],"a":[0,1,2],"origin":"第四章"},{"t":"multi","no":107,"q":"（ ），竭尽全力为人民求福利、谋利益，是马克思主义最根本的政治立场。","o":["相信群众、依靠群众","从群众中来、到群众中去","站在广大劳动人民的立场上","以广大劳动人民的解放为宗旨"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":108,"q":"积极践行社会主义核心价值观，大学生要努力做到（ ）。","o":["勤学","修德","明辨","笃实"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":109,"q":"道不可坐论，德不能空谈。下列各项中体现了笃实的是（ ）。","o":["心浮气躁，朝三暮四","积土而为山，积水而为海","空谈误国，实干兴邦","绝知此事要躬行"],"a":[1,2,3],"origin":"第四章"},{"t":"multi","no":110,"q":"新时代大学生要将社会主义核心价值观转化为人生的价值准则，做到（ ），在激扬青春、开拓人生、奉献社会的进程中书写无愧于时代的壮丽篇章。","o":["勤学以增智","修德以立身","明辨以正心","笃实以为功"],"a":[0,1,2,3],"origin":"第四章"},{"t":"multi","no":111,"q":"道德是一种特殊的社会意识形态，它是以善恶为评价方式，主要依靠（ ）来发挥作用的行为规范的总和。","o":["内心信念","国家强制","社会舆论","传统习俗"],"a":[0,2,3],"origin":"第五章"},{"t":"multi","no":112,"q":"自古以来，人们就在探讨道德的起源并提出了种种见解或理论，包括（ ）。","o":["“天意神启论”","“先天人性论”","“情感欲望论”","“动物本能论”"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":113,"q":"道德是一种调整（ ）关系的特殊的行为规范。","o":["人与人","人与社会","人与自然","人与自身之间"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":114,"q":"在道德的功能系统中，（ ）是最基本的功能。","o":["认识功能","规范功能","调节功能","处罚功能"],"a":[0,1,2],"origin":"第五章"},{"t":"multi","no":115,"q":"道德调节所赖以发挥作用的力量包括（ ）。","o":["社会舆论","法律规范","传统习俗","内心信念"],"a":[0,2,3],"origin":"第五章"},{"t":"multi","no":116,"q":"道德的调节功能主要是通过调节（ ）的关系而使之逐步完善和谐。","o":["人与人","人与社会","人与自然","人与自身之间"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":117,"q":"为人民服务是（ ）的统一。","o":["先进性要求","广泛性要求","永恒性要求","抽象性要求"],"a":[0,1],"origin":"第五章"},{"t":"multi","no":118,"q":"在我国，（ ）根本上的一致性，使得集体主义应当而且能够在全社会范围内贯彻实施。","o":["国家利益","社会整体利益","个人利益","个人所有需求"],"a":[0,1,2],"origin":"第五章"},{"t":"multi","no":119,"q":"（ ）是集体主义的最高层次，是优秀共产党员、先进分子应努力达到的道德目标。","o":["明哲保身","无私奉献","一心为公","先私后公"],"a":[1,2],"origin":"第五章"},{"t":"multi","no":120,"q":"集体主义对公民的道德要求是（ ），以正当合法的手段保障个人利益。","o":["顾全大局","遵纪守法","热爱祖国","诚实劳动"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":121,"q":"当代大学生应正确认识和处理国家利益、社会整体利益和个人利益的关系，自觉坚持（ ）。","o":["个人利益服从集体利益","局部利益服从整体利益","当前利益服从长远利益","反对小团体主义、本位主义和极端个人主义"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":122,"q":"人的自我意识是道德产生的主观条件，只有在社会实践中（ ），道德才得以产生。","o":["意识到自我作为社会成员与其他动物的根本区别","意识到自我在社会中的角色与地位","意识到自我与他人或集体不同的利益关系","产生调节利益矛盾的迫切要求"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":123,"q":"道德往往运用（ ）等范畴，反映人类的道德实践活动和道德关系，从中揭示社会道德发展的趋势，为人们的行为选择提供指南。","o":["善恶","荣辱","义务","良心"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":124,"q":"道德作为激励人们改造客观世界和主观世界的一种精神力量，也是（ ）的内在动力。","o":["提高人的精神境界","促进人的自我完善","推动人的全面发展","解决一切困难"],"a":[0,1,2],"origin":"第五章"},{"t":"multi","no":125,"q":"社会主义道德克服了以往阶级社会道德的（ ），坚持以人民服务为核心，坚持以集体主义为原则，展现出真实而强大的道义力量。","o":["广泛性","片面性","局限性","真实性"],"a":[1,2],"origin":"第五章"},{"t":"multi","no":126,"q":"社会主义市场经济要求人们在一切经济活动中，正确处理个人与社会、（ ）等关系，形成健康有序的经济和社会生活规范。","o":["竞争与协作","效率与公平","先富与共富","经济效益与社会效益"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":127,"q":"一个人只要时时处处想到他人、想到社会、想到国家，从而（ ），这就是在践行为人民服务。","o":["能够推己及人、与人为善","服务他人、奉献社会","使他人能够因自己的所作所为而得到益处","使社会可以因自己的努力而发生积极改变"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":128,"q":"国家利益、社会整体利益和个人利益是相辅相成的，要力求做到（ ）。","o":["共同发展","相互增益","相得益彰","相互牵制"],"a":[0,1,2],"origin":"第五章"},{"t":"multi","no":129,"q":"“公义胜私欲”是中华传统美德的根本要求，以下表述中体现这一思想的是（ ）。","o":["“夙夜在公”","“以公灭私，民其允怀”","“国而忘家，公而忘私”","“苟利国家生死以，岂因祸福避趋之”"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":130,"q":"中国古代思想家强调在“义”和“利”发生矛盾时，应当（ ）。","o":["义以为上","先义后利","见利思义","见义勇为"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":131,"q":"推崇仁爱、崇尚和谐是中华民族的优良传统和高尚品德。以下表述中体现这一思想中的是（ ）。","o":["“己欲立而立人，己欲达而达人”","“亲仁而仁民，仁民而爱物”","“仁者自爱”","“兼相爱，交相利”"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":132,"q":"在长期的历史发展中，中华传统美德已经深入到全民族的（ ）之中，具有重要的当代价值。","o":["思维方式","价值观念","行为方式","风俗习惯"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":133,"q":"传承和弘扬中华传统美德，我们要（ ）。","o":["坚定历史自信、文化自信","不忘本来、辩证取舍","古为今用、推陈出新","摒弃全部，一律不用"],"a":[0,1,2],"origin":"第五章"},{"t":"multi","no":134,"q":"弘扬中华传统美德，必须通过科学的分析和鉴别，把其中带有（ ）局限性的成分剔除出去，把其中具有当代价值的道德精神发掘出来。","o":["文化","精神","阶级","时代"],"a":[2,3],"origin":"第五章"},{"t":"multi","no":135,"q":"在对待传统道德的问题上，我们要树立高度的文化自觉和文化自信，深入挖掘中华优秀传统文化蕴含的（ ），结合时代要求继承创新，让中华文化展现出永久魅力和时代风采。","o":["思想观念","人文精神","道德规范","陈旧糟粕"],"a":[0,1,2],"origin":"第五章"},{"t":"multi","no":136,"q":"中国革命道德，是指（ ）在中国革命、建设、改革中所形成的优秀道德。","o":["中国共产党人","人民军队","一切先进分子","人民群众"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":137,"q":"弘扬中国革命道德，要同弘扬中华传统美德相结合，原因在于（ ）。","o":["中华传统美德是中国革命道德的渊源之一","没有中华传统美德的长期发展和丰厚积淀，就不可能有中国革命道德的形成和发展","中国革命道德继承了中国传统道德的精华，摒弃了传统道德的糟粕","中国革命道德是中国优良传统道德的延续和发展，超越了中华传统美德的时代局限"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":138,"q":"下列选项中，体现为实现社会主义和共产主义理想而奋斗的是（ ）。","o":["金钱至上、诚信缺失","“砍头不要紧，只要主义真。杀了夏明翰，还有后来人”","损害群众利益，腐蚀人们灵魂","“敌人只能砍下我们的头颅，决不能动摇我们的信仰”"],"a":[1,3],"origin":"第五章"},{"t":"multi","no":139,"q":"中国革命道德从一开始就特别强调要（ ），并认为这是对一切革命人士和先进分子的要求。","o":["为群众服务","为大众谋幸福","为人民利益献身","为个人谋福利"],"a":[0,1,2],"origin":"第五章"},{"t":"multi","no":140,"q":"改革开放以来，我国道德领域呈现积极健康向上的良好态势，但仍然存在诸如（ ）这样一些不容忽视的问题，严重损害了群众利益，腐蚀了人们的灵魂，污染了社会风气。","o":["金钱至上","诚信缺失","奢侈浪费","贪污腐败"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":141,"q":"从古至今，历代思想家都十分重视道德问题，为人类道德进步提供了有益的探讨，其中不超越时代的（ ）。","o":["道德品质","道德评价","道德教育","道德修养"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":142,"q":"不同的道德文明体现了各自的（ ）。","o":["生活方式","人生态度","价值信仰","行为方式"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":143,"q":"中国古代的思想家大都认为，在修身养性的过程中最重要的就是要使社会形成的道德原则和规范转化为自身的思想和行为，以下选项中体现这种思想的是（ ）。","o":["“见贤思齐焉，见不贤而内自省也”","“吾善养吾浩然之气”","“察色修身”","“以身戴行”"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":144,"q":"加强个人道德修养是影响革命成败的大事，因而践履中国革命道德的重要环节就是共产党人（ ）。","o":["修身自律","保持节操","贪污腐败","损公肥私"],"a":[0,1],"origin":"第五章"},{"t":"multi","no":145,"q":"历史告诉我们，一个革命者唯有牢固树立并自觉坚持革命道德观，才能（ ）。","o":["在革命事业的艰难困苦中经受住严峻考验","在身处顺境时保持清醒的头脑","在身处逆境时仍然坚忍不拔，保持应有的革命节操","视国家和民族的利益为最大价值而为之不懈努力、奋斗终身"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":146,"q":"当今世界，人类生活在不同文化、（ ）所组成的世界里，各国人民形成了你中有我、我中有你的命运共同体。","o":["种族","肤色","宗教","社会制度"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":147,"q":"在公共生活中，一个人的行为必定与他人发生直接或间接的联系，具有鲜明的（ ），对社会的影响更为直接和广泛。","o":["封闭性","开放性","透明性","孤立性"],"a":[1,2],"origin":"第五章"},{"t":"multi","no":148,"q":"公共生活的特征包括（ ）。","o":["活动范围的广泛性","活动内容的开放性","交往对象的复杂性","活动方式的多样性"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":149,"q":"私人生活以家庭内部活动和个人活动为主要领域，私人空间里人们的行为是相对独立的，因而具有一定的（ ）。","o":["开放性","封闭性","隐秘性","透明性"],"a":[1,2],"origin":"第五章"},{"t":"multi","no":150,"q":"当代社会的发展使人们的生活方式发生了新的变化，人们可以根据自身的需要及（ ）等因素，选择和变换参与公共生活的具体方式。","o":["年龄","兴趣","职业","经济条件"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":151,"q":"社会公德是维护公共利益、公共秩序、社会和谐稳定的起码的道德要求，涵盖了（ ）之间的关系。","o":["人与自身","人与人","人与社会","人与自然"],"a":[1,2,3],"origin":"第五章"},{"t":"multi","no":152,"q":"每一个社会成员，都应遵守以（ ）、遵纪守法为主要内容的社会公德。","o":["文明礼貌","助人为乐","爱护公物","保护环境"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":153,"q":"保护环境要求（ ），像对待生命一样对待生态环境，为建设美丽中国作出自己应有的贡献。","o":["尊重自然","顺应自然","保护自然","征服自然"],"a":[0,1,2],"origin":"第五章"},{"t":"multi","no":154,"q":"大学生遵守网络生活中的道德要求，要（ ），成为营造清朗网络空间的正能量。","o":["正确使用网络工具","加强网络文明自律","营造良好网络道德环境","维护网络公共秩序"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":155,"q":"在职业生活中，必须牢固树立“（ ）”的观念，通过劳动创造更加美好的生活。","o":["劳动最光荣","劳动最崇高","劳动最伟大","劳动最美丽"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":156,"q":"职业道德涵盖了（ ）之间的关系。","o":["从业人员与服务对象","职业与薪酬","职业与职工","职业与职业"],"a":[0,2,3],"origin":"第五章"},{"t":"multi","no":157,"q":"职业生活中的基本道德规范包括（ ）、奉献社会。","o":["爱岗敬业","诚实守信","办事公道","热情服务"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":158,"q":"对大学生来说，应该从（ ）等方面努力，逐步树立正确的择业观和创业观。","o":["树立崇高的职业理想","服从社会发展的需要","做好充分的择业准备","培养创业的勇气和能力"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":159,"q":"“积善之家，必有余庆；积不善之家，必有余殃”，以下各项中，属于良好家风的有（ ）。","o":["诸葛亮诫子格言","颜氏家训","朱子家训","岳母刺字"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":160,"q":"爱情是一对男女基于（ ），在各自内心形成的相互倾慕并渴望对方成为自己终身伴侣的一种强烈、纯真、专一的感情。","o":["一定的社会基础","共同的生活理想","相同的学历水平","完全平等的物质条件"],"a":[0,1],"origin":"第五章"},{"t":"multi","no":161,"q":"恋爱中的道德规范主要有（ ）。","o":["尊重人格平等","自觉承担责任","文明相亲相爱","无条件为对方付出"],"a":[0,1,2],"origin":"第五章"},{"t":"multi","no":162,"q":"家庭美德在维系和谐美满的婚姻家庭关系中具有重要而独特的功能，主要内容包括尊老爱幼、（ ）等。","o":["男女平等","夫妻和睦","勤俭持家","邻里互助"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":163,"q":"大学生作为家庭的重要成员，也要积极弘扬践行家庭美德，感念父母养育之恩，感念长辈关爱之情，孝敬父母、尊重长辈、回报家庭、回馈社会，推动形成（ ）的社会主义家庭文明新风尚。","o":["爱国爱家","相亲相爱","向上向善","共建共享"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":164,"q":"恋爱过程是恋爱双方互相熟悉和情感协调的过程，恋爱成功与失败都是正常现象，正确对待失恋，要做到（ ）。","o":["失恋不失志","失恋不失德","不影响学业和生活","不丧失对爱的憧憬和追求"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":165,"q":"树立正确的恋爱观，大学生要处理好恋爱与（ ）的关系。","o":["学习","关心集体","关爱他人","关爱社会"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":166,"q":"个人道德集中体现了道德认知、（ ）的内在统一。","o":["道德情感","道德意志","道德信念","道德行为"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":167,"q":"道德是人类社会生产实践和交往实践的产物，在不同的民族、不同的文化、不同的社会发展阶段，其基本要求具有显著差异。这说明道德具有（ ）的特征。","o":["历史性","民族性","时代性","永恒性"],"a":[0,1,2],"origin":"第五章"},{"t":"multi","no":168,"q":"大学生在道德修养中激发正向的情感认同，总体而言就是要（ ）。","o":["亲近真善美","抵制假恶丑","体验道德的愉悦","追求高尚的快乐"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":169,"q":"大学生要增强（ ），在与祖国同呼吸、与民族同步伐、与人民心连心的高尚情怀中，陶冶道德情操。","o":["社会责任感","国家认同感","民族归属感","时代使命感"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":170,"q":"大学生投身崇德向善的道德实践，就要自觉（ ）。","o":["加强道德修养","向道德模范学习","培养志愿服务精神","大力弘扬时代新风"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":171,"q":"志愿服务的精神是（ ）。","o":["奉献","友爱","互助","进步"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":172,"q":"大学生投身崇德向善的道德实践，要弘扬真善美、贬斥假恶丑，做社会主义道德的示范者和引领者，促成（ ）的社会风尚。","o":["知荣辱","讲正气","作奉献","促和谐"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":173,"q":"大学生应（ ），形成正确的价值判断，助推全社会形成知荣明辱的良好道德风尚。","o":["知荣辱","辨善恶","明是非","鉴美丑"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":174,"q":"奉献精神传递社会温暖，能够（ ）。","o":["拉近人与人之间的距离","建立和谐的人际关系","促进社会健康有序地发展","建立稳定的社会秩序"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":175,"q":"对于大学生来说，促和谐就是要促进（ ）等。","o":["自我身心的和谐","个人与他人的和谐","个人与社会的和谐","人与自然的和谐"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":176,"q":"随着现代社会分工的发展和专业化程度的提高，市场竞争日趋激烈，整个社会对从业人员（ ）的要求越来越高。","o":["职业观念","职业态度","职业纪律","职业作风"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":177,"q":"加强道德修养，提升个人品德，应借鉴历史上思想家们所提出的学思并重、（ ）等各种积极有效的方法，并结合当今社会发展的需要身体力行，不断提高自己的道德素质和精神境界。","o":["省察克治","慎独自律","知行合一","积善成德"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":178,"q":"大学生要以高度的主人翁精神，积极参与各种文明培育、文明实践、文明创建活动，努力做到（ ），不断引领社会风尚，提升道德境界。","o":["为家庭谋幸福","为他人送温暖","为社会作贡献","一心只图个人利益"],"a":[0,1,2],"origin":"第五章"},{"t":"multi","no":179,"q":"弘扬社会主义道德，必须坚持以为人民服务为核心、以集体主义为原则，推进（ ）建设。","o":["社会公德","职业道德","家庭美德","个人品德"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":180,"q":"大学生要自觉践行爱国奉献、（ ）等个人品德要求，形成善良的道德意愿、道德情感，培育正确的道德判断和道德责任。","o":["明礼遵规","勤劳善良","宽厚正直","自强自律"],"a":[0,1,2,3],"origin":"第五章"},{"t":"multi","no":181,"q":"我国社会主义法律是党的主张和人民意志的共同体现，是维护人民利益和公民权利的有力武器，是（ ）的活动规则和行为准绳。","o":["国家机关","他国人民","社会组织","全体公民"],"a":[0,2,3],"origin":"第六章"},{"t":"multi","no":182,"q":"调整人们行为的社会规范有多种，除了法律规范，还有（ ）。","o":["道德规范","文化修养","认知水平","纪律规范"],"a":[0,3],"origin":"第六章"},{"t":"multi","no":183,"q":"法律是随着（ ）的产生而产生的。","o":["私有制","国家","阶级","社会"],"a":[0,1,2],"origin":"第六章"},{"t":"multi","no":184,"q":"建立在私有制经济基础之上的剥削阶级类型法律有（ ）。","o":["奴隶制法律","封建制法律","资本主义法律","社会主义法律"],"a":[0,1,2],"origin":"第六章"},{"t":"multi","no":185,"q":"奴隶制法律通常采用最极端的经济剥削和政治压迫的方式，它的主要特征有（ ）。","o":["具有明显的原始习惯残留痕迹","否认奴隶的法律人格","存在严格的等级划分","刑罚方式极其残酷"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":186,"q":"资本主义法律的基本特征主要体现为（ ）。","o":["与资本主义私有制相适应的私有财产神圣不可侵犯原则","与资本主义市场经济相适应的契约自由原则","与资本主义民主政治相适应的法律面前人人平等原则","与资产阶级人道主义相适应的人权保障原则"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":187,"q":"我国社会主义法律体现了（ ）的统一。","o":["党的主张","集体的主张","人民意志","社会主流观念"],"a":[0,2],"origin":"第六章"},{"t":"multi","no":188,"q":"下列各项中，（ ）属于我国社会主义法律最本质特征的具体表现。","o":["党领导人民制定宪法法律","党领导人民实施宪法法律","党可以不受宪法和法律的约束","党自身必须在宪法法律范围内活动"],"a":[0,1,3],"origin":"第六章"},{"t":"multi","no":189,"q":"法律的运行主要包括（ ）环节。","o":["法律制定","法律执行","法律适用","法律遵守"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":190,"q":"我国立法贯彻公正、公平、公开原则，坚持（ ），表达人民的共同意志和诉求。","o":["随意立法","科学立法","民主立法","依法立法"],"a":[1,2,3],"origin":"第六章"},{"t":"multi","no":191,"q":"全国人民代表大会的立法程序大体包括（ ）环节。","o":["法律案的提出","法律案的审议","法律案的表决","法律的公布"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":192,"q":"司法原则主要有（ ）。","o":["司法公正","公民在法律面前一律平等","以事实为依据，以法律为准绳","司法机关依法独立公正行使司法权"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":193,"q":"习近平法治思想是经过长期发展而形成的法治理论体系，具有（ ）的特点。","o":["内涵丰富","论述深刻","逻辑严密","系统完备"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":194,"q":"在我国，人民当家作主的制度体系包括（ ）。","o":["人民代表大会制度","中国共产党领导的多党合作和政治协商制度","民族区域自治制度","基层群众自治制度"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":195,"q":"坚持依法治国和以德治国相结合，就要（ ）。","o":["强化道德对法治的支撑作用","重视发挥道德的教化作用","把道德要求贯彻到法治建设中","让法治解决所有道德问题"],"a":[0,1,2],"origin":"第六章"},{"t":"multi","no":196,"q":"建设中国特色社会主义法治体系，就是要形成（ ），形成完善的党内法规体系。","o":["完备的法律规范体系","高效的法治实施体系","严密的法治监督体系","有力的法治保障体系"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":197,"q":"要保证法律实施，就要做到（ ）。","o":["有必要时可以绕开法律程序","有法必依","执法必严","违法必究"],"a":[1,2,3],"origin":"第六章"},{"t":"multi","no":198,"q":"完善法治监督体系的重点内容包括（ ）。","o":["健全宪法实施和监督制度","强化对行政权力的制约和监督","加强对司法活动的监督","形成对法治运行全过程全方位的监督"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":199,"q":"要优化司法职权配置，就要健全（ ）各司其职，侦查权、检察权、审判权、执行权相互配合、相互制约的体制机制。","o":["公安机关","检察机关","审判机关","司法行政机关"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":200,"q":"宪法作为上层建筑，一定要适应经济基础的变化而变化。下列说法中，体现这一点的有（ ）。","o":["“法与时移”","“奉法者强则国强，奉法者弱则国弱。”","“法与时转则治，治与世宜则有功”","“观时而制法，因事而制礼”"],"a":[0,2,3],"origin":"第六章"},{"t":"multi","no":201,"q":"我国宪法具有最高的法律地位、法律权威、法律效力，具有（ ）。","o":["根本性","全局性","稳定性","长期性"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":202,"q":"我国宪法的基本原则有：党的领导原则、（ ）。","o":["人民当家作主原则","尊重和保障人权原则","社会主义法治原则","民主集中制原则"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":203,"q":"我国宪法规定公民享有人身权、财产权、社会保障权、受教育权等权利和（ ）游行、示威等自由。","o":["言论","出版","集会","结社"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":204,"q":"国家（ ）都由人民代表大会产生，对它负责，受它监督。","o":["行政机关","监察机关","审判机关","检察机关"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":205,"q":"法治思维的主要内容除了法律至上之外，还包括（ ）等内容。","o":["权力制约","公平正义","权利保障","程序正当"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":206,"q":"法律至上是指在国家或社会的所有规范中，法律是（ ）的规范。","o":["地位最高","效力最广","强制力最大","调整范围最广"],"a":[0,1,2],"origin":"第六章"},{"t":"multi","no":207,"q":"权力制约包括（ ）等要求。","o":["权利由法定","有权必有责","用权受监督","违法受追究"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":208,"q":"一般来讲，公平正义主要包括（ ）。","o":["权利公平","机会公平","规则公平","救济公平"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":209,"q":"权利保障主要是指对公民权利的法律保障，具体包括公民权利的（ ）。","o":["宪法保障","立法保障","行政保障","司法保障"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":210,"q":"程序的正当，表现在程序的合法性、（ ）等方面。","o":["中立性","参与性","公开性","时限性"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":211,"q":"法律权利的特征包括（ ）。","o":["法律权利的内容、种类和实现程度受社会物质生活条件的制约","法律权利的内容、分配和实现方式因社会制度和国家法律的不同而存在差异","法律权利不仅由法律规定或认可，而且受法律维护或保障，具有不可侵犯性","法律权利必须依法行使，不能不择手段地行使法律权利"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":212,"q":"法律义务是指由一定的社会物质生活条件所制约的社会责任，是保证法律所规定的义务人按照权利人要求从事一定行为或不从事一定行为以满足权利人利益的法律手段，其特点包括（ ）。","o":["法律义务是历史的","法律义务源于现实需要","法律义务必须依法设定","法律义务可能发生变化"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":213,"q":"我国宪法法律规定了公民享有的一系列权利，主要包括政治权利、（ ）及文化教育权利等。","o":["人身权利","财产权利","社会经济权利","宗教信仰自由"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":214,"q":"政治权利的行使主要表现为公民参与国家、社会组织与管理的活动，主要包括（ ）。","o":["选举权","表达权","民主管理权","监督权"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":215,"q":"民主管理权指的是公民根据宪法法律规定，管理（ ）的权利。","o":["国家事务","经济和文化事业","社会事务","国际事务"],"a":[0,1,2],"origin":"第六章"},{"t":"multi","no":216,"q":"人身权利主要包括（ ）、通信自由权。","o":["生命健康权","人身自由权","人格尊严权","住宅安全权"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":217,"q":"人格尊严权的基本内容有姓名权、（ ）等。","o":["肖像权","名誉权","荣誉权","隐私权"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":218,"q":"财产权利，是指公民、法人或其他组织通过劳动或其他合法方式取得财产和（ ）财产的权利。","o":["占有","使用","收益","处分"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":219,"q":"公民在其财产权受到侵犯时，有权要求侵权行为人停止侵害、（ ），或依法向人民法院提起诉讼。","o":["返还财产","排除妨害","恢复原状","赔偿损失"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":220,"q":"社会经济权利保障公民过上健康而有尊严的生活，主要包括（ ）。","o":["劳动权","休息权","社会保障权","物质帮助权"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":221,"q":"公民行使宗教信仰自由的权利必须受宪法法律约束，宗教信仰自由包括（ ）。","o":["公民既有信仰宗教的自由，也有不信仰宗教的自由","既有信仰这种宗教的自由，也有信仰那种宗教的自由","在同一宗教里，既有信仰这个教派的自由，也有信仰那个教派的自由","既有过去信教而现在不信教的自由，也有过去不信教而现在信教的自由"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":222,"q":"公民在行使自由和权利的时候，不得损害（ ）。","o":["国家的利益","社会的利益","集体的利益","其他公民的合法的自由和权利"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":223,"q":"我国宪法规定了公民遵守宪法和法律的义务，还规定了若干具体义务，主要包括（ ）、尊重社会公德等。","o":["保守国家秘密","爱护公共财产","遵守劳动纪律","遵守公共秩序"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":224,"q":"我国国家安全法规定，（ ），都有维护国家安全的责任和义务。","o":["公民","一切国家机关和武装力量","各政党和各人民团体","企业事业组织和其他社会组织"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":225,"q":"大学生要（ ），不断提升自己的法治素养。","o":["尊重法律权威","学习法律知识","养成守法习惯","直接参与法律制定"],"a":[0,1,2],"origin":"第六章"},{"t":"multi","no":226,"q":"大学生在学习和生活中要养成敬畏法律的良好品质，努力成为尊重法律权威、信仰法律的先锋。尊重法律权威，就要（ ）。","o":["信仰法律","遵守法律","服从法律","维护法律"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":227,"q":"参与法治实践是学习法律知识的有效途径，以下属于有效的法治实践的是（ ）。","o":["参与立法讨论","旁听司法审判","参与校园法治文化活动","知法犯法"],"a":[0,1,2],"origin":"第六章"},{"t":"multi","no":228,"q":"在学习和生活中，大学生应做到（ ）。","o":["懂规矩","守规则","依规范","坚持依法办事"],"a":[0,1,2,3],"origin":"第六章"},{"t":"multi","no":229,"q":"法律红线不可逾越、法律底线不可触碰。大学生应当（ ），带头遵守法律。","o":["坚持从我做起","从身边做起","形成底线思维","严守法律底线"],"a":[0,1,2,3],"origin":"第六章"},{"t":"judge","no":1,"q":"中国特色社会主义进入新时代，意味着近代以来久经磨难的中华民族迎来了从站起来、富起来到强起来的伟大飞跃。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":2,"q":"在习近平新时代中国特色社会主义思想的指引下，实现中华民族伟大复兴进入了不可逆转的历史进程。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":3,"q":"作为实现民族复兴的先锋力量，青年不懈追求的梦想始终与振兴中华的责任担当紧密相连。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":4,"q":"青年一代有理想、有本领、有担当，国家就有前途，民族就有希望。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":5,"q":"我们要建成的社会主义现代化强国，不仅要在物质上强，更要在精神上强。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":6,"q":"思想道德和法律都是上层建筑的重要组成部分，共同服务于一定的经济基础。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":7,"q":"大学阶段，是人生发展的重要时期，是世界观、人生观、价值观形成的关键时期。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":8,"q":"大学生素质和本领的强弱，直接影响着民族复兴的进程。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":9,"q":"我们越是接近中华民族伟大复兴，越是需要付出更为艰巨、更为艰苦的努力。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":10,"q":"是否具备良好的思想道德素质和法治素养，是一个人能否被社会接纳并更好实现自身价值和社会价值的关键。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":11,"q":"没有崇高的理想信念，就会导致精神上的“软骨病”。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":12,"q":"今天，我们比历史上任何时期都更接近、更有信心和能力实现中华民族伟大复兴的目标，同时必须准备付出更为艰巨、更为艰苦的努力。","o":["对","错"],"a":[0],"origin":"绪论"},{"t":"judge","no":13,"q":"马克思运用辩证唯物主义和历史唯物主义的立场、观点、方法，揭开了人的本质之谜。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":14,"q":"人生的自我价值主要表现为对自身物质和精神需要的满足程度。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":15,"q":"人生价值制约着人们对人生目的和人生态度的选择。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":16,"q":"大学生只有把自己的人生追求同社会的发展进步紧密结合起来，在为社会作贡献的过程中成长进步，才能实现自己的人生价值。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":17,"q":"社会是由一个个具体的人组成的，离开了人就没有社会。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":18,"q":"在所有社会形态中，个人利益与社会利益在根本上都是一致的。","o":["对","错"],"a":[1],"origin":"第一章"},{"t":"judge","no":19,"q":"个人利益的满足只能在一定的社会条件下、通过一定的社会方式来实现。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":20,"q":"在社会主义社会中，个人利益与社会利益在根本上是一致的。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":21,"q":"没有社会价值，人生的自我价值就无法存在。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":22,"q":"人生目的决定着人们对待实际生活的态度和人生价值的评判。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":23,"q":"人生态度影响着人们对人生目的的持守和人生价值的实现。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":24,"q":"世界观决定人生观，有什么样的世界观，就会有什么样的人生观。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":25,"q":"人们对于人生诸多问题的认识和思考，都包含着价值判断，离不开对价值问题的探索。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":26,"q":"人只有为同时代人的完美、为他们的幸福而工作，自己才能达到完美。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":27,"q":"个体的物质和精神的需要必须在社会中才能得到满足，以怎样的方式和在多大程度上得到满足也是由社会决定的。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":28,"q":"人民群众是社会历史的主体，是社会物质财富和精神财富的创造者，是社会变革的决定力量。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":29,"q":"服务人民、奉献社会一定会损失个人利益。","o":["对","错"],"a":[1],"origin":"第一章"},{"t":"judge","no":30,"q":"任何人不论从事何种劳动，只要在自己的岗位上尽职尽责、兢兢业业，积极为社会进步作贡献，就应该对他的人生价值给予积极肯定的评价。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":31,"q":"衡量人生价值的标准，最重要的就是看一个人是否用自己的劳动和聪明才智为国家和社会真诚奉献，为人民群众尽心尽力服务。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":32,"q":"评价人生价值的大小应主要看一个人对社会所作的贡献，跟个人的自我价值无关。","o":["对","错"],"a":[1],"origin":"第一章"},{"t":"judge","no":33,"q":"人生价值是在社会实践中实现的，人的创造力的形成、发展和发挥都要依赖于一定的社会客观条件。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":34,"q":"评价人生价值，只需要看一个人对社会作出的物质贡献。","o":["对","错"],"a":[1],"origin":"第一章"},{"t":"judge","no":35,"q":"没有积极进取的人生态度，再崇高的人生追求也难以真正实现。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":36,"q":"只有热爱生活的人，才能真正拥有生活。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":37,"q":"以不思进取、不想努力的消极态度面对人生难题，可能会带来一时安逸，但无助于个人发展、无益于社会进步。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":38,"q":"能力大的人，人生价值就大；能力小的人，人生价值就小。","o":["对","错"],"a":[1],"origin":"第一章"},{"t":"judge","no":39,"q":"评价一个人的人生有无价值或价值大小，最根本的是看他对社会是否作出贡献及贡献大小。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":40,"q":"评价人生价值，既要看一个人对社会作出的物质贡献，也要看他对社会作出的精神贡献。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":41,"q":"推动和实现人的全面发展是社会发展的根本目标，人的全面发展和素质提升离不开人的自我完善。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":42,"q":"人生自我完善的过程，既是人生自我价值实现的过程，也是为社会创造价值的过程。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":43,"q":"改革开放以来，我国经济社会发展取得的巨大成就，中国特色社会主义制度的自我完善和发展，为人们实现人生价值提供了有利条件和机遇。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":44,"q":"个人的主观努力，在相当大的程度上决定着人生价值实现的程度。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":45,"q":"一个人确立了服务人民、奉献社会的人生追求，才能掌握正确的人生价值标准，才能懂得人生的价值首先在于奉献。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":46,"q":"评价人生价值的根本尺度，是看一个人的实践活动是否符合社会发展的客观规律，是否促进了历史的进步。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":47,"q":"考察一个人的人生价值，主要看他对社会贡献的大小，不用考虑他所对应的职责及尽力的程度。","o":["对","错"],"a":[1],"origin":"第一章"},{"t":"judge","no":48,"q":"在成长过程中，同学们要准确把握苦与乐的辩证关系，继承和发扬吃苦耐劳、自力更生、艰苦奋斗的精神。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":49,"q":"在逆境中奋斗，会有顺境中难以得到的获得感和成就感。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":50,"q":"拜金主义是引发钱权交易、行贿受贿、贪赃枉法等丑恶现象的重要思想根源。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":51,"q":"健康有益的、适度的物质生活和文化生活，是人的正当需要，也有利于促进经济社会的发展。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":52,"q":"个人需求就是目的，具有最高价值，社会和他人只是达到个人目的的手段。","o":["对","错"],"a":[1],"origin":"第一章"},{"t":"judge","no":53,"q":"当代大学生要正确认识国家和民族赋予的历史使命和时代责任，坚定信心，锐意进取，奋进新征程，建功新时代。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":54,"q":"美好的人生目标要靠社会实践才能转化为现实。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":55,"q":"得到了不一定是好事，失去了也不一定是坏事，一定意义上有舍才有得。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":56,"q":"个人利益的得失只能部分地衡量人生价值的大小，每个个体只有在奉献社会中才能实现更大的人生价值。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":57,"q":"要正确对待个人成长的外部环境，处优而不养尊，受挫而不短志，使顺境逆境都成为人生的财富而不是人生的包袱。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":58,"q":"个体生命的长度总是有限的，但为人民服务、为人类进步事业贡献力量是无限的。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":59,"q":"金钱作为物质财富，为人所创造并为人服务，因此人应当是金钱的主人，而不是金钱的奴隶。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":60,"q":"把享乐尤其是感官的享乐变成人生的唯一目的，作为一种“主义”去诠释人生的根本意义，是对人的需要的一种错误理解。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":61,"q":"大学生要自觉抵御享乐主义的冲击，树立正确的消费观念，培育积极健康的兴趣爱好，在努力奋斗中去获得成功与快乐。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":62,"q":"人民群众是历史的创造者，是国家的主人。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":63,"q":"崇高的人生价值目标要靠社会实践才能转化为现实，辉煌的人生价值只有在创造性的社会实践中才能实现。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":64,"q":"只有跳出对狭隘个人利益的计较，关爱他人，热爱集体，真诚奉献，才能赢得他人和社会的尊重，创造有意义的人生。","o":["对","错"],"a":[0],"origin":"第一章"},{"t":"judge","no":65,"q":"理想是人们在实践中形成的、有实现可能性的、对未来社会和自身发展目标的向往与追求，是人们的世界观、人生观和价值观在奋斗目标上的集中体现。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":66,"q":"信念是人们在一定的认识基础上确立的对某种思想或事物坚信不疑并身体力行的精神状态。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":67,"q":"信念是一个人经受实践考验而始终坚守理想的精神力量。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":68,"q":"在信念体系中，信仰是最高层次的信念，具有最大的统摄力。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":69,"q":"理想信念是人生发展的内在动力。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":70,"q":"大学时期确立的理想信念，对今后的人生之路将产生重大影响，甚至会影响终身。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":71,"q":"没有理想信念的支撑，人的精神世界就如同无根之木、无基之塔。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":72,"q":"理想信念是人的精神世界的核心。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":73,"q":"理想之所以能够成为一种推动人们创造美好生活的巨大力量，就在于它不仅源于现实，而且超越现实。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":74,"q":"科学的理想是在正确把握社会历史发展规律的基础上形成的合乎社会发展要求、合乎人民利益的价值追求。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":75,"q":"只有树立起崇高的理想信念，才能够解答好人生的意义、奋斗的价值、做什么样的人等重要的人生课题。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":76,"q":"理想信念是一个人在精神生活领域“安身立命”的根本。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":77,"q":"理想信念能引导人们不断地追求更高的人生目标，并在追求和实现理想目标的过程中提升精神境界、塑造高尚人格。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":78,"q":"马克思主义是人民的理论，第一次创立了人民实现自身解放的思想体系。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":79,"q":"人民性是马克思主义的本质属性。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":80,"q":"马克思主义是党和人民事业不断发展的参天大树之根本，是党和人民不断奋进的万里长河之泉源。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":81,"q":"共产主义只有在社会主义社会充分发展和高度发达的基础上才能实现。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":82,"q":"共产主义是现实运动和长远目标相统一的过程。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":83,"q":"共产主义理想离现实太遥远，是无法实现的。","o":["对","错"],"a":[1],"origin":"第二章"},{"t":"judge","no":84,"q":"在中国共产党领导下，坚持和发展中国特色社会主义，实现中华民族伟大复兴，要求我们必须增强对中国特色社会主义的坚定信念。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":85,"q":"中国共产党领导是中国特色社会主义最本质的特征，是中国特色社会主义制度的最大优势。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":86,"q":"实现中华民族伟大复兴，是中华民族近代以来最伟大的梦想。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":87,"q":"实现中华民族伟大复兴的中国梦需要一代一代青年矢志奋斗。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":88,"q":"马克思主义是科学的理论，创造性地揭示了人类社会发展规律。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":89,"q":"马克思主义是在批判地吸收前人优秀思想成果、总结人类历史经验的基础上创立的科学理论。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":90,"q":"时代在变化，社会在发展，但马克思主义基本原理依然是科学真理。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":91,"q":"马克思主义是实践的理论，指引着人民改造世界的行动。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":92,"q":"马克思一再告诫人们，马克思主义理论不是教条，而是行动指南，必须随着实践的变化而发展。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":93,"q":"中国共产党为什么能，中国特色社会主义为什么好，归根到底是马克思主义行，是中国化时代化的马克思主义行。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":94,"q":"对马克思主义的信仰，对社会主义和共产主义的信念，是共产党人的政治灵魂，是共产党人经受住任何考验的精神支柱。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":95,"q":"马克思主义科学预测了未来社会的理想状态，指明了人类社会的发展方向。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":96,"q":"实现共产主义是一个非常漫长的历史过程，我们必须立足党在现阶段的奋斗目标，脚踏实地推进我们的事业。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":97,"q":"只有社会主义才能救中国，只有中国特色社会主义才能发展中国。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":98,"q":"中国特色社会主义不是从天上掉下来的，而是中国共产党带领中国人民历经千辛万苦找到的实现中国梦的正确道路。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":99,"q":"中华民族伟大复兴，绝不是轻轻松松、敲锣打鼓就能实现的，必须付出艰苦的努力。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":100,"q":"实现中华民族伟大复兴的中国梦是一项光荣而艰巨的事业。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":101,"q":"理想越是远大，它的实现过程就越复杂，需要的时间也越漫长。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":102,"q":"脱离现实而谈理想，理想就会成为空想。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":103,"q":"理想受现实的规定和制约，是在对现实认识的基础上发展起来的。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":104,"q":"艰苦奋斗是老一辈的事，当代青年不需要艰苦奋斗。","o":["对","错"],"a":[1],"origin":"第二章"},{"t":"judge","no":105,"q":"个人理想的实现不仅仅是个人奋斗的事情，而是要担当时代赋予的社会责任和历史使命。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":106,"q":"个人理想规定、指引着社会理想。","o":["对","错"],"a":[1],"origin":"第二章"},{"t":"judge","no":107,"q":"个人理想的确立要以社会理想为导向，个人理想的实现依赖于社会理想的指引。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":108,"q":"强调个人理想符合社会理想，就是要排斥和抹杀个人理想。","o":["对","错"],"a":[1],"origin":"第二章"},{"t":"judge","no":109,"q":"在今天，做大事就是投身于新时代中国特色社会主义伟大事业。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":110,"q":"漫长征途需要一步一步地走，崇高理想的实现需要一点一滴地奋斗。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":111,"q":"中国梦是中华民族的振兴之梦，也是每一个大学生的成才之梦。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":112,"q":"对于当代青年来说，理想的实现必须通过实践才能转变为现实。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":113,"q":"理想信念不是拿来说、拿来唱的，更不是用来装点门面的，只有见诸行动才有说服力。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":114,"q":"青年要以国家民族的命运为己任，而不要以个人的荣华富贵为人生的理想。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":115,"q":"正是在马克思主义的指导下，社会主义由空想变成科学，由科学理论转变为社会实践。","o":["对","错"],"a":[0],"origin":"第二章"},{"t":"judge","no":116,"q":"中国精神作为兴国强国之魂，是实现中华民族伟大复兴不可或缺的精神支撑。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":117,"q":"中国历史上许多仁人志士重视人生境界和理想人格，这些理想人格虽时代不同、类型有别，但其共同点是关注人的精神品格。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":118,"q":"对品格养成的重视是中华民族崇尚精神的优秀传统的表现之一。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":119,"q":"今天，中国人民比历史上任何时期都更接近、更有信心和能力实现中华民族伟大复兴。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":120,"q":"弘扬中国精神，对于维系中华民族的生存与发展、维护国家统一和民族团结发挥着重要的凝聚作用。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":121,"q":"爱祖国的大好河山，只需要爱祖国的自然风光。","o":["对","错"],"a":[1],"origin":"第三章"},{"t":"judge","no":122,"q":"维护祖国领土的完整和统一，是每个人的神圣使命和义不容辞的责任。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":123,"q":"中华文明历来把人的精神生活纳入人生和社会理想之中。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":124,"q":"古代思想家们不仅对道德修养和道德教化理论进行了系统论述，而且提出了修身养性的具体方法以及家箴家训、乡规民约等教化方式。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":125,"q":"中国人民从亲身经历中深刻认识到，团结就是力量，团结才能前进，一个四分五裂的国家不可能发展进步。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":126,"q":"马克思主义深刻揭示了自然界、人类社会、人类思维发展的普遍规律，是指引人类探索历史规律和寻求自身解放道路的科学真理。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":127,"q":"以爱国主义为核心的民族精神，为中国人民克服艰难险阻、实现中华民族伟大复兴提供了不竭的精神力量。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":128,"q":"大学生是民族的希望和祖国的未来，要努力将中国精神转化为青春行动，勇做弘扬和践行中国精神的时代先锋，为国家富强、民族振兴、人民幸福贡献自己的智慧和力量。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":129,"q":"推进祖国统一，必须保持香港、澳门长期繁荣稳定。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":130,"q":"“一国两制”，是中国特色社会主义的伟大创举，是香港、澳门回归后保持长期繁荣稳定的最佳制度安排，必须长期坚持。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":131,"q":"解决台湾问题、实现祖国完全统一，要坚持贯彻新时代党解决台湾问题的总体方略，牢牢把握两岸关系主导权和主动权，坚定不移推进祖国统一大业。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":132,"q":"一切分裂祖国的活动都必将遭到全体中国人民坚决反对。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":133,"q":"中华优秀传统文化是中华民族的精神命脉，其中蕴含着中华民族世世代代形成和积累的思想营养和实践智慧，是中华民族得以延续的文化基因，也是我们在世界文化激荡中站稳脚跟的根基。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":134,"q":"我们要对中华民族的英雄心怀崇敬，自觉传承好中华民族辉煌灿烂的历史文化。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":135,"q":"新时代爱国主义继承并发扬了中华文化协和万邦、热爱和平的优秀传统，对外主张平等互利、和平共处的国际交往原则，积极维护国际和平与文明和谐。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":136,"q":"新中国是中国共产党领导的社会主义国家，祖国的命运和党的命运、社会主义的命运密不可分。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":137,"q":"新时代大学生不仅要在认识上深刻理解爱国爱党爱社会主义的高度统一，更要以实际行动体现对祖国的热爱、对党的热爱、对社会主义的热爱。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":138,"q":"大陆和台湾同属一个中国，是不可分割的整体，这个事实从未改变，也不可能改变。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":139,"q":"我们绝不允许任何人、任何组织、任何政党在任何时候、以任何形式、把任何一块中国领土从中国分裂出去。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":140,"q":"处理好民族问题、促进民族团结，是关系祖国统一和边疆巩固的大事，是关系民族团结和社会稳定的大事，是关系国家长治久安和中华民族繁荣昌盛的大事。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":141,"q":"对祖国悠久历史、深厚文化的理解和接受，是培育和发展爱国主义情感的重要条件。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":142,"q":"一个抛弃了或者背叛了自己历史文化的民族，不仅不可能发展起来，而且很可能上演一场历史悲剧。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":143,"q":"保卫祖国、抵抗侵略是军人的职责，与普通大学生无关。","o":["对","错"],"a":[1],"origin":"第三章"},{"t":"judge","no":144,"q":"大学生只需要遵守国家安全法律即可，无需履行维护国家安全的法律义务。","o":["对","错"],"a":[1],"origin":"第三章"},{"t":"judge","no":145,"q":"中国人民的梦想同各国人民的梦想息息相通，实现中国梦离不开和平的国际环境和稳定的国际秩序。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":146,"q":"中国的问题必须从中国基本国情出发，由中国人自己来解答。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":147,"q":"改革开放是当代中国发展进步的活力之源，它只有进行时，没有完成时。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":148,"q":"创新决定着世界政治经济力量对比的变化，也决定着各国各民族的前途命运。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":149,"q":"青年应是常为新、敢创造的，理当锐意创新创造，不等待、不观望、不懈怠，勇做改革创新的生力军。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":150,"q":"无视或轻视专业知识学习，不可能担负改革创新的重任。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":151,"q":"大学生作为改革创新的生力军，应从扎实系统的专业知识学习起步和入手，而不能好高骛远，空谈改革创新。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":152,"q":"大学生应当珍惜人生中最具创新创造活力的宝贵时期，有敢为人先、开拓进取的锐气，有逢山开路、遇河架桥的意志，在创新创造中不断积累经验、取得成果、演绎精彩。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":153,"q":"改革创新是当代中国最突出、最鲜明的特点。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":154,"q":"中国特色社会主义之所以具有蓬勃生命力，就在于它是实行改革开放的社会主义。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":155,"q":"在当代中国，经济社会发展离不开改革创新。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":156,"q":"第一次产业革命以来，美国占据了世界第一的位置，这是因为美国是科技和产业革命的领跑者和最大获利者。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":157,"q":"要创新，就要有强烈的创新意识，凡事要有打破砂锅问到底的劲头，敢于质疑现有定论，勇于开拓新的方向，攻坚克难，追求卓越。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":158,"q":"创新就是要走前人没有走过的路。","o":["对","错"],"a":[0],"origin":"第三章"},{"t":"judge","no":159,"q":"核心价值观，承载着一个民族、一个国家的精神追求，体现着一个社会评判是非曲直的价值标准。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":160,"q":"有什么性质的社会存在，就会有什么性质和内容的价值观。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":161,"q":"抽象的、超历史的、一成不变的价值观是存在的。","o":["对","错"],"a":[1],"origin":"第四章"},{"t":"judge","no":162,"q":"被统治阶级自身是没有价值观的。","o":["对","错"],"a":[1],"origin":"第四章"},{"t":"judge","no":163,"q":"核心价值观是一个民族赖以维系的精神纽带，是一个国家共同的思想道德基础。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":164,"q":"核心价值观是一个国家的重要稳定器，能否构建具有强大感召力的核心价值观，关系社会和谐稳定，关系国家长治久安。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":165,"q":"社会主义核心价值观是中国共产党凝聚全党全社会价值共识作出的重要论断。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":166,"q":"社会主义核心价值观是社会主义核心价值体系的精神内核。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":167,"q":"社会主义核心价值观是全面建成社会主义现代化强国、实现第二个百年奋斗目标的价值引领。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":168,"q":"人民富裕和国家强盛在根本上是统一的，这是社会主义的价值追求。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":169,"q":"中华民族伟大复兴归根到底要落实到满足人民对美好生活的追求上，使人民的获得感、幸福感、安全感更加充实、更可持续、更有保障，朝着共同富裕方向稳步前进。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":170,"q":"文明是社会进步的重要标志，也是社会主义现代化国家的重要特征。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":171,"q":"社会主义核心价值观倡导的文明是全面建设社会主义现代化国家的题中应有之义，是实现中华民族伟大复兴的重要支撑。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":172,"q":"自由、平等、公正、法治的价值追求，与实现国家治理体系和治理能力现代化的要求相契合，揭示了社会主义社会发展的价值取向。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":173,"q":"自由、平等、公正、法治，反映了人们对美好社会的期望和憧憬，是衡量现代社会是否高度发展、充满活力、和谐有序的重要标志。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":174,"q":"爱国是最深沉、最持久的情感，是每个公民应当遵循的最基本的价值观念和道德准则。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":175,"q":"敬业是对待生产劳动和人类生存的一种根本价值态度。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":176,"q":"诚信是个人立身处世的基本价值规范，是社会存续发展的重要价值基石。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":177,"q":"社会主义核心价值观倡导的诚信，就是要以诚待人、以信取人，说老实话、办老实事、做老实人。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":178,"q":"无论身处哪个阶层、从事哪个行业，友善都是公民应当积极倡导的基础性的价值理念。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":179,"q":"一个国家的文化软实力，从根本上说，取决于其核心价值观的生命力、凝聚力、感召力。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":180,"q":"核心价值观在一个社会的思想观念体系中处于主导地位。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":181,"q":"只有社会主义社会存在多种多样的价值观念和价值取向。","o":["对","错"],"a":[1],"origin":"第四章"},{"t":"judge","no":182,"q":"社会主义核心价值观是社会主义核心价值体系的高度凝练和集中表达。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":183,"q":"富强不仅在于富民，也在于强国，即国家强盛，体现为国家拥有强大的综合国力。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":184,"q":"人民民主是社会主义的生命，没有民主就没有社会主义，就没有社会主义现代化。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":185,"q":"中国共产党领导人民实行的民主是全过程人民民主。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":186,"q":"和谐的中国，秉持世界持久和平的理想，心系人类共同繁荣的命运，担当可持续发展的历史责任。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":187,"q":"自由是社会活力之源，是社会主义的价值理想。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":188,"q":"社会主义核心价值观倡导的自由是与一定的经济社会发展条件相适应的自由。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":189,"q":"法治是人类政治文明的重要成果，是现代社会的主要特征。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":190,"q":"全面推进依法治国是实现国家治理体系和治理能力现代化的必然要求，事关我们党执政兴国、事关人民幸福安康、事关党和国家长治久安。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":191,"q":"社会主义核心价值观倡导的爱国，就是让个人梦想与国家梦想紧密结合，把我们的国家建设好，把我们的民族发展好。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":192,"q":"马克思主义提出在生产资料公有制和生产力高度发展的基础上，建立真正实现人人平等的公平正义的社会，是迄今为止人类最先进、最广泛的价值追求。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":193,"q":"中国特色社会主义是全面发展、全面进步的社会主义。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":194,"q":"中国特色社会主义既需要为人们描绘未来社会物质生活方面的目标，也需要为人们指出未来社会精神价值的归宿。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":195,"q":"只有建立共同的价值目标，一个国家和民族才会有赖以维系的精神纽带，才会有统一的意志和行动，才会有强大的凝聚力、向心力。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":196,"q":"中华优秀传统文化是涵养社会主义核心价值观的重要源泉。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":197,"q":"人类是在对理想社会的追求中不断进步的，不同时代的人们提出了具有时代特点的价值理想。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":198,"q":"“普世价值”就是一种极具迷惑性、欺骗性并且带有鲜明政治倾向的价值观。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":199,"q":"资产阶级把自己的价值观以全人类的共同价值观装饰起来，其目的就是为了维护和攫取与之相关的最大利益。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":200,"q":"中国走上社会主义道路，是近代以来中国社会发展的历史必然，是历史的选择、人民的选择，凝聚着中国共产党带领全国各族人民持续奋斗的实践经验。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":201,"q":"社会主义核心价值观清晰地展现了社会主义的基本特征和根本追求，是我国社会主义制度的内在精神之魂。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":202,"q":"社会主义核心价值观在吸收人类优秀的价值理念的基础上，以中国经验、中国实践为民主、自由、平等、公正、法治等价值理念赋予社会主义性质，代表了人类社会前进的方向和价值理念。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":203,"q":"人民是我们党执政的最深厚基础和最大底气，人民至上是社会主义核心价值观鲜明的价值立场。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":204,"q":"以人民为中心的发展思想，不是一个抽象的、玄奥的概念，不能只停留在口头上、止步于思想环节，而要体现在经济社会发展各个环节。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":205,"q":"社会主义核心价值观以海纳百川的气度广泛吸收借鉴了包括资本主义文明成果在内的人类一切文明成果，萃取精华、融会贯通，形成了具有世界视野、中国气派的价值观。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":206,"q":"当代大学生要意识到自身肩负的历史使命，自觉加强价值观养成，树立正确的价值取向。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":207,"q":"知识是树立社会主义核心价值观的重要基础。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":208,"q":"培育和践行社会主义核心价值观，要增强自己的价值判断力和道德责任感，辨别什么是真善美、什么是假恶丑，自觉做到常修善德、常怀善念、常做善举。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":209,"q":"培育和践行社会主义核心价值观，既要目标高远，保持定力、不懈奋进，又要脚踏实地，严于律己、精益求精。","o":["对","错"],"a":[0],"origin":"第四章"},{"t":"judge","no":210,"q":"道德对人和社会发展具有重要的促进作用，并随着社会的发展而不断进步。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":211,"q":"道德不只是人类社会的特有现象，动物的本能行为中也存在着道德。","o":["对","错"],"a":[1],"origin":"第五章"},{"t":"judge","no":212,"q":"社会关系是道德赖以产生的客观条件。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":213,"q":"人的自我意识是道德产生的主观条件。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":214,"q":"有什么样的社会经济关系，相应地就有什么样的道德。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":215,"q":"在社会主义社会中，国家利益、社会整体利益和个人利益是不能分割的。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":216,"q":"在个人利益与国家利益、社会整体利益发生矛盾尤其是发生激烈冲突的时候，个人利益要服从于国家利益和社会整体利益，必要时作出牺牲。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":217,"q":"自觉把集体利益放在个人利益至上，在维护集体利益的前提下，实现个人的正当利益。这是已经具有较高社会主义道德觉悟的人能够达到的要求。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":218,"q":"道德是适应社会关系尤其是利益关系调节的需要而产生的。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":219,"q":"法律和道德都是重要的社会规范，国家和社会治理需要法律和道德共同发挥作用。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":220,"q":"在社会主义社会，各行各业的劳动者和建设者，只是社会分工不同，没有高低贵贱之分。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":221,"q":"中华传统美德非常重视每个人在人伦关系中的地位及其价值，强调每个人都必须根据规范的要求来尽自己应尽的义务。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":222,"q":"任何道德都是具体历史时代的产物。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":223,"q":"传承和发扬中国革命道德，是弘扬中华传统美德的应有之义，是加强社会主义道德建设的客观需要。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":224,"q":"中国革命道德是马克思主义与中国革命、建设、改革的伟大实践相结合的产物，是中华民族极其宝贵的道德财富。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":225,"q":"中国革命道德作为一种精神力量对中国的革命、建设、改革事业发挥着极其重要的作用。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":226,"q":"中国革命道德继承了中国传统道德的精华，摒弃了传统道德的糟粕，是中国优良传统道德的延续和发展，是超越了中华传统美德的时代局限而形成的一种崭新的道德。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":227,"q":"坚持社会主义和共产主义理想信念是革命道德的灵魂。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":228,"q":"一个国家或民族的道德进步，只要在文明交流中坚守自身优秀道德传统就可以了。","o":["对","错"],"a":[1],"origin":"第五章"},{"t":"judge","no":229,"q":"每一个民族或国家都有自己优良的道德传统，都对促进道德的发展作出过不同程度的贡献。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":230,"q":"借鉴和吸收人类文明优秀道德成果，必须秉承正确的态度和科学的方法。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":231,"q":"历史经验表明，革命传统特别是革命道德传统，是克服前进道路上一切困难的重要精神支柱，是战胜千难万险的重要力量源泉。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":232,"q":"全心全意为人民服务作为贯穿中国革命道德始终的一根红线，是中国共产党在中国革命实践中的一个伟大创造，对中国的革命、建设、改革事业产生了极其重大的推动作用。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":233,"q":"只要踏实劳动、勤勉工作，在平凡岗位上也能干出不平凡的业绩。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":234,"q":"爱岗敬业体现的是从业者热爱自己的工作岗位、对工作极端负责、敬重自己所从事的职业的道德操守，是从业者对工作勤奋努力、恪尽职守的行为表现。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":235,"q":"家庭的前途命运同国家和民族的前途命运紧密相连。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":236,"q":"只有实现中华民族伟大复兴的中国梦，家庭梦才能梦想成真。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":237,"q":"良好的家风，对家庭成员的个人修养产生着重要的作用，也对整个社会道德风尚的形成产生着重要的影响。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":238,"q":"男女双方培养爱情的过程或在爱情基础上进行的相互交往活动，就是人们日常所说的恋爱。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":239,"q":"勤俭是家庭兴旺的保证，也是社会富足的保证。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":240,"q":"高尚道德品格的形成重在实践，贵在坚持。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":241,"q":"道德模范固然可敬可爱，但不可学，因为他们太高大。","o":["对","错"],"a":[1],"origin":"第五章"},{"t":"judge","no":242,"q":"道德模范都是从自我做起，从身边事做起，从小事做起，以此实现了由现实自我向理想自我的飞跃。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":243,"q":"志愿服务是指志愿者贡献个人的时间及精力，在不求任何物质报酬的情况下，为改善社会、促进社会进步而提供的服务。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":244,"q":"良好的社会风尚是人们在社会道德实践中逐渐形成的。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":245,"q":"荣辱观对个人的思想行为具有鲜明的动力、导向和调节作用。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":246,"q":"奉献精神是社会责任感的集中表现。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":247,"q":"志愿服务是培育和弘扬社会主义核心价值观的重要载体。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":248,"q":"从本质上说，网络交往仍然是人与人的现实交往，网络生活也是人的真实生活。","o":["对","错"],"a":[0],"origin":"第五章"},{"t":"judge","no":249,"q":"用法律的准绳去衡量、规范、引导社会生活，这就是法治。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":250,"q":"道德规范和纪律规范的实施具有一定程度的强制力。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":251,"q":"生产力的发展水平制约着法律的发展程度。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":252,"q":"统治阶级的成员不需要遵守法律。","o":["对","错"],"a":[1],"origin":"第六章"},{"t":"judge","no":253,"q":"法律所体现的意志，就是最高统治者个人的意志。","o":["对","错"],"a":[1],"origin":"第六章"},{"t":"judge","no":254,"q":"资本主义法律的根本任务是维护资产阶级的政治、经济和社会秩序。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":255,"q":"社会主义法律有着与以往剥削阶级类型法律制度不同的经济基础与阶级本质。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":256,"q":"中国特色社会主义事业的领导核心是中国共产党。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":257,"q":"我国社会主义法律反映的不是少数人的特殊利益，而是全体人民的共同利益。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":258,"q":"立法活动不必遵循法定程序。","o":["对","错"],"a":[1],"origin":"第六章"},{"t":"judge","no":259,"q":"法律所体现的统治阶级意志，并不是统治阶级意志的全部，仅仅是上升为国家意志的那部分意志。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":260,"q":"习近平法治思想，立足新时代中国特色社会主义伟大实践，全面系统地创新发展了中国特色社会主义法治理论，实现了马克思主义法治理论的新飞跃。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":261,"q":"走中国特色社会主义法治道路，是历史的必然结论。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":262,"q":"社会主义制度保证了人民当家作主的主体地位，也保证了人民在全面依法治国中的中心地位。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":263,"q":"中国特色社会主义最本质的特征是党的领导。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":264,"q":"党的领导和依法治国不是对立的，而是统一的。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":265,"q":"党的本质是政治组织，而法的本质是行为规则，两者不存在谁比谁大的问题。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":266,"q":"“党大还是法大”是个伪命题，所以具体到每个党组织、每个领导干部，就不必服从和遵守宪法法律。","o":["对","错"],"a":[1],"origin":"第六章"},{"t":"judge","no":267,"q":"我国宪法规定了，国家保护妇女的权利和利益，实行男女同工同酬，培养和选拔妇女干部。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":268,"q":"任何组织和个人不得将英雄烈士的姓名、肖像用于或者变相用于商标、商业广告，损害英雄烈士的名誉、荣誉。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":269,"q":"完备的法律规范体系是中国特色社会主义法治体系的前提，是法治国家、法治政府、法治社会的制度基础。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":270,"q":"建设完善的党内法规体系是中国特色社会主义法治体系的本质要求和重要内容。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":271,"q":"不是什么法都能治国，不是什么法都能治好国；越是强调法治，越是要提高立法质量。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":272,"q":"习近平法治思想深刻揭示了社会主义法治的生命力和优越性，推动了中国特色社会主义法治理论创新发展。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":273,"q":"习近平法治思想，坚持马克思主义的立场、观点、方法，为马克思主义法治理论发展作出了独创性、原创性、集成性贡献。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":274,"q":"民法典是中华人民共和国成立以来第一部以“法典”命名的法律，是新时代我国社会主义法治建设的重大成果。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":275,"q":"党的领导是中国特色社会主义法治之魂，是我们的法治同西方资本主义国家的法治最大的区别。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":276,"q":"法治意味着不管什么人，不管涉及谁，只要违反法律就要依法追究责任。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":277,"q":"公正司法是维护社会公平正义的最后一道防线。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":278,"q":"法治权威能不能树立起来，首先要看宪法有没有权威。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":279,"q":"宪法序言与宪法总纲、宪法具体条文有很大的区别，所以宪法序言没有法律效力。","o":["对","错"],"a":[1],"origin":"第六章"},{"t":"judge","no":280,"q":"我国现行宪法是我们国家和人民经受住各种困难和风险考验、始终沿着中国特色社会主义道路前进的根本法制保障。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":281,"q":"地方性法规的制定必须以宪法为依据，其他的法律法规规则则不用。","o":["对","错"],"a":[1],"origin":"第六章"},{"t":"judge","no":282,"q":"我们讲依宪治国、依宪执政，不是要否定和放弃党的领导，而是强调党领导人民制定宪法和法律，党领导人民执行宪法和法律，党自身必须在宪法和法律的范围内活动。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":283,"q":"由于国家机关和国家工作人员侵犯公民权利而受到损失的人，没有索取赔偿的权利。","o":["对","错"],"a":[1],"origin":"第六章"},{"t":"judge","no":284,"q":"世界上没有放之四海而皆准的人权发展道路和保障模式，人权事业发展必须按照国际社会的主流意见加以推进。","o":["对","错"],"a":[1],"origin":"第六章"},{"t":"judge","no":285,"q":"国家立法权、行政权、监察权、审判权和检察权极为特殊，它们可以不受宪法和法律的约束。","o":["对","错"],"a":[1],"origin":"第六章"},{"t":"judge","no":286,"q":"宪法的生命在于实施，宪法的权威也在于实施。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":287,"q":"宪法是实现国家认同、凝聚社会共识、促进个人发展的基本准则，是维系一个国家、一个民族凝聚力的根本纽带。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":288,"q":"任何组织或者个人都不得有超越宪法法律的特权。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":289,"q":"法治思维是一种符合规律、尊重事实的科学思维。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":290,"q":"权力制约是指国家机关的权力必须受到法律的规制和约束。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":291,"q":"只有依法对权力的配置和运行进行有效制约和监督，才能防止权力私用、权力滥用和权力腐败。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":292,"q":"权力由法定，即法无授权不可为，是指国家机关的职权必须来自法律明确的授予。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":293,"q":"国家机关必须严格依照法律规定的权限行使职权，不得行使法律未授予的权力。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":294,"q":"有权必有责，是指国家机关在获得权力的同时必须承担相应的职责和责任。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":295,"q":"规则公平是指对所有人适用同一规则和标准，不得因人而异。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":296,"q":"司法救济公平指的是司法要公正对待每一个当事人，致力于实现司法公正。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":297,"q":"行政机关是否能够有效地保护公民权利，直接反映出一个国家的权利保障状况。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":298,"q":"只有严格按照法律程序办事办案，处理结果才可能公正并具有公信力和权威性。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":299,"q":"权利和义务的内容、种类是不同的，其中被法律规定或认可的，称为法律权利和法律义务。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":300,"q":"权利的产生、发展和实现，都必须以一定的社会经济条件为基础。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":301,"q":"不能脱离一个国家或地区的经济社会发展阶段和水平空谈权利及其实现。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":302,"q":"国家机关行使权力不得任性，公民个人行使法律权利也不得任性。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":303,"q":"在法治国家，不存在只享受权利的主体，也不存在只承担义务的主体。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":304,"q":"公民的政治权利构成了实现人民主权原则及各种具体民主制度不可或缺的前提条件，反过来又体现了人民主权原则及各种具体民主制度的必然要求。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":305,"q":"住宅安全权即公民居住、生活、休息的场所不受非法侵入或搜查的权利，这里的“住宅”只包括固定居住的住宅，不包括临时性的住所。","o":["对","错"],"a":[1],"origin":"第六章"},{"t":"judge","no":306,"q":"我国宪法规定，“公民的合法的私有财产不受侵犯。”","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":307,"q":"在我国，继承人有的是法律明确规定的，有的是被继承人通过订立合法有效的遗嘱指定的。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":308,"q":"我国宪法规定，宗教团体和宗教事务不受外国势力的支配。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":309,"q":"文化教育权利，是公民按照宪法的规定在文化和教育领域享有的权利，主要包括教育方面的权利和文化活动方面的权利。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":310,"q":"行使权利不得破坏公序良俗，妨碍法律的社会功能和法律价值的实现。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":311,"q":"赋予公民言论自由权的目的在于保障思想自由，不能将该权利作为打击不同意见、钳制思想自由的手段。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":312,"q":"维护国家主权和领土完整是包括台湾同胞在内的全中国人民的共同义务。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":313,"q":"公共财产是指全民所有财产和劳动群众集体所有财产。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":314,"q":"国家安全是指国家的领土完整和主权不受侵犯，国家政权不受威胁。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":315,"q":"我国公民都有义务依法服兵役。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":316,"q":"自觉纳税是爱国行为，偷税等行为是违法的、可耻的。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":317,"q":"民事责任是指由于违反民事法律规定、违约或者基于民法规定所应承担的一种法律责任。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":318,"q":"行政责任是指因违反行政法或基于行政法规定而应承担的责任。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":319,"q":"法律的权威源自人民的内心拥护和真诚信仰。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":320,"q":"一个对法律知识一无所知的人，不可能具备法治素养。","o":["对","错"],"a":[0],"origin":"第六章"},{"t":"judge","no":321,"q":"养成规则意识、坚持守法守规是每一个法治国家公民的基本素养。","o":["对","错"],"a":[0],"origin":"第六章"}];
+const TYPES = {single:"单选题", multi:"多选题", judge:"判断题"};
+const LETTERS = "ABCDEF";
+const BOOK_KEY = "sxdf_quiz_wrongbook_v1";
+const CHAPTERS = [...new Set(DATA.map(q => q.origin))];
+
+/* ================== 状态 ================== */
+const S = {
+  ch: "all",
+  type: "all",
+  count: 20,
+  shuffle: true,
+  pool: [],
+  i: 0,
+  picked: [],
+  missed: [],
+  t0: 0,
+  multiSel: [],
+  shortRevealed: false
+};
+const $ = id => document.getElementById(id);
+
+/* ================== 通用 ================== */
+function esc(s){
+  return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+}
+function shuffle(a){
+  for(let i=a.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [a[i],a[j]] = [a[j],a[i]];
+  }
+  return a;
+}
+function sameSet(a, b){
+  return a.length === b.length && a.every(x => b.includes(x));
+}
+function isCorrect(q, p){
+  if(p === null || p === undefined) return false;
+  if(q.t === "single" || q.t === "judge") return p === q.a[0];
+  if(q.t === "multi") return Array.isArray(p) && sameSet(p, q.a);
+  if(q.t === "short") return p === true;
+  return false;
+}
+
+/* ================== 错题本 ================== */
+function loadBook(){
+  try{
+    const a = JSON.parse(localStorage.getItem(BOOK_KEY) || "[]");
+    return Array.isArray(a) ? a : [];
+  }catch(e){ return []; }
+}
+function saveBook(a){
+  try{ localStorage.setItem(BOOK_KEY, JSON.stringify(a)); }catch(e){}
+}
+function qid(q){ return q.t + "#" + q.no; }
+function updateBookBadge(){
+  const n = loadBook().length;
+  $("btn-book").classList.toggle("hidden", n === 0);
+  $("book-n").textContent = n;
+}
+function addToBook(q){
+  const a = loadBook();
+  if(!a.includes(qid(q))){ a.push(qid(q)); saveBook(a); }
+  updateBookBadge();
+}
+function removeFromBook(q){
+  const a = loadBook();
+  const b = a.filter(x => x !== qid(q));
+  if(b.length !== a.length){ saveBook(b); updateBookBadge(); }
+}
+function openBook(){
+  const map = new Map(DATA.map(q => [qid(q), q]));
+  const pool = loadBook().map(id => map.get(id)).filter(Boolean);
+  if(pool.length) startQuiz(pool);
+}
+
+/* ================== 首页筛选 ================== */
+const TYPE_ITEMS = [["all","全部"],["single","单选题"],["multi","多选题"],["judge","判断题"]];
+function countOf(t){
+  const base = chapterData();
+  return t === "all" ? base.length : base.filter(q => q.t === t).length;
+}
+function buildChips(){
+  const chSel = $("chapter-select");
+  if(chSel){
+    chSel.innerHTML = `<option value="all">全部章节（${CHAPTERS.length}章 · ${DATA.length}题）</option>` +
+      CHAPTERS.map(ch => `<option value="${ch}">${ch}（${DATA.filter(q => q.origin === ch).length}题）</option>`).join("");
+    chSel.value = S.ch;
+    chSel.onchange = ()=>{ S.ch = chSel.value; buildChips(); };
+  }
+  const typeBox = $("type-chips");
+  typeBox.innerHTML = "";
+  TYPE_ITEMS.forEach(([k,label])=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (k === S.type ? " on" : "");
+    b.innerHTML = `<span>${label} · ${countOf(k)}</span>`;
+    b.onclick = ()=>{ S.type = k; buildChips(); };
+    typeBox.appendChild(b);
+  });
+
+  const numBox = $("num-chips");
+  numBox.innerHTML = "";
+  [10,20,50,0].forEach(n=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (n === S.count ? " on" : "");
+    b.innerHTML = `<span>${n === 0 ? "全部" : n + " 题"}</span>`;
+    b.onclick = ()=>{ S.count = n; buildChips(); };
+    numBox.appendChild(b);
+  });
+
+  const ordBox = $("ord-chips");
+  ordBox.innerHTML = "";
+  [[true,"随机打乱"],[false,"按题库顺序"]].forEach(([v,label])=>{
+    const b = document.createElement("button");
+    b.className = "chip" + (v === S.shuffle ? " on" : "");
+    b.innerHTML = `<span>${label}</span>`;
+    b.onclick = ()=>{ S.shuffle = v; buildChips(); };
+    ordBox.appendChild(b);
+  });
+}
+
+/* ================== 组卷 / 开始 ================== */
+function chapterData(){
+  return S.ch === "all" ? DATA : DATA.filter(q => q.origin === S.ch);
+}
+function makePool(){
+  const base = chapterData();
+  let list = S.type === "all" ? base.slice() : base.filter(q => q.t === S.type);
+  if(S.shuffle) shuffle(list);
+  if(S.count && S.count < list.length) list = list.slice(0, S.count);
+  return list;
+}
+function startQuiz(poolOverride){
+  S.pool = poolOverride || makePool();
+  if(!S.pool.length) return;
+  S.i = 0;
+  S.picked = new Array(S.pool.length).fill(null);
+  S.missed = [];
+  S.t0 = Date.now();
+  S.multiSel = [];
+  S.shortRevealed = false;
+  $("view-home").classList.add("hidden");
+  $("view-know").classList.add("hidden");
+  $("view-result").classList.add("hidden");
+  $("view-quiz").classList.remove("hidden");
+  $("total").textContent = S.pool.length;
+  renderQ();
+  window.scrollTo(0,0);
+}
+
+/* ================== 渲染一题 ================== */
+function renderQ(){
+  const q = S.pool[S.i];
+  const picked = S.picked[S.i];
+  const answered = picked !== null && picked !== undefined;
+  const card = $("qcard");
+
+  $("cur").textContent = S.i + 1;
+  $("fill").style.width = ((S.i + (answered ? 1 : 0)) / S.pool.length * 100) + "%";
+  const right = S.pool.reduce((n, qq, idx) => n + (isCorrect(qq, S.picked[idx]) ? 1 : 0), 0);
+  $("score-live").textContent = "已答对 " + right;
+
+  const tags = `<span class="tag t-${q.t}">${TYPES[q.t]}</span>
+    <span class="tag">题库第 ${q.no} 题</span>${q.origin ? `<span class="tag">${esc(q.origin)}</span>` : ""}`;
+
+  let inner = "";
+  if(q.t === "single" || q.t === "judge"){
+    inner = renderSingle(q, picked);
+  }else if(q.t === "multi"){
+    inner = renderMulti(q, picked);
+  }else{
+    inner = renderShort(q, picked);
+  }
+
+  card.innerHTML = `<div class="qmeta">${tags}</div>
+    <div class="qtext">${esc(q.q)}</div>
+    ${inner}
+    <button class="next" id="btn-next" ${answered ? "" : "disabled"}>${S.i === S.pool.length - 1 ? "查看结果" : "下一题"}</button>`;
+
+  bindQ(q);
+}
+
+function renderSingle(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  const ans = q.a[0];
+  const optHtml = q.o.map((t, i)=>{
+    let cls = "opt";
+    let mark = "";
+    if(answered){
+      cls += " locked";
+      if(i === ans){ cls += " correct"; mark = '<span class="mark ok">正确答案</span>'; }
+      else if(i === picked){ cls += " wrong"; mark = '<span class="mark no">你的选择</span>'; }
+      else{ cls += " dim"; }
+    }
+    return `<button class="${cls}" data-i="${i}" ${answered ? "disabled" : ""}>
+        <span class="badge">${LETTERS[i]}</span>
+        <span class="txt">${esc(t)} ${mark}</span>
+      </button>`;
+  }).join("");
+
+  let fb = "";
+  if(answered){
+    const ok = picked === ans;
+    fb = `<div class="fb show ${ok ? "good" : "bad"}">
+        <div class="fb-h">${ok ? "✅ 回答正确" : "❌ 回答错误"}</div>
+        <div>正确答案：${LETTERS[ans]}．${esc(q.o[ans])}</div>
+        ${q.e ? `<div class="fb-e">解析：${esc(q.e)}</div>` : ""}
+      </div>`;
+  }
+  return `<div class="opts">${optHtml}</div>${fb}`;
+}
+
+function renderMulti(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  const sel = answered ? picked : S.multiSel;
+  const optHtml = q.o.map((t, i)=>{
+    let cls = "opt";
+    let mark = "";
+    const isSel = sel.includes(i);
+    if(answered){
+      cls += " locked";
+      const isAns = q.a.includes(i);
+      if(isAns && isSel){ cls += " correct"; mark = '<span class="mark ok">选对</span>'; }
+      else if(isAns){ cls += " correct"; mark = '<span class="mark ok">正确答案</span>'; }
+      else if(isSel){ cls += " wrong"; mark = '<span class="mark no">错选</span>'; }
+      else{ cls += " dim"; }
+    }else if(isSel){
+      cls += " sel";
+    }
+    return `<button class="${cls}" data-i="${i}" ${answered ? "disabled" : ""}>
+        <span class="badge">${LETTERS[i]}</span>
+        <span class="txt">${esc(t)} ${mark}</span>
+      </button>`;
+  }).join("");
+
+  let fb = "";
+  if(answered){
+    const ok = sameSet(picked, q.a);
+    const ansLetters = q.a.map(i => LETTERS[i]).join("、");
+    fb = `<div class="fb show ${ok ? "good" : "bad"}">
+        <div class="fb-h">${ok ? "✅ 回答正确" : "❌ 回答错误"}</div>
+        <div>正确答案：${ansLetters}</div>
+        ${q.e ? `<div class="fb-e">解析：${esc(q.e)}</div>` : ""}
+      </div>`;
+  }
+  const submitHtml = answered ? "" : `<button class="submit" id="btn-submit" ${S.multiSel.length ? "" : "disabled"}>提交答案</button>`;
+  return `<div class="opts">${optHtml}</div>${submitHtml}${fb}`;
+}
+
+function renderShort(q, picked){
+  const answered = picked !== null && picked !== undefined;
+  let html = "";
+  if(!S.shortRevealed && !answered){
+    html += `<button class="ghost" id="btn-reveal" style="margin-top:16px;">查看参考答案</button>`;
+  }else{
+    html += `<div class="refbox"><div class="ref-h">参考要点</div><div>${esc(q.ref).replace(/\n/g, "<br>")}</div></div>`;
+    if(answered){
+      const ok = picked === true;
+      html += `<div class="fb show ${ok ? "good" : "bad"}">
+          <div class="fb-h">${ok ? "✅ 已标记：我答对了" : "❌ 已标记：没答对"}</div>
+          <div class="fb-e">简答题按参考答案自评，答对计入“已答对”。</div>
+        </div>`;
+    }else{
+      html += `<div class="self-row">
+          <button class="self ok" id="btn-self-ok">我答对了</button>
+          <button class="self no" id="btn-self-no">没答对</button>
+        </div>`;
+    }
+  }
+  return html;
+}
+
+/* ================== 作答 ================== */
+function afterAnswer(q, correct){
+  if(correct) removeFromBook(q);
+  else addToBook(q);
+}
+
+function chooseSingle(idx){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  S.picked[S.i] = idx;
+  afterAnswer(q, idx === q.a[0]);
+  renderQ();
+}
+
+function toggleMulti(idx){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const pos = S.multiSel.indexOf(idx);
+  if(pos >= 0) S.multiSel.splice(pos, 1);
+  else S.multiSel.push(idx);
+  S.multiSel.sort((a,b)=>a-b);
+  renderQ();
+}
+
+function submitMulti(){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  if(!S.multiSel.length) return;
+  const sel = [...S.multiSel].sort((a,b)=>a-b);
+  S.picked[S.i] = sel;
+  afterAnswer(q, sameSet(sel, q.a));
+  S.multiSel = [];
+  renderQ();
+}
+
+function selfAssess(ok){
+  if(S.picked[S.i] !== null && S.picked[S.i] !== undefined) return;
+  const q = S.pool[S.i];
+  S.picked[S.i] = ok;
+  afterAnswer(q, ok);
+  S.shortRevealed = true;
+  renderQ();
+}
+
+function bindQ(q){
+  const answered = S.picked[S.i] !== null && S.picked[S.i] !== undefined;
+  if(!answered){
+    if(q.t === "single" || q.t === "judge"){
+      $("qcard").querySelectorAll(".opt").forEach(b => {
+        b.onclick = ()=> chooseSingle(parseInt(b.dataset.i));
+      });
+    }else if(q.t === "multi"){
+      $("qcard").querySelectorAll(".opt").forEach(b => {
+        b.onclick = ()=> toggleMulti(parseInt(b.dataset.i));
+      });
+      const sb = $("btn-submit");
+      if(sb) sb.onclick = submitMulti;
+    }else{
+      const r = $("btn-reveal");
+      if(r) r.onclick = ()=>{ S.shortRevealed = true; renderQ(); };
+      const okb = $("btn-self-ok");
+      if(okb) okb.onclick = ()=> selfAssess(true);
+      const nob = $("btn-self-no");
+      if(nob) nob.onclick = ()=> selfAssess(false);
+    }
+  }
+  const nb = $("btn-next");
+  if(nb) nb.onclick = next;
+}
+
+function next(){
+  const p = S.picked[S.i];
+  if(p === null || p === undefined) return;
+  if(S.i < S.pool.length - 1){
+    S.i++;
+    S.multiSel = [];
+    S.shortRevealed = false;
+    renderQ();
+    window.scrollTo({top:0, behavior:"smooth"});
+  }else{
+    showResult();
+  }
+}
+
+/* ================== 结果 ================== */
+function reviewAnswer(q, chosen){
+  if(q.t === "short"){
+    return `<b class="ok">参考要点：</b><br>${esc(q.ref).replace(/\n/g, "<br>")}`;
+  }
+  const blank = chosen === "__blank__";
+  let your = "";
+  let correct = "";
+  if(q.t === "multi"){
+    your = blank ? "未作答" : (chosen.length ? chosen.map(i => LETTERS[i]).join("、") : "未选");
+    correct = q.a.map(i => `${LETTERS[i]}．${esc(q.o[i])}`).join("　");
+  }else{
+    your = blank ? "未作答" : `${LETTERS[chosen]}．${esc(q.o[chosen])}`;
+    correct = `${LETTERS[q.a[0]]}．${esc(q.o[q.a[0]])}`;
+  }
+  return `你的选择：<b class="no">${your}</b>　·　正确答案：<b class="ok">${correct}</b>`;
+}
+
+function showResult(){
+  const total = S.pool.length;
+  const right = S.pool.reduce((n, q, i) => n + (isCorrect(q, S.picked[i]) ? 1 : 0), 0);
+  const pct = total ? Math.round(right / total * 100) : 0;
+  const secs = Math.round((Date.now() - S.t0) / 1000);
+  const mm = Math.floor(secs / 60), ss = secs % 60;
+
+  const missed = [];
+  S.pool.forEach((q, i)=>{
+    const p = S.picked[i];
+    if(p === null || p === undefined) missed.push({q, chosen:"__blank__"});
+    else if(!isCorrect(q, p)) missed.push({q, chosen:p});
+  });
+  S.missed = missed;
+
+  $("view-quiz").classList.add("hidden");
+  $("view-result").classList.remove("hidden");
+  $("ring").style.setProperty("--p", pct + "%");
+  $("ring-p").innerHTML = pct + "<i>%</i>";
+  $("res-title").textContent = pct >= 90 ? "太稳了，可以上场 🎉" : pct >= 70 ? "基础不错，再刷两组 💪" : pct >= 50 ? "过半了，错题再练练 📘" : "别急，先把错题吃透 🔍";
+  $("res-sub").textContent = `答对 ${right} / ${total} 题　·　用时 ${mm}分${ss}秒`;
+
+  const box = $("review");
+  if(!missed.length){
+    box.innerHTML = `<h3>错题回顾</h3><div class="ok-all">本组全对，没有错题 ✨</div>`;
+    $("btn-wrong").classList.add("hidden");
+  }else{
+    $("btn-wrong").classList.remove("hidden");
+    box.innerHTML = `<h3>错题回顾（${missed.length} 题）</h3>` + missed.map(({q, chosen})=>`
+      <div class="wrong-item">
+        <div class="wq">${esc(q.q)}</div>
+        <div class="wa">
+          ${reviewAnswer(q, chosen)}
+          ${q.e ? `<br>解析：${esc(q.e)}` : ""}
+        </div>
+      </div>`).join("");
+  }
+  window.scrollTo(0,0);
+}
+
+/* ================== 题库速览 ================== */
+function hl(text, kw){
+  const safe = esc(text);
+  if(!kw) return safe;
+  const k = esc(kw);
+  return safe.split(k).join(`<mark>${k}</mark>`);
+}
+function answerText(q){
+  if(q.t === "judge") return q.a[0] === 0 ? "对" : "错";
+  return q.a.map(i => LETTERS[i]).join("、");
+}
+function bankMatches(q, kw){
+  const hay = [q.q, q.o.join(" "), q.a.map(i => LETTERS[i]).join(""), q.t === "judge" ? "对错" : ""].join(" ");
+  return hay.includes(kw);
+}
+function bankItem(q, kw){
+  const opts = q.o.map((o, i)=>`<div class="bk-opt ${q.a.includes(i) ? "ok" : ""}">
+      <span class="badge">${LETTERS[i]}</span><span>${hl(o, kw)}</span>
+    </div>`).join("");
+  return `<details class="bk-item">
+      <summary>
+        <span class="bk-stem">${q.no}. ${hl(q.q, kw)}</span>
+        <span class="bk-ans">答案：${answerText(q)}</span>
+      </summary>
+      <div class="bk-opts">${opts}</div>
+      ${q.origin ? `<div class="bk-note">${esc(q.origin)}</div>` : ""}
+    </details>`;
+}
+function renderKnow(){
+  const kw = $("kn-search").value.trim();
+  let html = "";
+  ["single","multi","judge"].forEach(t=>{
+    const all = DATA.filter(q => q.t === t);
+    const items = kw ? all.filter(q => bankMatches(q, kw)) : all;
+    if(!items.length) return;
+    html += `<div class="kn-sec">
+        <h2>${TYPES[t]}<span>${items.length} 题</span></h2>
+        <div class="bk-list">${items.map(q => bankItem(q, kw)).join("")}</div>
+      </div>`;
+  });
+  if(!html) html = `<div class="kn-empty">没有找到与「${esc(kw)}」相关的内容</div>`;
+  $("kn-body").innerHTML = html;
+}
+function openKnow(){
+  $("view-home").classList.add("hidden");
+  $("view-result").classList.add("hidden");
+  $("view-quiz").classList.add("hidden");
+  $("view-know").classList.remove("hidden");
+  renderKnow();
+  window.scrollTo(0,0);
+}
+function closeKnow(){
+  $("view-know").classList.add("hidden");
+  $("view-home").classList.remove("hidden");
+  window.scrollTo(0,0);
+}
+
+/* ================== 交互绑定 ================== */
+$("btn-start").onclick = ()=> startQuiz();
+$("btn-know").onclick = openKnow;
+$("btn-word").onclick = ()=>{ window.location.href = "sxdf-bank.docx"; };
+$("btn-book").onclick = openBook;
+$("btn-back-home").onclick = closeKnow;
+$("btn-back-home2").onclick = closeKnow;
+$("kn-search").addEventListener("input", renderKnow);
+$("btn-quit").onclick = ()=>{ if(confirm("结束本组并查看结果？未答题目计为未作答。")) showResult(); };
+$("btn-again").onclick = ()=>{
+  $("view-result").classList.add("hidden");
+  $("view-home").classList.remove("hidden");
+  window.scrollTo(0,0);
+};
+$("btn-wrong").onclick = ()=>{
+  const pool = S.missed.map(m => m.q);
+  if(pool.length) startQuiz(pool);
+};
+
+document.addEventListener("keydown", e=>{
+  if($("view-quiz").classList.contains("hidden")) return;
+  const q = S.pool[S.i];
+  if(!q) return;
+  if(/^[1-6]$/.test(e.key)){
+    const idx = parseInt(e.key) - 1;
+    if(idx >= q.o.length) return;
+    if(q.t === "single" || q.t === "judge") chooseSingle(idx);
+    else if(q.t === "multi") toggleMulti(idx);
+    return;
+  }
+  if(e.key === "Enter"){
+    if(e.target && e.target.tagName === "BUTTON") return;
+    if(S.picked[S.i] !== null && S.picked[S.i] !== undefined){
+      next();
+      return;
+    }
+    if(q.t === "multi" && S.multiSel.length){ submitMulti(); }
+  }
+});
+
+buildChips();
+updateBookBadge();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('./sw.js').catch(function(){});
+  });
+}
+</script>
+</body>
+</html>

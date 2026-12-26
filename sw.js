@@ -1,4 +1,4 @@
-const CACHE = "quiz-offline-v14";
+const CACHE = "quiz-offline-v15";
 const CORE = [
   "./",
   "./index.html",
@@ -7,6 +7,7 @@ const CORE = [
   "./military.html",
   "./community.html",
   "./ai.html",
+  "./sxdf.html",
   "./eco-review.html",
   "./hero-home.jpg",
   "./hero-downloads.jpg",
@@ -15,6 +16,7 @@ const CORE = [
   "./card-mil.jpg",
   "./card-community.jpg",
   "./card-ai.jpg",
+  "./card-sxdf.jpg",
   "./card-downloads.jpg",
   "./icon-hub.png",
   "./icon-192.png",
