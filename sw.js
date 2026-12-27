@@ -1,4 +1,4 @@
-const CACHE = "quiz-offline-v22";
+const CACHE = "quiz-offline-v23";
 const CORE = [
   "./",
   "./index.html",
